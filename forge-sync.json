@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-29T19:41:16.587Z",
-  "updatedBy": "Forge",
+  "lastUpdated": "2026-11-29T19:41:30.532Z",
+  "updatedBy": "Claude",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -9496,10 +9496,10 @@
     {
       "id": "f26_136",
       "name": "aMCC season: baseline read of the Rep log",
-      "notes": "First read of the Rep:: entries (Daily Recap). Check the data collection: are avoided reps logged as well as taken ones, are social reps present, is entry quality (clean/hesitated/no-go) being recorded. Connor sets the ms11_04 criterion from this read. | Moved from 11-01 (W44 closeout triage). | Moved from 11-08 (W45 load review). | Moved from 11-02 (Connor, Nov 2): few assert opportunities lately; waiting for more entries.\n[Nov 8] After the baseline read, set the ms11_04 criterion (Connor's call). It becomes G1's outcome measure on the Outcome Scoreboard.\n[Nov 15] Renamed from Assertive Calibration; the Assert:: line was replaced by Rep:: (approach reps).\n[Nov 15] Mu success measure (Connor): 80% of approach opportunities taken over avoided, not a fixed rep quota. So the baseline read should compute taken vs avoided from the Rep:: lines, and check that nogo entries are being logged. Week 46 logged four reps (Mu 6, 7, 8, 10) and no nogo or non-social rep yet. Use that to set the ms11_04 criterion.",
+      "notes": "First read of the Rep:: entries (Daily Recap). Check the data collection: are avoided reps logged as well as taken ones, are social reps present, is entry quality (clean/hesitated/no-go) being recorded. Connor sets the ms11_04 criterion from this read. | Moved from 11-01 (W44 closeout triage). | Moved from 11-08 (W45 load review). | Moved from 11-02 (Connor, Nov 2): few assert opportunities lately; waiting for more entries.\n[Nov 8] After the baseline read, set the ms11_04 criterion (Connor's call). It becomes G1's outcome measure on the Outcome Scoreboard.\n[Nov 15] Renamed from Assertive Calibration; the Assert:: line was replaced by Rep:: (approach reps).\n[Nov 15] Mu success measure (Connor): 80% of approach opportunities taken over avoided, not a fixed rep quota. So the baseline read should compute taken vs avoided from the Rep:: lines, and check that nogo entries are being logged. Week 46 logged four reps (Mu 6, 7, 8, 10) and no nogo or non-social rep yet. Use that to set the ms11_04 criterion.\n[Nov 29] Baseline read done. Rep:: lines Nov 15-28 (12 of 14 recaps; Mu 17 and Mu 21 not in Drive): 6 reps, 5 taken (2 hesitated) and 1 nogo = 83%, which meets the 80% Mu measure. Connor: every approach opportunity was logged; thin data follows from the earlier metric change. Mix: 4 social, 2 physical (ice baths), no ask or correction reps.",
       "goal": "G1",
       "priority": "Mid",
-      "status": "in-progress",
+      "status": "done",
       "section": "Planning & Review",
       "level": 0,
       "month": "M12",
@@ -9510,14 +9510,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-11-29",
       "sortOrder": 136,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1792265683750,
-      "updatedAt": 1794785497330
+      "updatedAt": 1795981290501
     },
     {
       "id": "f26_137",
