@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-29T19:07:24.861Z",
-  "updatedBy": "Claude",
+  "lastUpdated": "2026-11-29T19:08:08.298Z",
+  "updatedBy": "Forge",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -3383,7 +3383,7 @@
     {
       "id": "b26",
       "name": "Schedule the first elevated ritual gathering (read oath aloud)",
-      "notes": "Set a date for the first formal gathering where the oath is read aloud to the group.\n[Nov 15] Kept on hold (Connor, weekly held/flagged review): sits behind the tribe conversation chain (f26_056, f26_064, f26_078); decide at the Mu EoM. | Nov 29 (Connor, held/flagged review): kept on hold; behind the tribe conversation chain (f26_056, f26_064, f26_078); decide at the Mu EoM (Dec 3).",
+      "notes": "Set a date for the first formal gathering where the oath is read aloud to the group.\n[Nov 15] Kept on hold (Connor, weekly held/flagged review): sits behind the tribe conversation chain (f26_056, f26_064, f26_078); decide at the Mu EoM.",
       "goal": "G2",
       "priority": "High",
       "status": "backlog",
@@ -3406,7 +3406,7 @@
       "flagDate": "2026-10-20",
       "deleted": false,
       "createdAt": 1784316958080,
-      "updatedAt": 1795979244357
+      "updatedAt": 1794787617041
     },
     {
       "id": "c01",
@@ -5392,7 +5392,7 @@
     {
       "id": "r08",
       "name": "NVMe image carve (journal): attempt once or write off; TRIM likely already decided this",
-      "notes": "One attempt at recovering the journal from the Seagate image of the NVMe (f26_204); TRIM likely already destroyed the data, so this may just confirm it's unrecoverable. Backlogged Nov 15 (Connor): carve after the server is up; scheduled at f26_205. Was: attempt recovery on the old Qubes boot NVMe (due 08-24). | Nov 29 (Connor, held/flagged review): kept on hold; blocked on f26_204 and scheduled through f26_205 (Dec 16).",
+      "notes": "One attempt at recovering the journal from the Seagate image of the NVMe (f26_204); TRIM likely already destroyed the data, so this may just confirm it's unrecoverable. Backlogged Nov 15 (Connor): carve after the server is up; scheduled at f26_205. Was: attempt recovery on the old Qubes boot NVMe (due 08-24).",
       "goal": "G1",
       "priority": "Low",
       "status": "backlog",
@@ -5415,7 +5415,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1785859437942,
-      "updatedAt": 1795979244357
+      "updatedAt": 1794770813103
     },
     {
       "id": "t_1787781509736_o82wu4",
@@ -6044,7 +6044,7 @@
     {
       "id": "f26_007",
       "name": "Complete SAS intermediate module",
-      "notes": "Nov 29 (Connor, held/flagged review): kept on hold. SAS is parked in the 2027 plan; date it in f26_090 (G4 2027 chunk, due Dec 2). (Replaces the stale \"overdue Jun 27\" note.)",
+      "notes": "overdue Jun 27",
       "goal": "G4",
       "priority": "High",
       "status": "backlog",
@@ -6065,7 +6065,7 @@
       "flagDate": "2026-11-05",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1795979244357
+      "updatedAt": 1793896399529
     },
     {
       "id": "f26_114",
@@ -6938,7 +6938,7 @@
     {
       "id": "f26_023",
       "name": "Microsoft associate cert (AZ-104/SC-200/DP-203) — study underway, exam scheduled",
-      "notes": "Track progress on the AZ-104/SC-200/DP-203 certification study, with exam scheduling underway. | Nov 29 (Connor, held/flagged review): kept on hold until f26_180 and f26_199 report (Nu Annual Reckoning); rewrite with the new timeline then, leading with AZ-900.",
+      "notes": "Track progress on the AZ-104/SC-200/DP-203 certification study, with exam scheduling underway.",
       "goal": "G4",
       "priority": "High",
       "status": "backlog",
@@ -6959,7 +6959,7 @@
       "flagDate": "2026-11-05",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1795979244357
+      "updatedAt": 1793896334333
     },
     {
       "id": "f26_024",
@@ -7174,7 +7174,7 @@
     {
       "id": "f26_032",
       "name": "SAS advanced module started",
-      "notes": "Begin the advanced SAS module after finishing intermediate. | Nov 29 (Connor, held/flagged review): kept on hold behind f26_007; date it in f26_090 (G4 2027 chunk, due Dec 2).",
+      "notes": "Begin the advanced SAS module after finishing intermediate.",
       "goal": "G4",
       "priority": "Mid",
       "status": "backlog",
@@ -7195,7 +7195,7 @@
       "flagDate": "2026-11-05",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1795979244357
+      "updatedAt": 1793896434220
     },
     {
       "id": "f26_033",
@@ -7252,10 +7252,10 @@
     {
       "id": "f26_035",
       "name": "Author Unbound Time tracking spec — or rule that it does not belong in Forge",
-      "notes": "Decide and document whether Unbound Time (leisure-tier tracking) belongs in Forge at all; if yes, spec schema/UI before building — currently parked, not to be designed unprompted. | Nov 29 (Connor, held/flagged review): confirmed done (tracker f26_040 was built Nov 13); completion dated at the confirmation.",
+      "notes": "Decide and document whether Unbound Time (leisure-tier tracking) belongs in Forge at all; if yes, spec schema/UI before building — currently parked, not to be designed unprompted.",
       "goal": "G1",
       "priority": "High",
-      "status": "done",
+      "status": "backlog",
       "section": "The Forge",
       "level": 0,
       "month": "M09",
@@ -7266,14 +7266,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": true,
-      "completedAt": "2026-11-29",
+      "completed": false,
+      "completedAt": "",
       "sortOrder": 35,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1795979244357
+      "updatedAt": 1785960969568
     },
     {
       "id": "f26_036",
@@ -7304,10 +7304,10 @@
     {
       "id": "f26_037",
       "name": "Metabolic health re-test completed",
-      "notes": "Re-run the metabolic health panel to check progress since the original baseline test. | Nov 29 (Connor, held/flagged review): retired, superseded by the redraw chain (f26_212 to f26_215).",
+      "notes": "Re-run the metabolic health panel to check progress since the original baseline test.",
       "goal": "G3",
       "priority": "High",
-      "status": "retired",
+      "status": "backlog",
       "section": "Health & Body",
       "level": 0,
       "month": "M09",
@@ -7321,11 +7321,11 @@
       "completed": false,
       "completedAt": "",
       "sortOrder": 37,
-      "flag": "plan-changed",
-      "flagDate": "2026-11-29",
+      "flag": "",
+      "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1795979244357
+      "updatedAt": 1785960969568
     },
     {
       "id": "f26_038",
@@ -7356,7 +7356,7 @@
     {
       "id": "f26_039",
       "name": "Ratify or retire the `level` field in Forge",
-      "notes": "parked since Iota — decide or delete | Nov 29 (Connor, held/flagged review): folded into the f26_093 sweep (Dec 9); still Connor's call.",
+      "notes": "parked since Iota — decide or delete",
       "goal": "G1",
       "priority": "Mid",
       "status": "backlog",
@@ -7377,7 +7377,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1795979244357
+      "updatedAt": 1785874759342
     },
     {
       "id": "f26_040",
@@ -7434,10 +7434,10 @@
     {
       "id": "f26_042",
       "name": "Emergency fund checkpoint — confirm pace toward 75% by Nov 30",
-      "notes": "Confirm the emergency fund is on pace to hit 75% of target by November 30. | Nov 29 (Connor, held/flagged review): retired, superseded by f26_202, f26_216 and f26_084.",
+      "notes": "Confirm the emergency fund is on pace to hit 75% of target by November 30.",
       "goal": "G4",
       "priority": "High",
-      "status": "retired",
+      "status": "backlog",
       "section": "Financial",
       "level": 0,
       "month": "M09",
@@ -7451,11 +7451,11 @@
       "completed": false,
       "completedAt": "",
       "sortOrder": 42,
-      "flag": "plan-changed",
-      "flagDate": "2026-11-29",
+      "flag": "",
+      "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1795979244357
+      "updatedAt": 1785960969568
     },
     {
       "id": "f26_043",
@@ -7486,10 +7486,10 @@
     {
       "id": "f26_044",
       "name": "Wife search checkpoint — platform ~3 months, review and adjust",
-      "notes": "~3-month review of the dating-platform search: what's working, what to adjust before continuing. | Nov 29 (Connor, held/flagged review): retired, superseded by f26_081 (wife search 6-month review).",
+      "notes": "~3-month review of the dating-platform search: what's working, what to adjust before continuing.",
       "goal": "G2",
       "priority": "High",
-      "status": "retired",
+      "status": "backlog",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M09",
@@ -7503,11 +7503,11 @@
       "completed": false,
       "completedAt": "",
       "sortOrder": 44,
-      "flag": "plan-changed",
-      "flagDate": "2026-11-29",
+      "flag": "",
+      "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1795979244357
+      "updatedAt": 1785960969568
     },
     {
       "id": "f26_045",
@@ -7772,7 +7772,7 @@
     {
       "id": "f26_055",
       "name": "Book Microsoft associate cert exam (AZ-104/SC-200/DP-203)",
-      "notes": "Not yet scheduled — study underway per f26_023, but no exam date is booked. Book a firm date; renamed from 'PASSED (or rescheduled)' which assumed a booking that doesn't exist. | Carried from Kappa (was due 2026-09-30). | Moved from 10-26 (W44 closeout triage). | On hold (Connor, Nov 2; was 11-06). Revisit at the Mu EoM. | Nov 15 (Connor): no due date until the at-home exam route is settled (HR check f26_217, then the system test f26_180). Stays undated; if the home route fails, rewrite this task with a different route. | Nov 29 (Connor, held/flagged review): kept on hold until f26_180 and f26_199 report (Nu Annual Reckoning). HR check f26_217 is done. The rewrite should lead with AZ-900.",
+      "notes": "Not yet scheduled — study underway per f26_023, but no exam date is booked. Book a firm date; renamed from 'PASSED (or rescheduled)' which assumed a booking that doesn't exist. | Carried from Kappa (was due 2026-09-30). | Moved from 10-26 (W44 closeout triage). | On hold (Connor, Nov 2; was 11-06). Revisit at the Mu EoM. | Nov 15 (Connor): no due date until the at-home exam route is settled (HR check f26_217, then the system test f26_180). Stays undated; if the home route fails, rewrite this task with a different route.",
       "goal": "G4",
       "priority": "High",
       "status": "backlog",
@@ -7793,12 +7793,12 @@
       "flagDate": "2026-11-05",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1795979244357
+      "updatedAt": 1794779832457
     },
     {
       "id": "f26_056",
       "name": "Run the explicit tribe conversation with Members 1, 2 and 3 (Asatru group)",
-      "notes": "do early — 2026, not 2028 | Lambda 10 update: tribe path now runs through the Asatru-faith group that meets monthly (Members 1, 2, 3). Robbie and Andrew are friends, not tribe. Carried from Kappa (was due 2026-09-30). | Moved from 10-28 (W45 load review). | On hold (Connor, Nov 2; was 11-07). Revisit at the Mu EoM. | Nov 29 (Connor, held/flagged review): kept on hold; decide at the Mu EoM (Dec 3).",
+      "notes": "do early — 2026, not 2028 | Lambda 10 update: tribe path now runs through the Asatru-faith group that meets monthly (Members 1, 2, 3). Robbie and Andrew are friends, not tribe. Carried from Kappa (was due 2026-09-30). | Moved from 10-28 (W45 load review). | On hold (Connor, Nov 2; was 11-07). Revisit at the Mu EoM.",
       "goal": "G2",
       "priority": "High",
       "status": "backlog",
@@ -7819,7 +7819,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1795979244357
+      "updatedAt": 1793643554540
     },
     {
       "id": "f26_057",
@@ -8006,7 +8006,7 @@
     {
       "id": "f26_064",
       "name": "Phase 2 first formal quorum convened (if Theta assessment cleared)",
-      "notes": "First official quorum meeting of the tribe, contingent on the Theta-month readiness assessment clearing. | Moved from Oct 24 to Nov 4 so it follows the Members 1-3 conversation (f26_056, Oct 28). | Moved from 11-04 (W45 load review; follows f26_056). | On hold (Connor, Nov 2; was 11-21). Follows the f26_056 hold; revisit at the Mu EoM. | Nov 29 (Connor, held/flagged review): kept on hold; follows f26_056; decide at the Mu EoM (Dec 3).",
+      "notes": "First official quorum meeting of the tribe, contingent on the Theta-month readiness assessment clearing. | Moved from Oct 24 to Nov 4 so it follows the Members 1-3 conversation (f26_056, Oct 28). | Moved from 11-04 (W45 load review; follows f26_056). | On hold (Connor, Nov 2; was 11-21). Follows the f26_056 hold; revisit at the Mu EoM.",
       "goal": "G2",
       "priority": "High",
       "status": "backlog",
@@ -8027,7 +8027,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1795979244357
+      "updatedAt": 1793644769859
     },
     {
       "id": "f26_065",
@@ -8162,10 +8162,10 @@
     {
       "id": "f26_070",
       "name": "Winter Nights blót (Vetrnætr) — held at the Vé",
-      "notes": "wheel-of-year cadence: nothing between Midsummer and Yule | Nov 29 (Connor, held/flagged review): confirmed held; marked done, dated Oct 31.",
+      "notes": "wheel-of-year cadence: nothing between Midsummer and Yule",
       "goal": "G2",
       "priority": "Mid",
-      "status": "done",
+      "status": "backlog",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M11",
@@ -8176,14 +8176,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": true,
-      "completedAt": "2026-10-31",
+      "completed": false,
+      "completedAt": "",
       "sortOrder": 70,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1795979244357
+      "updatedAt": 1784582884128
     },
     {
       "id": "f26_071",
@@ -8344,7 +8344,7 @@
     {
       "id": "f26_078",
       "name": "⚠️ Oath signing push — all three core members signed before year-end",
-      "notes": "Push to get all three core tribe members (Members 1, 2, 3, the Asatru group) signed on the oath before 2026 ends. Names changed Lambda 10; Robbie/Andrew are friends, not tribe. | Moved from 11-04 (W45 load review; follows f26_056). | On hold (Connor, Nov 2; was 11-14). Follows the f26_056 hold; revisit at the Mu EoM. | Nov 29 (Connor, held/flagged review): kept on hold; decide at the Mu EoM (Dec 3). The \"before year-end\" wording gets rewritten or the task retired there.",
+      "notes": "Push to get all three core tribe members (Members 1, 2, 3, the Asatru group) signed on the oath before 2026 ends. Names changed Lambda 10; Robbie/Andrew are friends, not tribe. | Moved from 11-04 (W45 load review; follows f26_056). | On hold (Connor, Nov 2; was 11-14). Follows the f26_056 hold; revisit at the Mu EoM.",
       "goal": "G2",
       "priority": "High",
       "status": "backlog",
@@ -8365,15 +8365,15 @@
       "flagDate": "2026-11-05",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1795979244357
+      "updatedAt": 1793895555461
     },
     {
       "id": "f26_079",
       "name": "War council / monthly gathering cadence confirmed as habit",
-      "notes": "Confirm the monthly tribe gathering ('war council') has become a reliable, repeating habit rather than an occasional event.\nTasks-app reminder (Oct 27): set a reminder for planning the monthly friends get-together. | Moved from 11-04 (W45 month-alignment review; body protocol took the Top3 slot). | Nov 29 (Connor, held/flagged review): retired, superseded: f26_228 puts monthly gathering planning into the monthly template.",
+      "notes": "Confirm the monthly tribe gathering ('war council') has become a reliable, repeating habit rather than an occasional event.\nTasks-app reminder (Oct 27): set a reminder for planning the monthly friends get-together. | Moved from 11-04 (W45 month-alignment review; body protocol took the Top3 slot).",
       "goal": "G2",
       "priority": "High",
-      "status": "retired",
+      "status": "backlog",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "",
@@ -8387,11 +8387,11 @@
       "completed": false,
       "completedAt": "",
       "sortOrder": 79,
-      "flag": "plan-changed",
-      "flagDate": "2026-11-29",
+      "flag": "",
+      "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1795979244357
+      "updatedAt": 1793903772078
     },
     {
       "id": "f26_080",
@@ -9548,16 +9548,16 @@
     {
       "id": "f26_138",
       "name": "Hagalaz — set the standing vow at the Vé during the Winter Nights blót",
-      "notes": "Rune Hagalaz (G1, Adopt). Standing vow at the winter threshold: when disruption hits, bring it to the Vé rather than going dark under duress. Vow wording is Connor's. Set it at the Oct 31 blót; Dec 30 (Nu) is the backstop check. The rune itself is earned on the concrete instance, not the calendar, and stays a manual call.\n[Nov 15] Connor: the vow was not set at the Oct 31 blót; still open. Dec 30 backstop check stands. | Nov 29 (Connor, held/flagged review): moved from 10-31 to 12-21: the vow was not set at the Oct 31 blót (Nov 15). Set it at the Yule blót (f26_102). The Dec 30 check (f26_139) stands.",
+      "notes": "Rune Hagalaz (G1, Adopt). Standing vow at the winter threshold: when disruption hits, bring it to the Vé rather than going dark under duress. Vow wording is Connor's. Set it at the Oct 31 blót; Dec 30 (Nu) is the backstop check. The rune itself is earned on the concrete instance, not the calendar, and stays a manual call.\n[Nov 15] Connor: the vow was not set at the Oct 31 blót; still open. Dec 30 backstop check stands.",
       "goal": "G1",
       "priority": "Mid",
-      "status": "todo",
+      "status": "backlog",
       "section": "Identity & Practice",
       "level": 0,
-      "month": "M13",
-      "week": "W52",
+      "month": "M11",
+      "week": "W44",
       "startDate": "",
-      "dueDate": "2026-12-21",
+      "dueDate": "2026-10-31",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -9569,7 +9569,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1792270478365,
-      "updatedAt": 1795979244357
+      "updatedAt": 1794787617041
     },
     {
       "id": "f26_139",
