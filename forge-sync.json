@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-29T19:08:08.298Z",
-  "updatedBy": "Forge",
+  "lastUpdated": "2026-11-29T19:23:14.743Z",
+  "updatedBy": "Claude",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -8846,7 +8846,7 @@
     {
       "id": "f26_097",
       "name": "G1 year-end self-assessment — sovereignty, equanimity, truth-seeking",
-      "notes": "Year-end self-assessment across G1's three pillars: sovereignty, equanimity, truth-seeking.",
+      "notes": "Year-end self-assessment across G1's three pillars: sovereignty, equanimity, truth-seeking. | Moved from 12-16 to 12-14 (Nov 29 timeline density review: Dec 16 carried six High/Mid tasks, Dec 14 none). Still before f26_103 (Dec 29).",
       "goal": "G1",
       "priority": "High",
       "status": "backlog",
@@ -8855,7 +8855,7 @@
       "month": "M13",
       "week": "W51",
       "startDate": "",
-      "dueDate": "2026-12-16",
+      "dueDate": "2026-12-14",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -8867,7 +8867,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1785960969568
+      "updatedAt": 1795980194191
     },
     {
       "id": "f26_098",
