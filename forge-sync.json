@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-29T19:23:58.577Z",
-  "updatedBy": "Forge",
+  "lastUpdated": "2026-11-29T19:31:16.942Z",
+  "updatedBy": "Claude",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -7538,7 +7538,7 @@
     {
       "id": "f26_046",
       "name": "Supplementation v1 locked against DNA + lab results",
-      "notes": "Finalize the first version of the supplement stack, informed by DNA results and lab work. | Carried from Kappa (was due 2026-09-24). | On hold (Connor, Nov 2; was 10-25). DNA and lab results not in hand. Revisit when results arrive, or at the Mu EoM.",
+      "notes": "Finalize the first version of the supplement stack, informed by DNA results and lab work. | Carried from Kappa (was due 2026-09-24). | On hold (Connor, Nov 2; was 10-25). DNA and lab results not in hand. Revisit when results arrive, or at the Mu EoM. | Nov 29 (Connor, milestone review): \"lab results\" means the December redraw. Dec 2 cannot hold. Re-date this task and ms9_02 once Monday's Tanner Clinic call gives the visit and draw dates.",
       "goal": "G3",
       "priority": "High",
       "status": "in-progress",
@@ -7559,7 +7559,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1793930565558
+      "updatedAt": 1795980676437
     },
     {
       "id": "f26_047",
@@ -11245,7 +11245,7 @@
     {
       "id": "f26_203",
       "name": "Score the G1 gate: home server baseline in place (firewall, automatic updates)",
-      "notes": "Checkpoint for ms13_02. Score it at the Nu Annual Reckoning: firewall (UFW) on, automatic updates on. | Nov 15 (Connor): legacy drive recovery removed from this gate; it is tracked by ms8_05 (end of Beta 2027).",
+      "notes": "Checkpoint for ms13_02. Score it at the Nu Annual Reckoning: firewall (UFW) on, automatic updates on. | Nov 15 (Connor): legacy drive recovery removed from this gate; it is tracked by ms8_05 (end of Beta 2027). | Nov 29 (Connor, milestone review): blocked on v05 (firewall) and f26_018 (automatic updates) so the gate cannot be scored before its work. The server chain before them (v01 to v03, behind the NVMe image f26_204) gets dated once Connor sets the install date.",
       "goal": "G1",
       "priority": "High",
       "status": "todo",
@@ -11256,7 +11256,10 @@
       "startDate": "",
       "dueDate": "2026-12-30",
       "parentId": "",
-      "blockedBy": [],
+      "blockedBy": [
+        "f26_018",
+        "v05"
+      ],
       "milestone": false,
       "recurrence": "none",
       "completed": false,
@@ -11266,7 +11269,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794724037750,
-      "updatedAt": 1794771091453
+      "updatedAt": 1795980676436
     },
     {
       "id": "f26_204",
