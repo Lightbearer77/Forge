@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-29T19:36:08.197Z",
-  "updatedBy": "Claude",
+  "lastUpdated": "2026-11-29T19:41:16.587Z",
+  "updatedBy": "Forge",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -13946,25 +13946,6 @@
       "updatedAt": 1794844685234
     },
     {
-      "id": "ms6_03",
-      "name": "Protective order reviewed — proof gathered that it no longer applies, sent to friend",
-      "notes": "Single-task checkpoint — confirm current status, compile documentation, share with contact. Not an enforcement matter.",
-      "goal": "G2",
-      "month": "M12",
-      "dueDate": "2026-12-01",
-      "msTag": "MS12",
-      "msWeek": "MSW49",
-      "taskIds": [
-        "c01"
-      ],
-      "completed": false,
-      "completedAt": "",
-      "sortOrder": 0,
-      "deleted": false,
-      "createdAt": 1784316958081,
-      "updatedAt": 1795980957378
-    },
-    {
       "id": "ms9_04",
       "name": "Q3 identity checkpoint — one page on whether \"speaking up is permitted; the content is what matters\" has moved from effort toward default",
       "notes": "Manual checkpoint, no discrete task — a one-page reflection on whether \"speaking up is permitted; the content is what matters\" has moved from effort toward default.",
@@ -14001,6 +13982,25 @@
       "deleted": false,
       "createdAt": 1784393287371,
       "updatedAt": 1786728570260
+    },
+    {
+      "id": "ms6_03",
+      "name": "Protective order reviewed — proof gathered that it no longer applies, sent to friend",
+      "notes": "Single-task checkpoint — confirm current status, compile documentation, share with contact. Not an enforcement matter.",
+      "goal": "G2",
+      "month": "M12",
+      "dueDate": "2026-12-01",
+      "msTag": "MS12",
+      "msWeek": "MSW49",
+      "taskIds": [
+        "c01"
+      ],
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 0,
+      "deleted": false,
+      "createdAt": 1784316958081,
+      "updatedAt": 1795980957378
     },
     {
       "id": "ms6_01",
