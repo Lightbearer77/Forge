@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-30T16:11:00.309Z",
-  "updatedBy": "Claude",
+  "lastUpdated": "2026-11-30T16:19:43.469Z",
+  "updatedBy": "Forge",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -10567,7 +10567,7 @@
       "notes": "Milestone ms9_04 (L5). Written one-pager, not a score. Compare against the Q3 Maturity Assessment read. | Moved from 11-27 to 11-30 (Connor, Nov 29 milestone review): landing it by Monday evening.",
       "goal": "G1",
       "priority": "Mid",
-      "status": "in-progress",
+      "status": "done",
       "section": "Identity & Practice",
       "level": 0,
       "month": "M12",
@@ -10578,14 +10578,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-11-30",
       "sortOrder": 177,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1793903772078,
-      "updatedAt": 1795980957378
+      "updatedAt": 1796049498904
     },
     {
       "id": "f26_178",
