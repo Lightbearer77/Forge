@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-30T16:19:43.469Z",
-  "updatedBy": "Forge",
+  "lastUpdated": "2026-11-30T18:57:44.580Z",
+  "updatedBy": "Claude",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -8474,10 +8474,10 @@
     {
       "id": "f26_083",
       "name": "Confirm training block at 6+ months continuous",
-      "notes": "Verify the training block has run continuously for 6+ months without a break.",
+      "notes": "Verify the training block has run continuously for 6+ months without a break.\n[Nov 30] Closed on Connor's word. Block started Apr 7 (a02) and has run 4 hypertrophy sessions plus 1 light recovery cardio session a week. One full week off (about Oct 26-Nov 1) for a medical procedure, not lack of effort; Apr 7 to Oct 25 is about 28 weeks, over the 6-month bar even if that week is counted as a break. HabitNow's Exercise habit shows zero checked sessions in 5 other weeks (Apr 27, Jul 13, Aug 31, Sep 14, Sep 21), where days were left unresolved rather than skipped; treated as tracking lapses, unverified against a second log. The Dec 30 gate (6+ months logged) rests on the log, so keep checking sessions off. ms11_03 stays open for Connor to close.",
       "goal": "G3",
       "priority": "High",
-      "status": "in-progress",
+      "status": "done",
       "section": "Health & Body",
       "level": 0,
       "month": "M12",
@@ -8488,14 +8488,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-11-30",
       "sortOrder": 83,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1793930565558
+      "updatedAt": 1796065064387
     },
     {
       "id": "f26_084",
