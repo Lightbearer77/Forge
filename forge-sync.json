@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-30T18:57:44.580Z",
+  "lastUpdated": "2026-12-04T23:52:01.639Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -4482,16 +4482,16 @@
     {
       "id": "v05",
       "name": "Configure firewall (UFW) — allow only required ports",
-      "notes": "Set up UFW firewall rules allowing only the ports the server actually needs. | Re-dated Nov 8 (Connor, Q3 Trajectory Read): was 2026-06-24. Order: hardening first, backups after the 2TB drive returns to the pool at the KILL GATE (Dec 2).",
+      "notes": "Set up UFW firewall rules allowing only the ports the server actually needs. | Re-dated Nov 8 (Connor, Q3 Trajectory Read): was 2026-06-24. Order: hardening first, backups after the 2TB drive returns to the pool at the KILL GATE (Dec 2). | Dec 4 (Connor): server build moved to Q1 2027 (was 2026-11-24); it is a long build, not a Nu task.",
       "goal": "G1",
       "priority": "High",
       "status": "todo",
       "section": "Home Server",
       "level": 1,
-      "month": "M12",
-      "week": "W48",
+      "month": "M02",
+      "week": "W06",
       "startDate": "",
-      "dueDate": "2026-11-24",
+      "dueDate": "2027-02-12",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -4503,7 +4503,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784393287371,
-      "updatedAt": 1794186129757
+      "updatedAt": 1796428500000
     },
     {
       "id": "v06",
@@ -4612,16 +4612,16 @@
     {
       "id": "v10",
       "name": "Server up & running — Nextcloud/Syncthing",
-      "notes": "Capstone for the server chain. Done = functional as a server: usable as storage that replaces OneDrive and Google Drive. Not finished being worked on; the rest of the chain follows. Defined Nov 15 (Connor). Nothing was built before this date (the server had no NVMe).",
+      "notes": "Capstone for the server chain. Done = functional as a server: usable as storage that replaces OneDrive and Google Drive. Not finished being worked on; the rest of the chain follows. Defined Nov 15 (Connor). Nothing was built before this date (the server had no NVMe). | Dec 4 (Connor): server build moved to Q1 2027 (was 2026-12-02); it is a long build, not a Nu task.",
       "goal": "G1",
       "priority": "High",
       "status": "todo",
       "section": "Home Server",
       "level": 1,
-      "month": "M12",
-      "week": "W49",
+      "month": "M03",
+      "week": "W10",
       "startDate": "",
-      "dueDate": "2026-12-02",
+      "dueDate": "2027-03-12",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -4633,7 +4633,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784393287371,
-      "updatedAt": 1794771091453
+      "updatedAt": 1796428500000
     },
     {
       "id": "v11",
@@ -6572,16 +6572,16 @@
     {
       "id": "f26_017",
       "name": "Fail2ban configured — intrusion prevention active",
-      "notes": "Install and configure Fail2ban to automatically block repeated failed login attempts. | Re-dated Nov 8 (Connor, Q3 Trajectory Read): was 2026-07-28. Order: hardening first, backups after the 2TB drive returns to the pool at the KILL GATE (Dec 2).",
+      "notes": "Install and configure Fail2ban to automatically block repeated failed login attempts. | Re-dated Nov 8 (Connor, Q3 Trajectory Read): was 2026-07-28. Order: hardening first, backups after the 2TB drive returns to the pool at the KILL GATE (Dec 2). | Dec 4 (Connor): server build moved to Q1 2027 (was 2026-12-08); it is a long build, not a Nu task.",
       "goal": "G1",
       "priority": "Mid",
       "status": "todo",
       "section": "Home Server",
       "level": 0,
-      "month": "M13",
-      "week": "W50",
+      "month": "M03",
+      "week": "W08",
       "startDate": "",
-      "dueDate": "2026-12-08",
+      "dueDate": "2027-02-26",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -6593,7 +6593,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1794186129757
+      "updatedAt": 1796428500000
     },
     {
       "id": "f26_124",
@@ -6626,16 +6626,16 @@
     {
       "id": "f26_018",
       "name": "Automatic security updates configured (unattended-upgrades)",
-      "notes": "Set up unattended-upgrades so security patches install automatically.",
+      "notes": "Set up unattended-upgrades so security patches install automatically. | Dec 4 (Connor): server build moved to Q1 2027 (was 2026-07-30); it is a long build, not a Nu task.",
       "goal": "G1",
       "priority": "Mid",
       "status": "todo",
       "section": "Home Server",
       "level": 0,
-      "month": "",
-      "week": "",
+      "month": "M03",
+      "week": "W08",
       "startDate": "",
-      "dueDate": "2026-07-30",
+      "dueDate": "2027-02-26",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -6647,7 +6647,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1789088386260
+      "updatedAt": 1796428500000
     },
     {
       "id": "f26_125",
@@ -10672,17 +10672,17 @@
     },
     {
       "id": "f26_181",
-      "name": "Decide faith path: Asatru or Orthodox conversion",
-      "notes": "Decision of direction, not completion of a conversion. At the Nu Annual Reckoning: decide, or extend once — deliberately, with a new date. Deliberation happens in the conversion-study and belief projects; this task records the outcome only. Unblocks the G2 re-spine (f26_178) and the ⟂ fork sweep (f26_179).",
+      "name": "Visit a synagogue once (Shabbat morning), to see how it feels",
+      "notes": "Decision of direction, not completion of a conversion. At the Nu Annual Reckoning: decide, or extend once — deliberately, with a new date. Deliberation happens in the conversion-study and belief projects; this task records the outcome only. Unblocks the G2 re-spine (f26_178) and the ⟂ fork sweep (f26_179). | Dec 4 (Connor): moved from 2026-12-30 to 2027-01-09 and softened from a decision to a first visit, no commitment.",
       "goal": "G1",
       "priority": "High",
       "status": "todo",
       "section": "Identity & Practice",
       "level": 0,
-      "month": "M13",
-      "week": "W53",
+      "month": "M01",
+      "week": "W01",
       "startDate": "",
-      "dueDate": "2026-12-30",
+      "dueDate": "2027-01-09",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -10694,7 +10694,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1793939373773,
-      "updatedAt": 1793939373773
+      "updatedAt": 1796428500000
     },
     {
       "id": "f26_182",
@@ -11245,16 +11245,16 @@
     {
       "id": "f26_203",
       "name": "Score the G1 gate: home server baseline in place (firewall, automatic updates)",
-      "notes": "Checkpoint for ms13_02. Score it at the Nu Annual Reckoning: firewall (UFW) on, automatic updates on. | Nov 15 (Connor): legacy drive recovery removed from this gate; it is tracked by ms8_05 (end of Beta 2027). | Nov 29 (Connor, milestone review): blocked on v05 (firewall) and f26_018 (automatic updates) so the gate cannot be scored before its work. The server chain before them (v01 to v03, behind the NVMe image f26_204) gets dated once Connor sets the install date.",
+      "notes": "Checkpoint for ms13_02. Score it at the Nu Annual Reckoning: firewall (UFW) on, automatic updates on. | Nov 15 (Connor): legacy drive recovery removed from this gate; it is tracked by ms8_05 (end of Beta 2027). | Nov 29 (Connor, milestone review): blocked on v05 (firewall) and f26_018 (automatic updates) so the gate cannot be scored before its work. The server chain before them (v01 to v03, behind the NVMe image f26_204) gets dated once Connor sets the install date. | Dec 4 (Connor): moved from 2026-12-30 to 2027-03-25 with the server build.",
       "goal": "G1",
       "priority": "High",
       "status": "todo",
       "section": "Planning & Review",
       "level": 0,
-      "month": "M13",
-      "week": "W53",
+      "month": "M03",
+      "week": "W12",
       "startDate": "",
-      "dueDate": "2026-12-30",
+      "dueDate": "2027-03-25",
       "parentId": "",
       "blockedBy": [
         "f26_018",
@@ -11269,7 +11269,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794724037750,
-      "updatedAt": 1795980676436
+      "updatedAt": 1796428500000
     },
     {
       "id": "f26_204",
@@ -14121,13 +14121,13 @@
     },
     {
       "id": "ms13_01",
-      "name": "Decide faith path: Asatru or Orthodox conversion",
-      "notes": "Single-task checkpoint — a decision of direction, not completion of a conversion. Decide at the Nu Annual Reckoning, or extend once, deliberately, with a new date. Unblocks the G2 re-spine and the ⟂ fork sweep.",
+      "name": "Visit a synagogue once, to see how it feels (no commitment)",
+      "notes": "Single-task checkpoint. Dec 4 (Connor): softened from 'Decide faith path: Asatru or Orthodox conversion' (was due 2026-12-30) to a first visit, to see how it feels before committing to a faith. Moved from 2026-12-30 to 2027-01-09. The decision itself is not scheduled; the G2 re-spine and the fork sweep stay open until it is.",
       "goal": "G1",
-      "month": "M13",
-      "dueDate": "2026-12-30",
-      "msTag": "MS13",
-      "msWeek": "MSW53",
+      "month": "M01",
+      "dueDate": "2027-01-09",
+      "msTag": "MS2027",
+      "msWeek": "MSW01",
       "taskIds": [
         "f26_181"
       ],
@@ -14136,17 +14136,17 @@
       "sortOrder": 0,
       "deleted": false,
       "createdAt": 1793939373773,
-      "updatedAt": 1793939373773
+      "updatedAt": 1796428500000
     },
     {
       "id": "ms13_02",
       "name": "G1 2026 gate: home server baseline in place — firewall and automatic updates on",
-      "notes": "Ratified Nov 13, 2026. Single-task checkpoint (f26_203). The G1 line for the 2026 annual gate; the Q4 brief cites it. Completion is manual. | Nov 15 (Connor): dropped 'legacy drive recovery resolved' from the gate; the journal search moved to ms8_05 (end of Beta 2027).",
+      "notes": "Ratified Nov 13, 2026. Single-task checkpoint (f26_203). The G1 line for the 2026 annual gate; the Q4 brief cites it. Completion is manual. | Nov 15 (Connor): dropped 'legacy drive recovery resolved' from the gate; the journal search moved to ms8_05 (end of Beta 2027). | Dec 4 (Connor): server build moved to Q1 2027; gate moved from 2026-12-30 to 2027-03-25 (end of Gamma). A dated move, not a silent carry.",
       "goal": "G1",
-      "month": "M13",
-      "dueDate": "2026-12-30",
-      "msTag": "MS13",
-      "msWeek": "MSW53",
+      "month": "M03",
+      "dueDate": "2027-03-25",
+      "msTag": "MS2027",
+      "msWeek": "MSW12",
       "taskIds": [
         "f26_203"
       ],
@@ -14155,7 +14155,7 @@
       "sortOrder": 0,
       "deleted": false,
       "createdAt": 1794724037750,
-      "updatedAt": 1794771091453
+      "updatedAt": 1796428500000
     },
     {
       "id": "ms8_02",
