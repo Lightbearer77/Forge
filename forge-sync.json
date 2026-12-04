@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-04T23:52:01.639Z",
-  "updatedBy": "Claude",
+  "lastUpdated": "2026-12-04T23:52:42.347Z",
+  "updatedBy": "Forge",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -14139,25 +14139,6 @@
       "updatedAt": 1796428500000
     },
     {
-      "id": "ms13_02",
-      "name": "G1 2026 gate: home server baseline in place — firewall and automatic updates on",
-      "notes": "Ratified Nov 13, 2026. Single-task checkpoint (f26_203). The G1 line for the 2026 annual gate; the Q4 brief cites it. Completion is manual. | Nov 15 (Connor): dropped 'legacy drive recovery resolved' from the gate; the journal search moved to ms8_05 (end of Beta 2027). | Dec 4 (Connor): server build moved to Q1 2027; gate moved from 2026-12-30 to 2027-03-25 (end of Gamma). A dated move, not a silent carry.",
-      "goal": "G1",
-      "month": "M03",
-      "dueDate": "2027-03-25",
-      "msTag": "MS2027",
-      "msWeek": "MSW12",
-      "taskIds": [
-        "f26_203"
-      ],
-      "completed": false,
-      "completedAt": "",
-      "sortOrder": 0,
-      "deleted": false,
-      "createdAt": 1794724037750,
-      "updatedAt": 1796428500000
-    },
-    {
       "id": "ms8_02",
       "name": "Bloodwork + EKG findings actioned (new PCP review)",
       "notes": "Single-task checkpoint — follow-through on Dr. Kendell's action items from the bloodwork/EKG review. | Dated move Nov 15 (Connor): first draw incomplete; Dr. Kendell out of network; redraw chain f26_172 > f26_213 > f26_214 > f26_215. Moved from 2026-11-25 to 2027-01-28.",
@@ -14213,6 +14194,25 @@
       "deleted": false,
       "createdAt": 1785859437942,
       "updatedAt": 1794771828602
+    },
+    {
+      "id": "ms13_02",
+      "name": "G1 2026 gate: home server baseline in place — firewall and automatic updates on",
+      "notes": "Ratified Nov 13, 2026. Single-task checkpoint (f26_203). The G1 line for the 2026 annual gate; the Q4 brief cites it. Completion is manual. | Nov 15 (Connor): dropped 'legacy drive recovery resolved' from the gate; the journal search moved to ms8_05 (end of Beta 2027). | Dec 4 (Connor): server build moved to Q1 2027; gate moved from 2026-12-30 to 2027-03-25 (end of Gamma). A dated move, not a silent carry.",
+      "goal": "G1",
+      "month": "M03",
+      "dueDate": "2027-03-25",
+      "msTag": "MS2027",
+      "msWeek": "MSW12",
+      "taskIds": [
+        "f26_203"
+      ],
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 0,
+      "deleted": false,
+      "createdAt": 1794724037750,
+      "updatedAt": 1796428500000
     }
   ],
   "runes": [
