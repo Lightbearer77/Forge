@@ -10596,19 +10596,19 @@
     {
       "id": "f26_178",
       "name": "Re-spine G2 long-range plans (5, 10, 20-year) to the decided path",
-      "notes": "Split from f26_140. Rebuild the 2026-2030 G2 plan spine (tribe, oath, home location, cultural integration, vetting → non-negotiables); create the 2026-2046 G2 plan; reconcile the 2026-2036 G2 plan. Opus session.",
+      "notes": "Split from f26_140. Rebuild the 2026-2030 G2 plan spine (tribe, oath, home location, cultural integration, vetting → non-negotiables); create the 2026-2046 G2 plan; reconcile the 2026-2036 G2 plan. Opus session. | Moved from 2027-01-28 to undated (Connor, Dec 4): it waits on the path being decided, not on the Jan 9 visit. Now blocked on f26_255 (Jan 16 check-in); date it once the path is decided.",
       "goal": "G1",
       "priority": "High",
-      "status": "todo",
+      "status": "backlog",
       "section": "Planning & Review",
       "level": 0,
-      "month": "M01",
-      "week": "W04",
+      "month": "",
+      "week": "",
       "startDate": "",
-      "dueDate": "2027-01-28",
+      "dueDate": "",
       "parentId": "",
       "blockedBy": [
-        "f26_181"
+        "f26_255"
       ],
       "milestone": false,
       "recurrence": "none",
@@ -10619,24 +10619,24 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1793939373773,
-      "updatedAt": 1793939373773
+      "updatedAt": 1796433514938
     },
     {
       "id": "f26_179",
       "name": "Resolve every ⟂ fork tag across Master Plans",
-      "notes": "Done = the Mini-Analysis fork counter reads 0. Rewrite each tagged line to the decided path, remove its tag, and remove each file's \"Fork tags\" legend line last. If the path renames G2, run the vault-wide rename in the same pass.",
+      "notes": "Done = the Mini-Analysis fork counter reads 0. Rewrite each tagged line to the decided path, remove its tag, and remove each file's \"Fork tags\" legend line last. If the path renames G2, run the vault-wide rename in the same pass. | Moved from 2027-02-25 to undated (Connor, Dec 4): it waits on the path being decided, not on the Jan 9 visit. Now blocked on f26_255 (Jan 16 check-in); date it once the path is decided.",
       "goal": "G1",
       "priority": "Mid",
-      "status": "todo",
+      "status": "backlog",
       "section": "Planning & Review",
       "level": 0,
-      "month": "M02",
-      "week": "W08",
+      "month": "",
+      "week": "",
       "startDate": "",
-      "dueDate": "2027-02-25",
+      "dueDate": "",
       "parentId": "",
       "blockedBy": [
-        "f26_181",
+        "f26_255",
         "f26_178"
       ],
       "milestone": false,
@@ -10648,7 +10648,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1793939373773,
-      "updatedAt": 1793939373773
+      "updatedAt": 1796433514938
     },
     {
       "id": "f26_180",
@@ -10679,7 +10679,7 @@
     {
       "id": "f26_181",
       "name": "Visit a synagogue once (Shabbat morning), to see how it feels",
-      "notes": "Decision of direction, not completion of a conversion. At the Nu Annual Reckoning: decide, or extend once — deliberately, with a new date. Deliberation happens in the conversion-study and belief projects; this task records the outcome only. Unblocks the G2 re-spine (f26_178) and the ⟂ fork sweep (f26_179). | Dec 4 (Connor): moved from 2026-12-30 to 2027-01-09 and softened from a decision to a first visit, no commitment.",
+      "notes": "First visit to a synagogue (Shabbat morning), to see how it feels. No commitment and no decision is due from it. The next step is picked at the check-in, f26_255 (Jan 16, 2027). | Dec 4 (Connor): moved from 2026-12-30 to 2027-01-09 and softened from a decision to a first visit. Dec 4: removed the old 'decide at the Nu Annual Reckoning' note and moved the unblocking of the G2 re-spine and fork sweep to f26_255.",
       "goal": "G1",
       "priority": "High",
       "status": "todo",
@@ -10700,7 +10700,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1793939373773,
-      "updatedAt": 1796428500000
+      "updatedAt": 1796433514938
     },
     {
       "id": "f26_182",
@@ -12618,6 +12618,34 @@
       "deleted": false,
       "createdAt": 1795977756473,
       "updatedAt": 1795977756473
+    },
+    {
+      "id": "f26_255",
+      "name": "Faith-path check-in: after the synagogue visit, pick the next step (another visit, decide, or keep waiting)",
+      "notes": "Soft check-in, not a deadline to commit. A week after the f26_181 visit, write down where it left you and choose one: visit again, decide the path, or keep waiting with a new check-in date set deliberately. Deliberation happens in the conversion-study and belief projects; this task records the next step only. Unblocks the G2 re-spine (f26_178) and the ⟂ fork sweep (f26_179). Added Dec 4 (Connor).",
+      "goal": "G1",
+      "priority": "Mid",
+      "status": "todo",
+      "section": "Identity & Practice",
+      "level": 0,
+      "month": "M01",
+      "week": "W02",
+      "startDate": "",
+      "dueDate": "2027-01-16",
+      "parentId": "",
+      "blockedBy": [
+        "f26_181"
+      ],
+      "milestone": false,
+      "recurrence": "none",
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 255,
+      "flag": "",
+      "flagDate": "",
+      "deleted": false,
+      "createdAt": 1796433514938,
+      "updatedAt": 1796433514938
     }
   ],
   "milestones": [
