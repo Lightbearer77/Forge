@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-05T22:20:17.133Z",
+  "lastUpdated": "2026-12-05T22:23:22.812Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -12257,17 +12257,17 @@
     },
     {
       "id": "f26_241",
-      "name": "Gun range session at Firearms Pro (Thu 6pm)",
-      "notes": "Thu Nov 19, 6:00pm, Firearms Pro, 990 W Hill Field Rd, Layton (open until 8pm; phone 801-546-4867). Session goal (Connor, Nov 16): general knowledge and safe handling of the firearm, plus accuracy. Before: call to confirm lane availability, last-lane cutoff and handling rules; buy ammo there or on the Thursday shopping run (can't be a week ahead); stage eye and ear protection, targets and cleaning kit the night before. After: clean the same day, log the date and what was worked on for G3. Booked around the 9/80A schedule: the next two weekends are full. | Missed (Connor, Dec 4): there was no time for the Nov 19 session. Moved from 2026-11-19 to unscheduled; plan the next session in the month-transition gun-range block.",
+      "name": "Gun range session at Firearms Pro (Sat Dec 12): handgun accuracy",
+      "notes": "Thu Nov 19, 6:00pm, Firearms Pro, 990 W Hill Field Rd, Layton (open until 8pm; phone 801-546-4867). Session goal (Connor, Nov 16): general knowledge and safe handling of the firearm, plus accuracy. Before: call to confirm lane availability, last-lane cutoff and handling rules; buy ammo there or on the Thursday shopping run (can't be a week ahead); stage eye and ear protection, targets and cleaning kit the night before. After: clean the same day, log the date and what was worked on for G3. Booked around the 9/80A schedule: the next two weekends are full. | Missed (Connor, Dec 4): there was no time for the Nov 19 session. Moved from 2026-11-19 to unscheduled; plan the next session in the month-transition gun-range block.\n[Dec 5] Scheduled Sat Dec 12 (Connor): Sunday is closed there, and Saturday daytime stays open until the Jan 9 synagogue visit. Session goal: handgun accuracy. Directory listing shows Saturday 10am-6pm (unconfirmed): call to confirm Saturday hours, lane availability and last-lane cutoff. Ammo can be bought there that day. Eye and ear protection, targets and cleaning kit staged the night before; clean the same day; log the date and what was worked on for G3. Moved from unscheduled to 2026-12-12.",
       "goal": "G3",
       "priority": "Mid",
-      "status": "backlog",
+      "status": "todo",
       "section": "Health & Body",
       "level": 0,
-      "month": "",
-      "week": "",
+      "month": "M13",
+      "week": "W50",
       "startDate": "",
-      "dueDate": "",
+      "dueDate": "2026-12-12",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -12279,7 +12279,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794888015877,
-      "updatedAt": 1796433190296
+      "updatedAt": 1796509402620
     },
     {
       "id": "f26_242",
