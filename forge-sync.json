@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-05T01:13:10.000Z",
-  "updatedBy": "Claude",
+  "lastUpdated": "2026-12-05T01:13:45.472Z",
+  "updatedBy": "Forge",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -12639,6 +12639,44 @@
       "updatedAt": 1784582884128
     },
     {
+      "id": "ms5_11",
+      "name": "Sign and print the Longhouse Oath — bring to next meetup",
+      "notes": "Single-task checkpoint — print and formally sign the founding oath document; precedes the first ritual reading. | Moved from 2026-05-31 to unscheduled. Postponed Dec 4 (Connor): the oath waits on the faith-path decision and on when the tribe is ready; no date until then.",
+      "goal": "G2",
+      "month": "",
+      "dueDate": "",
+      "msTag": "MS2027",
+      "msWeek": "",
+      "taskIds": [
+        "f26_078"
+      ],
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 0,
+      "deleted": false,
+      "createdAt": 1784316958081,
+      "updatedAt": 1796431946293
+    },
+    {
+      "id": "ms5_12",
+      "name": "Schedule the first elevated ritual gathering (read oath aloud)",
+      "notes": "Single-task checkpoint — set a date for the first formal gathering where the oath is read aloud to the group. | Moved from 2026-05-31 to unscheduled. Postponed Dec 4 (Connor): the oath waits on the faith-path decision and on when the tribe is ready; no date until then.",
+      "goal": "G2",
+      "month": "",
+      "dueDate": "",
+      "msTag": "MS2027",
+      "msWeek": "",
+      "taskIds": [
+        "b26"
+      ],
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 0,
+      "deleted": false,
+      "createdAt": 1784316958081,
+      "updatedAt": 1796431946293
+    },
+    {
       "id": "ms6_02",
       "name": "",
       "notes": "",
@@ -12744,26 +12782,6 @@
       "deleted": false,
       "createdAt": 1784393287371,
       "updatedAt": 1786728570260
-    },
-    {
-      "id": "ms9_06",
-      "name": "Bury the Chest v1 — 3-2-1 backup protocol defined and running across Qubes + server",
-      "notes": "Aggregate of two tasks — full data backup protocol and an encrypted offsite copy, both tracing back to the lesson that no backup protocol existed before the drive-recovery effort. | Dec 4 (Connor): Bury the Chest runs across Qubes + server, so it waits for the server build. Dated 2027-03-26, after server up (v10, 2027-03-12). Was unscheduled.",
-      "goal": "G1",
-      "month": "M04",
-      "dueDate": "2027-03-26",
-      "msTag": "MS2027",
-      "msWeek": "MSW12",
-      "taskIds": [
-        "v22",
-        "f26_021"
-      ],
-      "completed": false,
-      "completedAt": "",
-      "sortOrder": 0,
-      "deleted": false,
-      "createdAt": 1785859437942,
-      "updatedAt": 1796431946293
     },
     {
       "id": "ms10_04",
@@ -13578,44 +13596,6 @@
       "updatedAt": 1796431946293
     },
     {
-      "id": "ms5_11",
-      "name": "Sign and print the Longhouse Oath — bring to next meetup",
-      "notes": "Single-task checkpoint — print and formally sign the founding oath document; precedes the first ritual reading. | Moved from 2026-05-31 to unscheduled. Postponed Dec 4 (Connor): the oath waits on the faith-path decision and on when the tribe is ready; no date until then.",
-      "goal": "G2",
-      "month": "",
-      "dueDate": "",
-      "msTag": "MS2027",
-      "msWeek": "",
-      "taskIds": [
-        "f26_078"
-      ],
-      "completed": false,
-      "completedAt": "",
-      "sortOrder": 0,
-      "deleted": false,
-      "createdAt": 1784316958081,
-      "updatedAt": 1796431946293
-    },
-    {
-      "id": "ms5_12",
-      "name": "Schedule the first elevated ritual gathering (read oath aloud)",
-      "notes": "Single-task checkpoint — set a date for the first formal gathering where the oath is read aloud to the group. | Moved from 2026-05-31 to unscheduled. Postponed Dec 4 (Connor): the oath waits on the faith-path decision and on when the tribe is ready; no date until then.",
-      "goal": "G2",
-      "month": "",
-      "dueDate": "",
-      "msTag": "MS2027",
-      "msWeek": "",
-      "taskIds": [
-        "b26"
-      ],
-      "completed": false,
-      "completedAt": "",
-      "sortOrder": 0,
-      "deleted": false,
-      "createdAt": 1784316958081,
-      "updatedAt": 1796431946293
-    },
-    {
       "id": "ms5_14",
       "name": "Complete first full month gym attendance review",
       "notes": "Single-task checkpoint — first 30-day gym attendance review, gated on the training block start.",
@@ -14029,22 +14009,23 @@
       "updatedAt": 1796433134954
     },
     {
-      "id": "ms9_02",
-      "name": "Supplementation v1 locked against DNA + lab results",
-      "notes": "Single-task checkpoint — finalize the first supplement stack, informed by DNA results and lab work. | Moved from 2026-12-02 to 2026-12-23 (Connor, Dec 4 Mu close sweep): a dated move, not a silent carry.",
-      "goal": "G3",
+      "id": "ms11_04",
+      "name": "aMCC season: live on the balls of your feet. Approach reps logged, taken over avoided",
+      "notes": "Successor to the Assertive Correction Season (ms9_03, closed on self-report), broadened Nov 15 from Assertive Calibration to approach behavior (outgoing, confident, proactive; social and non-social reps). Tracked with the Rep:: line in the Daily Recap (type, entry quality clean/hesitated/no-go, go cue, resistance, felt after). The aMCC idea is the rationale for the practice, not a measured result. Mu goal: record the practice and optimize the data collection where it falls short. Nov 15 (Connor): Mu target in the EoM brief is at least 80% of logged approach opportunities taken (clean or hesitated) over avoided (no-go), social reps on their own line; confirm it as the criterion and the Outcome Scoreboard measure at the Nov 22 baseline read (f26_136). | Moved from Nov 4 to the end of Mu, Dec 2 (Connor, Nov 2): few assert opportunities lately; baseline read f26_136 moved to Nov 22. | Moved from 2026-12-02 to 2026-12-21 (Connor, Dec 4 Mu close sweep): a dated move, not a silent carry.",
+      "goal": "G1",
       "month": "M13",
-      "dueDate": "2026-12-23",
+      "dueDate": "2026-12-21",
       "msTag": "MS13",
       "msWeek": "MSW52",
       "taskIds": [
-        "f26_046"
+        "f26_135",
+        "f26_136"
       ],
       "completed": false,
       "completedAt": "",
       "sortOrder": 0,
       "deleted": false,
-      "createdAt": 1784393287371,
+      "createdAt": 1792265683750,
       "updatedAt": 1796433134954
     },
     {
@@ -14067,23 +14048,22 @@
       "updatedAt": 1796433134954
     },
     {
-      "id": "ms11_04",
-      "name": "aMCC season: live on the balls of your feet. Approach reps logged, taken over avoided",
-      "notes": "Successor to the Assertive Correction Season (ms9_03, closed on self-report), broadened Nov 15 from Assertive Calibration to approach behavior (outgoing, confident, proactive; social and non-social reps). Tracked with the Rep:: line in the Daily Recap (type, entry quality clean/hesitated/no-go, go cue, resistance, felt after). The aMCC idea is the rationale for the practice, not a measured result. Mu goal: record the practice and optimize the data collection where it falls short. Nov 15 (Connor): Mu target in the EoM brief is at least 80% of logged approach opportunities taken (clean or hesitated) over avoided (no-go), social reps on their own line; confirm it as the criterion and the Outcome Scoreboard measure at the Nov 22 baseline read (f26_136). | Moved from Nov 4 to the end of Mu, Dec 2 (Connor, Nov 2): few assert opportunities lately; baseline read f26_136 moved to Nov 22. | Moved from 2026-12-02 to 2026-12-21 (Connor, Dec 4 Mu close sweep): a dated move, not a silent carry.",
-      "goal": "G1",
+      "id": "ms9_02",
+      "name": "Supplementation v1 locked against DNA + lab results",
+      "notes": "Single-task checkpoint — finalize the first supplement stack, informed by DNA results and lab work. | Moved from 2026-12-02 to 2026-12-23 (Connor, Dec 4 Mu close sweep): a dated move, not a silent carry.",
+      "goal": "G3",
       "month": "M13",
-      "dueDate": "2026-12-21",
+      "dueDate": "2026-12-23",
       "msTag": "MS13",
       "msWeek": "MSW52",
       "taskIds": [
-        "f26_135",
-        "f26_136"
+        "f26_046"
       ],
       "completed": false,
       "completedAt": "",
       "sortOrder": 0,
       "deleted": false,
-      "createdAt": 1792265683750,
+      "createdAt": 1784393287371,
       "updatedAt": 1796433134954
     },
     {
@@ -14219,6 +14199,26 @@
       "deleted": false,
       "createdAt": 1794724037750,
       "updatedAt": 1796428500000
+    },
+    {
+      "id": "ms9_06",
+      "name": "Bury the Chest v1 — 3-2-1 backup protocol defined and running across Qubes + server",
+      "notes": "Aggregate of two tasks — full data backup protocol and an encrypted offsite copy, both tracing back to the lesson that no backup protocol existed before the drive-recovery effort. | Dec 4 (Connor): Bury the Chest runs across Qubes + server, so it waits for the server build. Dated 2027-03-26, after server up (v10, 2027-03-12). Was unscheduled.",
+      "goal": "G1",
+      "month": "M04",
+      "dueDate": "2027-03-26",
+      "msTag": "MS2027",
+      "msWeek": "MSW12",
+      "taskIds": [
+        "v22",
+        "f26_021"
+      ],
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 0,
+      "deleted": false,
+      "createdAt": 1785859437942,
+      "updatedAt": 1796431946293
     }
   ],
   "runes": [
