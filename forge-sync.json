@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-05T01:15:34.000Z",
+  "lastUpdated": "2026-12-05T18:51:31.571Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -4374,16 +4374,16 @@
     {
       "id": "v01",
       "name": "Install OS — Devuan",
-      "notes": "First step of the home server build: install a headless Linux server OS on the newly-assembled hardware (Ryzen 9 7900X / TUF X870), before network, SSH, or storage configuration begins.",
+      "notes": "First step of the home server build: install a headless Linux server OS on the newly-assembled hardware (Ryzen 9 7900X / TUF X870), before network, SSH, or storage configuration begins. | Dec 5 (Connor, handoff): imaging gate closed; cleared to reformat the NVMe and start the build. Reformatting is the first step of this install. Before wiping: check the target against the drive identifiers in the record file, and (suggested) unplug Tardis and the USB stick for the install. Cleared the stale 2026-06-08 date; undated until the install date is set.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Home Server",
       "level": 1,
-      "month": "M06",
-      "week": "W24",
+      "month": "",
+      "week": "",
       "startDate": "",
-      "dueDate": "2026-06-08",
+      "dueDate": "",
       "parentId": "",
       "blockedBy": [
         "f26_204"
@@ -4397,7 +4397,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784393287371,
-      "updatedAt": 1794771091453
+      "updatedAt": 1796496690986
     },
     {
       "id": "v02",
@@ -4454,7 +4454,7 @@
     {
       "id": "v04",
       "name": "Format and mount drives — ZFS pool or RAID configuration",
-      "notes": "Blocked by r07 — the 2TB recovery target must not be formatted until the kill gate clears. | Re-blocked Nov 15 (Connor): waits on the 2TB release (f26_207), not the Feb 2027 journal gate (r07).",
+      "notes": "Blocked by r07 — the 2TB recovery target must not be formatted until the kill gate clears. | Re-blocked Nov 15 (Connor): waits on the 2TB release (f26_207), not the Feb 2027 journal gate (r07). | Dec 5 (handoff): Tardis is NOT a pool drive. Do not format, fill or repurpose it; it holds the NVMe image, the 2TB drive image and the carving output until the keep-or-delete date (f26_256).",
       "goal": "G1",
       "priority": "High",
       "status": "backlog",
@@ -4477,7 +4477,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784393287371,
-      "updatedAt": 1794771828602
+      "updatedAt": 1796496690986
     },
     {
       "id": "v05",
@@ -5396,7 +5396,7 @@
     {
       "id": "r08",
       "name": "NVMe image carve (journal): attempt once or write off; TRIM likely already decided this",
-      "notes": "One attempt at recovering the journal from the Seagate image of the NVMe (f26_204); TRIM likely already destroyed the data, so this may just confirm it's unrecoverable. Backlogged Nov 15 (Connor): carve after the server is up; scheduled at f26_205. Was: attempt recovery on the old Qubes boot NVMe (due 08-24).",
+      "notes": "One attempt at recovering the journal from the Seagate image of the NVMe (f26_204); TRIM likely already destroyed the data, so this may just confirm it's unrecoverable. Backlogged Nov 15 (Connor): carve after the server is up; scheduled at f26_205. Was: attempt recovery on the old Qubes boot NVMe (due 08-24). | Dec 5 (Connor, handoff): image is ready and verified. Search the image only, never a drive. The old home volume is encrypted: unlock it from the image read-only with its passphrase and search the unlocked volume, because carving the locked area finds only ciphertext.",
       "goal": "G1",
       "priority": "Low",
       "status": "backlog",
@@ -5419,7 +5419,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1785859437942,
-      "updatedAt": 1794770813103
+      "updatedAt": 1796496690986
     },
     {
       "id": "t_1787781509736_o82wu4",
@@ -11280,7 +11280,7 @@
     {
       "id": "f26_204",
       "name": "Image the NVMe (Samsung 990 EVO Plus 1TB) to the Seagate and verify the hash",
-      "notes": "Gate before the NVMe is reformatted for the server build. Boot a live USB, leave the NVMe unmounted, set it read-only (blockdev --setro), image the WHOLE device to the Seagate (ddrescue -S), then SHA-256 the source device and the image; the two must match. Record the hash and the drive serial next to the image. Keep the Seagate protected until the journal search is done (ms8_05). Decided Nov 15 (Connor): server first, journal search backlogged. | Marked done Dec 4 (Connor's word; the actual completion date was not logged).",
+      "notes": "Gate before the NVMe is reformatted for the server build. Boot a live USB, leave the NVMe unmounted, set it read-only (blockdev --setro), image the WHOLE device to the Seagate (ddrescue -S), then SHA-256 the source device and the image; the two must match. Record the hash and the drive serial next to the image. Keep the Seagate protected until the journal search is done (ms8_05). Decided Nov 15 (Connor): server first, journal search backlogged. | Marked done Dec 4 (Connor's word; the actual completion date was not logged). | Dec 5 (Connor, handoff): verified. Whole device imaged with ddrescue, source read-only, 100% rescued, 0 bad areas; SHA-256 of source and image match. Two byte-for-byte verified copies: Tardis (the Seagate 4TB) and a USB stick (label imgcopy), each with image, map and record file (.txt: hash and drive identifiers). The image is about 931.5G apparent, about 17.5G real data.",
       "goal": "G1",
       "priority": "High",
       "status": "done",
@@ -11301,7 +11301,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794770813103,
-      "updatedAt": 1796433134954
+      "updatedAt": 1796496690986
     },
     {
       "id": "f26_205",
@@ -11334,7 +11334,7 @@
     {
       "id": "f26_206",
       "name": "SMART check the 2TB drive (long self-test); quick SMART read on the Seagate (Tardis) too",
-      "notes": "Check 2 before the 2TB is wiped and released. Install smartmontools in the debian-13-xfce template (sudo apt install -y smartmontools), shut the template down, restart recovery-work, attach the 2TB via the Sabrent, lsblk for its letter. Quick read: sudo smartctl -a -d sat /dev/sdX (retry without -d sat if it errors). Long test: sudo smartctl -t long -d sat /dev/sdX (about 4-6 hours, keep it powered and connected), then smartctl -l selftest. Pass = overall PASSED; attributes 5, 197, 198, 187 all 0; long test completed without error; Power_On_Hours not extreme; rising UDMA_CRC_Error_Count points at the cable or Sabrent, not the disk. Paste the attribute numbers to Claude. Also a quick SMART read on Tardis: it has dropped out once and will hold the only copy of the raw image (and the NVMe image). Check 1 (ddrescue map 100% rescued, 0 B bad) passed Nov 15 (Connor). | Moved from 2026-11-21 to 2027-01-15 (Connor, Dec 4): server work is Q1 2027. Date is a placeholder until the install date is set.",
+      "notes": "Check 2 before the 2TB is wiped and released. Install smartmontools in the debian-13-xfce template (sudo apt install -y smartmontools), shut the template down, restart recovery-work, attach the 2TB via the Sabrent, lsblk for its letter. Quick read: sudo smartctl -a -d sat /dev/sdX (retry without -d sat if it errors). Long test: sudo smartctl -t long -d sat /dev/sdX (about 4-6 hours, keep it powered and connected), then smartctl -l selftest. Pass = overall PASSED; attributes 5, 197, 198, 187 all 0; long test completed without error; Power_On_Hours not extreme; rising UDMA_CRC_Error_Count points at the cable or Sabrent, not the disk. Paste the attribute numbers to Claude. Also a quick SMART read on Tardis: it has dropped out once and will hold the only copy of the raw image (and the NVMe image). Check 1 (ddrescue map 100% rescued, 0 B bad) passed Nov 15 (Connor). | Moved from 2026-11-21 to 2027-01-15 (Connor, Dec 4): server work is Q1 2027. Date is a placeholder until the install date is set. | Dec 5 (handoff): the NVMe image now has a second verified copy on a USB stick; Tardis is still the only copy on a proper drive (f26_257).",
       "goal": "G1",
       "priority": "High",
       "status": "todo",
@@ -11355,7 +11355,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794771828602,
-      "updatedAt": 1796433134954
+      "updatedAt": 1796496690986
     },
     {
       "id": "f26_207",
@@ -12646,6 +12646,58 @@
       "deleted": false,
       "createdAt": 1796433514938,
       "updatedAt": 1796433514938
+    },
+    {
+      "id": "f26_256",
+      "name": "Keep-or-delete decision: the NVMe image copies (hard date)",
+      "notes": "From the Dec 5 handoff. Until this is decided: keep both verified copies; Tardis is protected (no filling, reformatting or repurposing; it also holds the 2TB drive image and carving output); keep the old home volume's passphrase as long as the image exists. Decide keep or delete on this date even if the journal search has slipped; keeping means setting a new hard date. Date = journal search target, end of Beta 2027 (r07, ms8_05).",
+      "goal": "G1",
+      "priority": "High",
+      "status": "todo",
+      "section": "Home Server",
+      "level": 0,
+      "month": "M02",
+      "week": "W08",
+      "startDate": "",
+      "dueDate": "2027-02-25",
+      "parentId": "",
+      "blockedBy": [],
+      "milestone": false,
+      "recurrence": "none",
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 256,
+      "flag": "",
+      "flagDate": "",
+      "deleted": false,
+      "createdAt": 1796496690986,
+      "updatedAt": 1796496690986
+    },
+    {
+      "id": "f26_257",
+      "name": "Move the second NVMe image copy from the USB stick to a proper drive",
+      "notes": "From the Dec 5 handoff: the stick is a short-term second copy. Move image, map, record file and copy log when convenient, to a drive other than Tardis, and verify byte-for-byte before clearing the stick.",
+      "goal": "G1",
+      "priority": "Mid",
+      "status": "backlog",
+      "section": "Home Server",
+      "level": 0,
+      "month": "",
+      "week": "",
+      "startDate": "",
+      "dueDate": "",
+      "parentId": "",
+      "blockedBy": [],
+      "milestone": false,
+      "recurrence": "none",
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 257,
+      "flag": "",
+      "flagDate": "",
+      "deleted": false,
+      "createdAt": 1796496690986,
+      "updatedAt": 1796496690986
     }
   ],
   "milestones": [
