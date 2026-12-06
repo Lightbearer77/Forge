@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-05T23:33:47.769Z",
-  "updatedBy": "Forge",
+  "lastUpdated": "2026-12-06T00:45:07.978Z",
+  "updatedBy": "Claude",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -11069,10 +11069,10 @@
     {
       "id": "f26_196",
       "name": "Fix Productivity system duplicates",
-      "notes": "Remotely Save is creating duplicates that are being sent to Google Drive, cluttering the drive and making it harder for Claude to parse information. Make sure information is overwritten, not duplicated. From the Tasks-app inbox (Nov 8).\n[Nov 15] Drive cleanup done: Tasks and Old Tasks folders are one copy per file, and the Templates folder went from 391 files to 17 (one newest copy per title; 374 same-name copies and stale older versions trashed, recoverable from Drive trash for 30 days). Loop test: no new copies appeared in about 75 minutes with no edits. Not yet proven: whether edits during a sync recreate duplicates. Left open for that reason; check the three folders for same-name copies after a normal day of edits and close this if none appear. Remotely Save pushes local to Drive only, so the vault side is unchanged.",
+      "notes": "Remotely Save is creating duplicates that are being sent to Google Drive, cluttering the drive and making it harder for Claude to parse information. Make sure information is overwritten, not duplicated. From the Tasks-app inbox (Nov 8).\n[Nov 15] Drive cleanup done: Tasks and Old Tasks folders are one copy per file, and the Templates folder went from 391 files to 17 (one newest copy per title; 374 same-name copies and stale older versions trashed, recoverable from Drive trash for 30 days). Loop test: no new copies appeared in about 75 minutes with no edits. Not yet proven: whether edits during a sync recreate duplicates. Left open for that reason; check the three folders for same-name copies after a normal day of edits and close this if none appear. Remotely Save pushes local to Drive only, so the vault side is unchanged.\n[Dec 5] Loop is BACK, not fixed. Cause found from a Remotely Save sync-plan export: for paths that already have several same-name files on Drive, the plugin resolves the remote to an older copy that differs from the one it recorded after its last upload, flags a conflict (conflict_modified_then_keep_local), and uploads the local file again as a NEW file. Every edit to a duplicated path adds a copy (MCI Nu 3 had 6 copies in one day). 15 paths were in the loop (Master Priority List, Master Milestones, EoM - Mu 2026, MCI Nu 3, 11 files under Master Plans). Settings: Incremental Push, newer version survives, auto-run/on-save off, Smart Conflict PRO on. Next steps for the session that works this: (1) trash all but the newest copy of each affected file in Drive, (2) sync, edit a note, sync again and check for new copies, (3) if copies still appear, try Delete Prev Sync Details so the plugin rebuilds its records from Drive, (4) the stale remote copy 00. Archive/Old Tasks/Master Priority List.md can be trashed. Do NOT use 'Clear Duplicated Files By Smart Conflict' (it deletes vault files). Moved to backlog Dec 5 at Connor's call (work on it later).",
       "goal": "G1",
       "priority": "Mid",
-      "status": "todo",
+      "status": "backlog",
       "section": "Planning & Review",
       "level": 0,
       "month": "",
@@ -11090,7 +11090,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794178983978,
-      "updatedAt": 1794786674398
+      "updatedAt": 1796517907824
     },
     {
       "id": "f26_197",
