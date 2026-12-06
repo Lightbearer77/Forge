@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-06T22:15:48.616Z",
+  "lastUpdated": "2026-12-06T22:21:54.385Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -12880,6 +12880,32 @@
       "deleted": false,
       "createdAt": 1796595021938,
       "updatedAt": 1796595021938
+    },
+    {
+      "id": "f26_265",
+      "name": "Set up the cooking sheets for Bros-mas and for Christmas with Mom and Dad, and send each to the people responsible",
+      "notes": "Added Dec 6 (Connor, WA49 close): Bros-mas and Christmas with Mom and with Dad are planned separately, each with its own cooking Excel sheet, sent out to whoever is responsible for each dish, the way it was done for Thanksgiving. Context: Bros-mas/Friendsmas feast is Sat Dec 19 at the clubhouse (f26_231, f26_237 menu); Mom's visit starts Wed Dec 23 (f26_258); Dad's date is not picked yet (f26_261, due Dec 11), so his sheet needs that date. The Dec 11 errand tasks (Bros-mas setup, brut wine, groceries, Champagne glasses) wait for what the sheets say; re-date them after this task.",
+      "goal": "G2",
+      "priority": "High",
+      "status": "todo",
+      "section": "Longhouse & Tribe",
+      "level": 0,
+      "month": "M13",
+      "week": "W50",
+      "startDate": "",
+      "dueDate": "2026-12-07",
+      "parentId": "",
+      "blockedBy": [],
+      "milestone": false,
+      "recurrence": "none",
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 265,
+      "flag": "",
+      "flagDate": "",
+      "deleted": false,
+      "createdAt": 1796595714227,
+      "updatedAt": 1796595714227
     }
   ],
   "milestones": [
