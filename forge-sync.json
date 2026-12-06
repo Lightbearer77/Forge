@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-06T22:10:22.415Z",
+  "lastUpdated": "2026-12-06T22:15:48.616Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -11549,10 +11549,10 @@
     {
       "id": "f26_214",
       "name": "Schedule the morning redraw (9-10am) + EKG with the new PCP",
-      "notes": "Morning slot around 9-10am (Connor's request); pick a day that fits his work schedule. Ask the office or lab for fasting instructions in advance and whether the EKG can be done at the same visit. Confirm the lab is in network. Nov 15 (Connor).",
+      "notes": "Morning slot around 9-10am (Connor's request); pick a day that fits his work schedule. Ask the office or lab for fasting instructions in advance and whether the EKG can be done at the same visit. Confirm the lab is in network. Nov 15 (Connor).\n[Dec 6] Done Dec 4: blood-work appointment established with the new PCP (Daily Recap Nu 2). Marked done (Connor, WA49 close). Redraw + EKG itself stays on f26_215.",
       "goal": "G3",
       "priority": "High",
-      "status": "todo",
+      "status": "done",
       "section": "Health & Body",
       "level": 0,
       "month": "M13",
@@ -11565,14 +11565,14 @@
       ],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-04",
       "sortOrder": 214,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794777560922,
-      "updatedAt": 1794777560922
+      "updatedAt": 1796595348473
     },
     {
       "id": "f26_215",
