@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-10T12:25:00.109Z",
+  "lastUpdated": "2026-12-10T12:28:39.646Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -11605,10 +11605,10 @@
     {
       "id": "f26_216",
       "name": "Diagnose the emergency-fund discrepancy: where did the balance go vs the $1,100/month automation?",
-      "notes": "Added Nov 15 (Connor) (the open diagnosis from the Nov 9 session). The question: the fund held $6,699.63 on Nov 8 (Varo + Axos, 28% of $23,550; see f26_202), while about $1,100 a month was meant to go in. An earlier session recorded $10,003.30 in the same two accounts in May, so the balance is lower now than then. Needs from Connor: the Varo and Axos balances from an earlier month (a month-end figure from Monarch or the bank). Then compare month-end balances against the automation, name where the money went, and decide what changes. This is separate from f26_202 (the Dec 1 outcome check) and feeds it; the gate (above $8,000, ending 2026 near $9,000; f26_084) stands.\n[Nov 15] Findings (Monarch, Varo Savings + Axos Savings; Axos Checking is not in the fund). Balances (1st-of-month snapshots): Apr 10,473; May 10,000; Jun 12,010; Jul 9,312; Aug 9,628; Sep 10,710; Oct 11,726; Nov 1 8,750; Nov 15 6,700. Oct 1 to Nov 15: down $5,027. In: three $500 Northrop paychecks straight into Varo Savings (Oct 8, Oct 22, Nov 5) plus about $35 interest, so the deposit side runs near $1,083/month. Out: $7,550 to Zions checking (Oct 7 $4,000 Axos; Nov 3 $2,550 Varo; Nov 10 $500 Varo and $500 Axos); $1,000 came back from Axos Checking Nov 14 (pending). Zions then paid Sam's Club card $4,688 (Oct 13 $1,039, Nov 13 $3,648) and rent $3,117. Decision: target reset (see f26_084). STILL OPEN: (1) where the Nov 2 $1,100 transfer out of Zions checking goes (it does not land in Varo or Axos); (2) what the Sam's Club card was charged for. Item (1) is also the 'confirm the full $1,100 goes to the fund' step in f26_095. | Moved from 2026-11-22 to 2026-12-08 (Connor, Dec 4 Mu close sweep).",
+      "notes": "Added Nov 15 (Connor) (the open diagnosis from the Nov 9 session). The question: the fund held $6,699.63 on Nov 8 (Varo + Axos, 28% of $23,550; see f26_202), while about $1,100 a month was meant to go in. An earlier session recorded $10,003.30 in the same two accounts in May, so the balance is lower now than then. Needs from Connor: the Varo and Axos balances from an earlier month (a month-end figure from Monarch or the bank). Then compare month-end balances against the automation, name where the money went, and decide what changes. This is separate from f26_202 (the Dec 1 outcome check) and feeds it; the gate (above $8,000, ending 2026 near $9,000; f26_084) stands.\n[Nov 15] Findings (Monarch, Varo Savings + Axos Savings; Axos Checking is not in the fund). Balances (1st-of-month snapshots): Apr 10,473; May 10,000; Jun 12,010; Jul 9,312; Aug 9,628; Sep 10,710; Oct 11,726; Nov 1 8,750; Nov 15 6,700. Oct 1 to Nov 15: down $5,027. In: three $500 Northrop paychecks straight into Varo Savings (Oct 8, Oct 22, Nov 5) plus about $35 interest, so the deposit side runs near $1,083/month. Out: $7,550 to Zions checking (Oct 7 $4,000 Axos; Nov 3 $2,550 Varo; Nov 10 $500 Varo and $500 Axos); $1,000 came back from Axos Checking Nov 14 (pending). Zions then paid Sam's Club card $4,688 (Oct 13 $1,039, Nov 13 $3,648) and rent $3,117. Decision: target reset (see f26_084). STILL OPEN: (1) where the Nov 2 $1,100 transfer out of Zions checking goes (it does not land in Varo or Axos); (2) what the Sam's Club card was charged for. Item (1) is also the 'confirm the full $1,100 goes to the fund' step in f26_095. | Moved from 2026-11-22 to 2026-12-08 (Connor, Dec 4 Mu close sweep).\n[Dec 10] CLOSED. Reconciled Mar 1 to Dec 10 (Monarch, read-only); full month-by-month table in the project doc claude/2026-12-10_EmergencyFund_Reconciliation.md. Answer: no money is missing, the fund was spent. Dec 10 balance $6,217.94 (Varo Savings 5,515.34 + Axos Savings 702.60); both reconcile to the penny from transactions. There is no $1,100/month transfer: the inflow is payroll splits (Varo $500 per paycheck, about $1,083/month; Axos $750 per paycheck through Jul 3, after which it lands in Axos Checking, outside the fund). Nov 30 expected $19,264 vs actual $5,703 (gap $13,562). Apr-Nov: $22,024 out to Zions checking; offsets: paycheck splits above $1,100/month +$4,950, Axos Checking moved back +$3,330, interest +$182. Net, the fund fell about $4,762 from Mar close to Nov close (about -$600/month) against a plan that needed +$1,100/month. Zions pays rent ($13,388 Apr-Dec) and the Sam's Club card ($19,020, 8 payments): 94% of tracked paycheck income. Cause: structural deficit, not an automation failure. Failure Mode 5 is true (below the $11,775 floor); Failure Mode 4 cannot be tested until the card is visible in Monarch. The 75% gate ($17,662 by Nov 30) was missed. Oct 29 $2,000 and Nov 17 $1,250 were returned NSF items on Axos Savings; recategorized Other Income to Transfer in Monarch (Dec 10). Follow-ups: f26_266 (add the Sam's Club card to Monarch) added; payroll re-split and the Failure Mode 5 re-plan (for the Nu annual review) not yet tasked. STILL OPEN, Connor to answer: (1) the Nov 2 $1,100 out of Zions to payee Connor Colvin and the Oct 6 $1,100 in from Zions Bank - Personal/Business (open item 1 above); (2) the one-time $4,242 from Zions into savings in March; (3) whether an EdAssist reimbursement is pending for the $2,308 CSU Global payment (Nov 13, paid from Axos Checking).",
       "goal": "G4",
       "priority": "High",
-      "status": "todo",
+      "status": "done",
       "section": "Financial",
       "level": 0,
       "month": "M13",
@@ -11619,14 +11619,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-10",
       "sortOrder": 216,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794779832457,
-      "updatedAt": 1796433134954
+      "updatedAt": 1796905719582
     },
     {
       "id": "f26_217",
