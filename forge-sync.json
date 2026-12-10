@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-06T22:40:37.148Z",
-  "updatedBy": "Forge",
+  "lastUpdated": "2026-12-10T12:25:00.109Z",
+  "updatedBy": "Claude",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -12906,6 +12906,32 @@
       "deleted": false,
       "createdAt": 1796595714227,
       "updatedAt": 1796595714227
+    },
+    {
+      "id": "f26_266",
+      "name": "Add the Sam's Club card to Monarch (get it off the hidden Finicity connection)",
+      "notes": "Added Dec 10 (Connor), from the f26_216 reconciliation. Monarch sees the Zions payments to the Sam's Club card but not the card's own charges or balance, because the card sits on a hidden Finicity connection. Without it: (1) the Failure Mode 4 test (card balance carried 2+ cycles) cannot be run; (2) the roughly $2.4k/month of card payments cannot be broken into what was bought; (3) f26_216 open item 2 (what the card was charged for) stays open. Done when the card shows in Monarch as a live account with its balance and charges. Due date Dec 12 was set when the task was added; change it if needed.",
+      "goal": "G4",
+      "priority": "High",
+      "status": "todo",
+      "section": "Financial",
+      "level": 0,
+      "month": "M13",
+      "week": "W50",
+      "startDate": "",
+      "dueDate": "2026-12-12",
+      "parentId": "",
+      "blockedBy": [],
+      "milestone": false,
+      "recurrence": "none",
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 266,
+      "flag": "",
+      "flagDate": "",
+      "deleted": false,
+      "createdAt": 1796905499718,
+      "updatedAt": 1796905499718
     }
   ],
   "milestones": [
