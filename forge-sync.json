@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-12T20:17:13.554Z",
-  "updatedBy": "Forge",
+  "lastUpdated": "2026-12-12T20:22:26.040Z",
+  "updatedBy": "Claude",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -12364,7 +12364,7 @@
     {
       "id": "f26_245",
       "name": "Plan Park City trip",
-      "notes": "Moved from Dec 5 (the Tasks-app date) to Dec 12 to keep the Nov 30 to Dec 6 week from overloading (Nov 29, Connor agreed). From the Tasks-app inbox (Nov 29 export).\n[Dec 5] Target weekend: Jan 29-31, 2027 (Jan 29 is an off Friday), with Robbie and Andrew (Connor). Invites go out two weeks ahead (f26_263, Jan 15). Avoid Jan 8-10 (synagogue visit, f26_181) and Jan 15-17 (check-in, f26_255).",
+      "notes": "Moved from Dec 5 (the Tasks-app date) to Dec 12 to keep the Nov 30 to Dec 6 week from overloading (Nov 29, Connor agreed). From the Tasks-app inbox (Nov 29 export).\n[Dec 5] Target weekend: Jan 29-31, 2027 (Jan 29 is an off Friday), with Robbie and Andrew (Connor). Invites go out two weeks ahead (f26_263, Jan 15). Avoid Jan 8-10 (synagogue visit, f26_181) and Jan 15-17 (check-in, f26_255). | Dec 12 (Connor): one day, not a weekend, on Saturday Jan 30 so Robbie and Andrew are fresh and not coming off work. Plan: leave Layton about 14:30 (about an hour), walk Main Street 15:30-17:00, steak dinner about 17:00 at Butcher's Chop House on Main Street (igloo seating; backup Grub Steak), home by about 20:30. Book the table when the invites go out. Saturday is inside Shabbat and the steakhouse is not kosher, so this carries ⟂ fork: if the faith path lands Orthodox, fall back to Friday Jan 29 (an off day) or drop the steakhouse.",
       "goal": "G2",
       "priority": "Mid",
       "status": "todo",
@@ -12385,7 +12385,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1795977756464,
-      "updatedAt": 1796509216918
+      "updatedAt": 1797106945994
     },
     {
       "id": "f26_246",
@@ -12807,8 +12807,8 @@
     },
     {
       "id": "f26_262",
-      "name": "Park City trip with Robbie and Andrew (Jan 29-31)",
-      "notes": "Trip weekend chosen Dec 5 (Connor). Jan 29 is an off Friday. Planning is f26_245 (due Dec 12). Enter it in Hearth.",
+      "name": "Park City day trip with Robbie and Andrew (Sat Jan 30) ⟂ fork",
+      "notes": "Trip weekend chosen Dec 5 (Connor). Jan 29 is an off Friday. Planning is f26_245 (due Dec 12). Enter it in Hearth. | Dec 12 (Connor): one day, not a weekend, on Saturday Jan 30 so Robbie and Andrew are fresh and not coming off work. Plan: leave Layton about 14:30 (about an hour), walk Main Street 15:30-17:00, steak dinner about 17:00 at Butcher's Chop House on Main Street (igloo seating; backup Grub Steak), home by about 20:30. Book the table when the invites go out. Saturday is inside Shabbat and the steakhouse is not kosher, so this carries ⟂ fork: if the faith path lands Orthodox, fall back to Friday Jan 29 (an off day) or drop the steakhouse.",
       "goal": "G2",
       "priority": "Mid",
       "status": "todo",
@@ -12817,7 +12817,7 @@
       "month": "M02",
       "week": "W04",
       "startDate": "",
-      "dueDate": "2027-01-29",
+      "dueDate": "2027-01-30",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -12829,12 +12829,12 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1796509216918,
-      "updatedAt": 1796509216918
+      "updatedAt": 1797106945994
     },
     {
       "id": "f26_263",
       "name": "Send the Park City invites to Robbie and Andrew (two weeks ahead)",
-      "notes": "Section F lead time: at least two weeks before Jan 29. Needs the plan from f26_245.",
+      "notes": "Section F lead time: at least two weeks before Jan 29. Needs the plan from f26_245. | Dec 12: the trip is now a one-day Saturday, Jan 30 (see f26_245). Invites say the day and the Main Street steak dinner; book the table the same day.",
       "goal": "G2",
       "priority": "Mid",
       "status": "todo",
@@ -12855,7 +12855,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1796509216918,
-      "updatedAt": 1796509216918
+      "updatedAt": 1797106945994
     },
     {
       "id": "f26_264",
