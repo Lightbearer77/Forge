@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-12T02:32:31.396Z",
+  "lastUpdated": "2026-12-12T02:33:40.213Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -11173,16 +11173,16 @@
     {
       "id": "f26_200",
       "name": "Book the Evolt scan #3 (before Dec 30)",
-      "notes": "Added Nov 8 with the outcome measures. Scan #3 is the only measurement that shows whether the training and the Nov 2 diet are building lean mass; without it the Dec 30 gate scores attendance only. Book a slot that lands by Dec 23 (f26_082 is the scan itself). Baseline to beat: lean mass 121.3 lb (Evolt, May 7). Treat this scan as the reset baseline for the locked carnivore protocol (Nov 2). | Moved from 2026-11-18 to 2026-12-07 (Connor, Dec 4 Mu close sweep). | Moved from 2026-12-07 to 2026-12-14 (Connor, Dec 11, overdue triage): Date chosen by Claude Dec 11 so the scan lands by Dec 23.",
+      "notes": "Added Nov 8 with the outcome measures. Scan #3 is the only measurement that shows whether the training and the Nov 2 diet are building lean mass; without it the Dec 30 gate scores attendance only. Book a slot that lands by Dec 23 (f26_082 is the scan itself). Baseline to beat: lean mass 121.3 lb (Evolt, May 7). Treat this scan as the reset baseline for the locked carnivore protocol (Nov 2). | Moved from 2026-11-18 to 2026-12-07 (Connor, Dec 4 Mu close sweep). | Moved from 2026-12-07 to 2026-12-14 (Connor, Dec 11, overdue triage): Date chosen by Claude Dec 11 so the scan lands by Dec 23. | Moved from 2026-12-14 to 2026-12-12 (Connor, Dec 11): he has time tomorrow.",
       "goal": "G3",
       "priority": "Mid",
       "status": "todo",
       "section": "Health & Body",
       "level": 0,
       "month": "M13",
-      "week": "W51",
+      "week": "W50",
       "startDate": "",
-      "dueDate": "2026-12-14",
+      "dueDate": "2026-12-12",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -11194,7 +11194,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794199956590,
-      "updatedAt": 1797042288160
+      "updatedAt": 1797042820145
     },
     {
       "id": "f26_201",
@@ -12336,16 +12336,16 @@
     {
       "id": "f26_244",
       "name": "Plan out Bros-mas",
-      "notes": "Planning counterpart to the older \"Bros-mas setup\" task (t_1794262690453_x554y4, due Dec 11, no section). Created in the Tasks app Nov 28, due Dec 5, High. From the Tasks-app inbox (Nov 29 export). | Moved from 2026-12-05 to 2026-12-14 (Connor, Dec 11, overdue triage): Dec 11 (Connor): plan not formally finished; stays open.",
+      "notes": "Planning counterpart to the older \"Bros-mas setup\" task (t_1794262690453_x554y4, due Dec 11, no section). Created in the Tasks app Nov 28, due Dec 5, High. From the Tasks-app inbox (Nov 29 export). | Moved from 2026-12-05 to 2026-12-14 (Connor, Dec 11, overdue triage): Dec 11 (Connor): plan not formally finished; stays open. | Moved from 2026-12-14 to 2026-12-12 (Connor, Dec 11): he has time tomorrow.",
       "goal": "G2",
       "priority": "High",
       "status": "todo",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
-      "week": "W51",
+      "week": "W50",
       "startDate": "",
-      "dueDate": "2026-12-14",
+      "dueDate": "2026-12-12",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -12357,7 +12357,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1795977756463,
-      "updatedAt": 1797042288158
+      "updatedAt": 1797042820144
     },
     {
       "id": "f26_245",
