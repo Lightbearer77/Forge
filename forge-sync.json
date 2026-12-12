@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-12T19:09:47.164Z",
+  "lastUpdated": "2026-12-12T19:11:28.709Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -14756,45 +14756,56 @@
     {
       "id": "ms8_05",
       "name": "Legacy drive recovery resolved — journal recovered OR formally abandoned",
-      "notes": "Single-task checkpoint — kill-gate decision to declare the data-recovery effort finished or abandoned, then release the 2TB drive back to the server pool. | Moved from Dec 2, 2026 (Nov 15 (Connor)): server first; journal search backlogged until the server is up. Resolved (recovered or formally abandoned) by the end of Beta 2027 (Feb 25). Tagged MS2027 so it leaves the Mu counts. | Correction Nov 15 (Connor): the 2TB drive can rejoin the server pool once the ddrescue image on the Seagate is confirmed complete and the drive passes SMART; its release is no longer tied to this gate. The journal search runs against the image. | Nov 15 (Connor): the 2TB drive release is now its own Mu task (f26_207); this milestone covers the journal recovery only (end of Beta 2027).",
+      "notes": "Single-task checkpoint — kill-gate decision to declare the data-recovery effort finished or abandoned, then release the 2TB drive back to the server pool. | Moved from Dec 2, 2026 (Nov 15 (Connor)): server first; journal search backlogged until the server is up. Resolved (recovered or formally abandoned) by the end of Beta 2027 (Feb 25). Tagged MS2027 so it leaves the Mu counts. | Correction Nov 15 (Connor): the 2TB drive can rejoin the server pool once the ddrescue image on the Seagate is confirmed complete and the drive passes SMART; its release is no longer tied to this gate. The journal search runs against the image. | Nov 15 (Connor): the 2TB drive release is now its own Mu task (f26_207); this milestone covers the journal recovery only (end of Beta 2027). | Dec 12 (Connor, linking pass): linked f26_205, f26_256, r08, t_wb0815_hdd_recovery, f26_257 (journal recovery scheduling, the NVMe image keep-or-delete decision, the image carve, HDD recovery, and the image copy move). f26_206 and f26_207 stay out: the 2TB drive release is its own task, per Nov 15. Completion stays manual.",
       "goal": "G1",
       "month": "M02",
       "dueDate": "2027-02-25",
       "msTag": "MS2027",
       "msWeek": "MSW08",
       "taskIds": [
-        "r07"
+        "r07",
+        "f26_205",
+        "f26_256",
+        "r08",
+        "t_wb0815_hdd_recovery",
+        "f26_257"
       ],
       "completed": false,
       "completedAt": "",
       "sortOrder": 0,
       "deleted": false,
       "createdAt": 1785859437942,
-      "updatedAt": 1794771828602
+      "updatedAt": 1797102688679
     },
     {
       "id": "ms13_02",
       "name": "G1 2026 gate: home server baseline in place — firewall and automatic updates on",
-      "notes": "Ratified Nov 13, 2026. Single-task checkpoint (f26_203). The G1 line for the 2026 annual gate; the Q4 brief cites it. Completion is manual. | Nov 15 (Connor): dropped 'legacy drive recovery resolved' from the gate; the journal search moved to ms8_05 (end of Beta 2027). | Dec 4 (Connor): server build moved to Q1 2027; gate moved from 2026-12-30 to 2027-03-25 (end of Gamma). A dated move, not a silent carry.",
+      "notes": "Ratified Nov 13, 2026. Single-task checkpoint (f26_203). The G1 line for the 2026 annual gate; the Q4 brief cites it. Completion is manual. | Nov 15 (Connor): dropped 'legacy drive recovery resolved' from the gate; the journal search moved to ms8_05 (end of Beta 2027). | Dec 4 (Connor): server build moved to Q1 2027; gate moved from 2026-12-30 to 2027-03-25 (end of Gamma). A dated move, not a silent carry. | Dec 12 (Connor, linking pass): linked v01, v02, v03, v05, f26_017, f26_018 as the build steps that lead to this checkpoint (OS install through firewall and automatic updates). Completion stays manual.",
       "goal": "G1",
       "month": "M03",
       "dueDate": "2027-03-25",
       "msTag": "MS2027",
       "msWeek": "MSW12",
       "taskIds": [
-        "f26_203"
+        "f26_203",
+        "v01",
+        "v02",
+        "v03",
+        "v05",
+        "f26_017",
+        "f26_018"
       ],
       "completed": false,
       "completedAt": "",
       "sortOrder": 0,
       "deleted": false,
       "createdAt": 1794724037750,
-      "updatedAt": 1796428500000
+      "updatedAt": 1797102688677
     },
     {
       "id": "ms9_06",
       "name": "Bury the Chest v1 — 3-2-1 backup protocol defined and running across Qubes + server",
-      "notes": "Aggregate of two tasks — full data backup protocol and an encrypted offsite copy, both tracing back to the lesson that no backup protocol existed before the drive-recovery effort. | Dec 4 (Connor): Bury the Chest runs across Qubes + server, so it waits for the server build. Dated 2027-03-26, after server up (v10, 2027-03-12). Was unscheduled.",
+      "notes": "Aggregate of two tasks — full data backup protocol and an encrypted offsite copy, both tracing back to the lesson that no backup protocol existed before the drive-recovery effort. | Dec 4 (Connor): Bury the Chest runs across Qubes + server, so it waits for the server build. Dated 2027-03-26, after server up (v10, 2027-03-12). Was unscheduled. | Dec 12 (Connor, linking pass): linked v06, f26_141 (automated backups; phone and watch backup), both dated before this checkpoint. Completion stays manual.",
       "goal": "G1",
       "month": "M04",
       "dueDate": "2027-03-26",
@@ -14802,14 +14813,16 @@
       "msWeek": "MSW12",
       "taskIds": [
         "v22",
-        "f26_021"
+        "f26_021",
+        "v06",
+        "f26_141"
       ],
       "completed": false,
       "completedAt": "",
       "sortOrder": 0,
       "deleted": false,
       "createdAt": 1785859437942,
-      "updatedAt": 1796431946293
+      "updatedAt": 1797102688678
     },
     {
       "id": "ms13_03",
@@ -14855,6 +14868,57 @@
       "deleted": false,
       "createdAt": 1796905965299,
       "updatedAt": 1796905965299
+    },
+    {
+      "id": "ms13_05",
+      "name": "Server services running: drives pooled, Immich and Nextcloud live, build documented",
+      "notes": "Added Dec 12 (Connor, G1 linking pass). Sits between the baseline gate (ms13_02, firewall and updates) and the backup checkpoint (ms9_06): the drives, Immich, Nextcloud, SSL and the rebuild guide had no milestone above them. Checkpoint task: v10 (server up, Mar 12). Includes the 2TB drive SMART check and pool release (f26_206, f26_207) because the drive feeds v04. Dated Mar 25, the last Thursday of Gamma, same day as ms13_02; handle at 5:00 pm. Completion is manual.",
+      "goal": "G1",
+      "month": "M03",
+      "dueDate": "2027-03-25",
+      "msTag": "MS2027",
+      "msWeek": "MSW12",
+      "taskIds": [
+        "f26_206",
+        "f26_207",
+        "v04",
+        "v09",
+        "v07",
+        "v08",
+        "v10",
+        "f26_015",
+        "f26_027",
+        "f26_026",
+        "f26_142"
+      ],
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 0,
+      "deleted": false,
+      "createdAt": 1797102688680,
+      "updatedAt": 1797102688680
+    },
+    {
+      "id": "ms13_06",
+      "name": "Digital Sovereignty migration: Tier 1 and Tier 2 accounts moved to SimpleLogin aliases",
+      "notes": "Added Dec 12 (Connor, G1 linking pass). Operational checkpoint under the 5-accounts-a-week pace (Dec 10): Tier 1 done Jan 27 (p04), Tier 2 done May 19 (p05). p06 (Tier 3) and p07 (Microsoft account detached) are linked but undated. This is not the G1 gate line: the wording of any gate line such as 'Big Tech dependencies retired' is Connor's to write on Dec 29 (f26_103). Completion is manual.",
+      "goal": "G1",
+      "month": "M05",
+      "dueDate": "2027-05-19",
+      "msTag": "MS2027",
+      "msWeek": "MSW20",
+      "taskIds": [
+        "p04",
+        "p05",
+        "p06",
+        "p07"
+      ],
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 0,
+      "deleted": false,
+      "createdAt": 1797102688681,
+      "updatedAt": 1797102688681
     }
   ],
   "runes": [
