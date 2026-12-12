@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-12T19:19:36.270Z",
+  "lastUpdated": "2026-12-12T19:59:42.256Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -5579,7 +5579,7 @@
     },
     {
       "id": "t_1794262690453_x554y4",
-      "name": "Bros-mas setup",
+      "name": "Brosmas setup",
       "notes": "",
       "goal": "G2",
       "priority": "Mid",
@@ -5601,7 +5601,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794262690453,
-      "updatedAt": 1794359105608
+      "updatedAt": 1797105579775
     },
     {
       "id": "t_1794262720125_jsfsxs",
@@ -11994,8 +11994,8 @@
     },
     {
       "id": "f26_231",
-      "name": "Plan Friendsmas",
-      "notes": "Event: Sat Dec 19, 2026 at the clubhouse (backups Sat Dec 12, then Sat Dec 5). Feast, light dinner, Christmas goodies and gift sharing. Locked Nov 16 (Connor). Added from the Lambda EoM section F (month-after squad activity). Due the day before so planning is done.",
+      "name": "Plan Brosmas",
+      "notes": "Event: Sat Dec 19, 2026 at the clubhouse (backups Sat Dec 12, then Sat Dec 5). Feast, light dinner, Christmas goodies and gift sharing. Locked Nov 16 (Connor). Added from the Lambda EoM section F (month-after squad activity). Due the day before so planning is done. | Dec 12 (Connor): the event is officially named Brosmas. Itinerary set in the Hearth event: doors 15:30, feast and toast 16:30, goodies 17:45, board game 18:15, move to the apartment 19:15, tree moment 19:45 (eyes closed, Robbie sneaks in the gifts), ghost story 20:15, bar closes 20:45, ends 21:30. Extras: toast with one 2026 win and one 2027 aim, handwritten line on each gift tag.",
       "goal": "G2",
       "priority": "High",
       "status": "todo",
@@ -12016,7 +12016,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794869604376,
-      "updatedAt": 1794869604376
+      "updatedAt": 1797105579775
     },
     {
       "id": "f26_232",
@@ -12179,7 +12179,7 @@
     },
     {
       "id": "f26_238",
-      "name": "Shop for Friendsmas on the Thursday shopping day",
+      "name": "Shop for Brosmas on the Thursday shopping day",
       "notes": "Thursday Dec 17 after work, on the designated shopping day. Work from the menu list; anything needed earlier goes on the list.",
       "goal": "G2",
       "priority": "Mid",
@@ -12201,12 +12201,12 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794869604376,
-      "updatedAt": 1794869604376
+      "updatedAt": 1797105579775
     },
     {
       "id": "f26_239",
       "name": "Set up the clubhouse (Fri Dec 18, off day)",
-      "notes": "Fri Dec 18 is a 9/80A off Friday. Prep food, transport supplies, decorate if allowed.",
+      "notes": "Fri Dec 18 is a 9/80A off Friday. Prep food, transport supplies, decorate if allowed. | Dec 12: the event now runs 15:30 to 21:30; the clubhouse part is about 15:30 to 19:15. Also stage: wrapped gifts with name tags (hidden, reachable by Robbie), a Christmas song and a jingle bell, the board game, the ghost story, Champagne glasses.",
       "goal": "G2",
       "priority": "Mid",
       "status": "todo",
@@ -12227,11 +12227,11 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794869604376,
-      "updatedAt": 1794869604376
+      "updatedAt": 1797105579775
     },
     {
       "id": "f26_240",
-      "name": "Friendsmas close-out: clean up, log cost, Win line",
+      "name": "Brosmas close-out: clean up, log cost, Win line",
       "notes": "Clean the clubhouse the same day per its rules. Log the actual cost against the budget. One Win:: line in the Daily Recap.",
       "goal": "G2",
       "priority": "Low",
@@ -12253,7 +12253,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794869604376,
-      "updatedAt": 1794869604376
+      "updatedAt": 1797105579775
     },
     {
       "id": "f26_241",
@@ -12337,11 +12337,11 @@
     },
     {
       "id": "f26_244",
-      "name": "Plan out Bros-mas",
-      "notes": "Planning counterpart to the older \"Bros-mas setup\" task (t_1794262690453_x554y4, due Dec 11, no section). Created in the Tasks app Nov 28, due Dec 5, High. From the Tasks-app inbox (Nov 29 export). | Moved from 2026-12-05 to 2026-12-14 (Connor, Dec 11, overdue triage): Dec 11 (Connor): plan not formally finished; stays open. | Moved from 2026-12-14 to 2026-12-12 (Connor, Dec 11): he has time tomorrow.",
+      "name": "Plan out Brosmas",
+      "notes": "Planning counterpart to the older \"Bros-mas setup\" task (t_1794262690453_x554y4, due Dec 11, no section). Created in the Tasks app Nov 28, due Dec 5, High. From the Tasks-app inbox (Nov 29 export). | Moved from 2026-12-05 to 2026-12-14 (Connor, Dec 11, overdue triage): Dec 11 (Connor): plan not formally finished; stays open. | Moved from 2026-12-14 to 2026-12-12 (Connor, Dec 11): he has time tomorrow. | Marked done Dec 12 (Connor): itinerary and the tree-moment, ghost-story, toast and gift-tag extras decided; written into the Hearth event (15:30-21:30). Name is Brosmas.",
       "goal": "G2",
       "priority": "High",
-      "status": "todo",
+      "status": "done",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
@@ -12352,14 +12352,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-12",
       "sortOrder": 244,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1795977756463,
-      "updatedAt": 1797042820144
+      "updatedAt": 1797105579775
     },
     {
       "id": "f26_245",
