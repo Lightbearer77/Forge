@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-12T19:08:11.605Z",
+  "lastUpdated": "2026-12-12T19:09:47.164Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -8612,10 +8612,10 @@
     {
       "id": "f26_088",
       "name": "Draft 2027 execution chunk from the 5-year plan (Growth year)",
-      "notes": "moved from Dec 28 — drafting must precede assessment | Moved from 2026-12-02 to 2026-12-09 (Connor, Dec 4 Mu close sweep). | Moved from 2026-12-09 to 2026-12-22 (Connor, Dec 11, overdue triage): Date chosen by Claude Dec 11: after the Dec 16 Trajectory Read, before Dec 29 f26_103.",
+      "notes": "moved from Dec 28 — drafting must precede assessment | Moved from 2026-12-02 to 2026-12-09 (Connor, Dec 4 Mu close sweep). | Moved from 2026-12-09 to 2026-12-22 (Connor, Dec 11, overdue triage): Date chosen by Claude Dec 11: after the Dec 16 Trajectory Read, before Dec 29 f26_103. | Marked done Dec 12 (Connor): the G2 chunk draft is written and revised with his Dec 12 answers (claude/2027_G2_Chunk_Draft.md). It stays a working draft: the Dec 16 Trajectory Read can reopen it, revision is Dec 29 (f26_103), ratification Dec 31 (f26_106).",
       "goal": "G2",
       "priority": "High",
-      "status": "in-progress",
+      "status": "done",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
@@ -8628,22 +8628,22 @@
       ],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-12",
       "sortOrder": 88,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1797042288162
+      "updatedAt": 1797102587130
     },
     {
       "id": "f26_089",
       "name": "Draft 2027 execution chunk from the 5-year plan (Build year)",
-      "notes": "moved from Dec 28 | Moved from 2026-12-02 to 2026-12-11 (Connor, Dec 4 Mu close sweep).",
+      "notes": "moved from Dec 28 | Moved from 2026-12-02 to 2026-12-11 (Connor, Dec 4 Mu close sweep). | Marked done Dec 12 (Connor): the G3 chunk draft is written and revised with his Dec 12 answers (claude/2027_G3_Chunk_Draft.md). It stays a working draft: the Dec 16 Trajectory Read can reopen it, revision is Dec 29 (f26_103), ratification Dec 31 (f26_106).",
       "goal": "G3",
       "priority": "High",
-      "status": "in-progress",
+      "status": "done",
       "section": "Health & Body",
       "level": 0,
       "month": "M13",
@@ -8656,14 +8656,14 @@
       ],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-12",
       "sortOrder": 89,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1796433134954
+      "updatedAt": 1797102587131
     },
     {
       "id": "f26_090",
