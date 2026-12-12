@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-12T02:09:57.339Z",
+  "lastUpdated": "2026-12-12T02:13:36.027Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -4900,7 +4900,7 @@
     {
       "id": "v21",
       "name": "Write one chapter",
-      "notes": "Write one chapter of the personal book/journal project.",
+      "notes": "Write one chapter of the personal book/journal project. | Moved from 2026-06-17 to backlog, no date (Connor, Dec 11): the book project is a side experiment and low priority; keep as back-burner.",
       "goal": "G1",
       "priority": "Mid",
       "status": "backlog",
@@ -4909,7 +4909,7 @@
       "month": "",
       "week": "",
       "startDate": "",
-      "dueDate": "2026-06-17",
+      "dueDate": "",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -4921,7 +4921,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784393287371,
-      "updatedAt": 1789088386260
+      "updatedAt": 1797041615874
     },
     {
       "id": "v22",
@@ -7362,10 +7362,10 @@
     {
       "id": "f26_039",
       "name": "Ratify or retire the `level` field in Forge",
-      "notes": "parked since Iota — decide or delete",
+      "notes": "parked since Iota — decide or delete | Closed Dec 11 (Connor): ruled RETIRE. The level field is dead: new tasks write 0, nothing reads it, and the 183 old values are ignored. Not removed from the schema (no app build); it just stays inert.",
       "goal": "G1",
       "priority": "Mid",
-      "status": "backlog",
+      "status": "done",
       "section": "The Forge",
       "level": 0,
       "month": "M09",
@@ -7376,14 +7376,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-11",
       "sortOrder": 39,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1785874759342
+      "updatedAt": 1797041615875
     },
     {
       "id": "f26_040",
