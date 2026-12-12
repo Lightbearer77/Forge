@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-12T02:24:48.295Z",
+  "lastUpdated": "2026-12-12T02:25:19.239Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -9554,10 +9554,10 @@
     {
       "id": "f26_138",
       "name": "Hagalaz — set the standing vow at the Vé during the Winter Nights blót",
-      "notes": "Rune Hagalaz (G1, Adopt). Standing vow at the winter threshold: when disruption hits, bring it to the Vé rather than going dark under duress. Vow wording is Connor's. Set it at the Oct 31 blót; Dec 30 (Nu) is the backstop check. The rune itself is earned on the concrete instance, not the calendar, and stays a manual call.\n[Nov 15] Connor: the vow was not set at the Oct 31 blót; still open. Dec 30 backstop check stands.",
+      "notes": "Rune Hagalaz (G1, Adopt). Standing vow at the winter threshold: when disruption hits, bring it to the Vé rather than going dark under duress. Vow wording is Connor's. Set it at the Oct 31 blót; Dec 30 (Nu) is the backstop check. The rune itself is earned on the concrete instance, not the calendar, and stays a manual call.\n[Nov 15] Connor: the vow was not set at the Oct 31 blót; still open. Dec 30 backstop check stands. | Marked done Dec 11 (Connor's word: the vow was set at the Winter Nights blót; the actual completion date was not logged). The rune itself stays a manual call.",
       "goal": "G1",
       "priority": "Mid",
-      "status": "backlog",
+      "status": "done",
       "section": "Identity & Practice",
       "level": 0,
       "month": "M11",
@@ -9568,14 +9568,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-11",
       "sortOrder": 138,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1792270478365,
-      "updatedAt": 1794787617041
+      "updatedAt": 1797042319159
     },
     {
       "id": "f26_139",
