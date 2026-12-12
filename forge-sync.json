@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-12T02:33:40.213Z",
+  "lastUpdated": "2026-12-12T19:03:41.899Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -6048,14 +6048,14 @@
     {
       "id": "f26_007",
       "name": "Complete SAS intermediate module",
-      "notes": "overdue Jun 27",
-      "goal": "G4",
+      "notes": "overdue Jun 27 | Moved from G4 to G1 on Dec 12, 2026 (Connor): \"SAS\" is outdoor competency training, not the statistics software; it was misfiled under G4. Low priority, starts March 2027. Back-burner until the March planning (G1 Structure Draft, Track 4); flag cleared because the work is viable, only deferred.",
+      "goal": "G1",
       "priority": "High",
       "status": "backlog",
-      "section": "Career & Credentials",
+      "section": "Outdoor Competency",
       "level": 0,
-      "month": "M08",
-      "week": "W31",
+      "month": "",
+      "week": "",
       "startDate": "",
       "dueDate": "",
       "parentId": "",
@@ -6065,11 +6065,11 @@
       "completed": false,
       "completedAt": "",
       "sortOrder": 7,
-      "flag": "needs-rewrite",
-      "flagDate": "2026-11-05",
+      "flag": "",
+      "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1793896399529
+      "updatedAt": 1797102221839
     },
     {
       "id": "f26_114",
@@ -7180,14 +7180,14 @@
     {
       "id": "f26_032",
       "name": "SAS advanced module started",
-      "notes": "Begin the advanced SAS module after finishing intermediate.",
-      "goal": "G4",
+      "notes": "Begin the advanced SAS module after finishing intermediate. | Moved from G4 to G1 on Dec 12, 2026 (Connor): \"SAS\" is outdoor competency training, not the statistics software; it was misfiled under G4. Low priority, starts March 2027. Back-burner until the March planning (G1 Structure Draft, Track 4); flag cleared because the work is viable, only deferred.",
+      "goal": "G1",
       "priority": "Mid",
       "status": "backlog",
-      "section": "Career & Credentials",
+      "section": "Outdoor Competency",
       "level": 0,
-      "month": "M08",
-      "week": "W33",
+      "month": "",
+      "week": "",
       "startDate": "",
       "dueDate": "",
       "parentId": "",
@@ -7197,11 +7197,11 @@
       "completed": false,
       "completedAt": "",
       "sortOrder": 32,
-      "flag": "needs-rewrite",
-      "flagDate": "2026-11-05",
+      "flag": "",
+      "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1793896434220
+      "updatedAt": 1797102221839
     },
     {
       "id": "f26_033",
@@ -13155,6 +13155,32 @@
       "deleted": false,
       "createdAt": 1796905965299,
       "updatedAt": 1796905965299
+    },
+    {
+      "id": "f26_275",
+      "name": "Follow up with HR on Microsoft exam and training access",
+      "notes": "Added Dec 12 (Connor). The Microsoft path is now an access question: the only access point is at work, and the at-home route does not work from home. HR has not replied to f26_217. Reach out again and ask (1) whether the exam can be taken at work or on work time, (2) whether employer education assistance covers the exam fee and training, (3) whether any at-home training route is approved. If HR cannot help, next routes: a Pearson VUE test center on a Friday off, or a personal Microsoft Learn account at home. See claude/2027_G4_Chunk_Draft.md, gate line 4.",
+      "goal": "G4",
+      "priority": "Mid",
+      "status": "todo",
+      "section": "Career & Credentials",
+      "level": 0,
+      "month": "M13",
+      "week": "W51",
+      "startDate": "",
+      "dueDate": "2026-12-14",
+      "parentId": "",
+      "blockedBy": [],
+      "milestone": false,
+      "recurrence": "none",
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 275,
+      "flag": "",
+      "flagDate": "",
+      "deleted": false,
+      "createdAt": 1797102221841,
+      "updatedAt": 1797102221841
     }
   ],
   "milestones": [
@@ -13233,8 +13259,8 @@
     {
       "id": "ms7_04",
       "name": "SAS intermediate module complete",
-      "notes": "Manual checkpoint, no discrete task and no month/due date set — unscheduled pending the SAS study plan.",
-      "goal": "G4",
+      "notes": "Manual checkpoint, no discrete task and no month/due date set — unscheduled pending the SAS study plan. | Moved from G4 to G1 on Dec 12, 2026 (Connor): outdoor competency, not the SAS software; unscheduled until the March 2027 planning.",
+      "goal": "G1",
       "month": "",
       "dueDate": "",
       "msTag": "MS2027",
@@ -13245,7 +13271,7 @@
       "sortOrder": 0,
       "deleted": false,
       "createdAt": 1784393287371,
-      "updatedAt": 1793903772078
+      "updatedAt": 1797102221840
     },
     {
       "id": "ms7_05",
