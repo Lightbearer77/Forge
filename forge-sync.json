@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-12T02:25:19.239Z",
+  "lastUpdated": "2026-12-12T02:27:48.147Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -296,16 +296,16 @@
     {
       "id": "p04",
       "name": "Migrate Tier 1 accounts to SimpleLogin aliases (identity, financial, medical, career)",
-      "notes": "",
+      "notes": "Moved from 2026-05-15 to 2027-01-27 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6. Parent closes with the last Tier 1 account.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "M05",
-      "week": "",
+      "month": "M01",
+      "week": "W04",
       "startDate": "2026-05-01",
-      "dueDate": "2026-05-15",
+      "dueDate": "2027-01-27",
       "parentId": "",
       "blockedBy": [
         "p01",
@@ -320,7 +320,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1791391054018
+      "updatedAt": 1797042468096
     },
     {
       "id": "t1_01",
@@ -353,16 +353,16 @@
     {
       "id": "t1_02",
       "name": "Migrate: Google (primary)",
-      "notes": "",
+      "notes": "Moved from 2026-05-07 to 2027-01-06 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6.",
       "goal": "G1",
       "priority": "High",
       "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "M05",
-      "week": "",
+      "month": "M01",
+      "week": "W01",
       "startDate": "2026-05-01",
-      "dueDate": "2026-05-07",
+      "dueDate": "2027-01-06",
       "parentId": "p04",
       "blockedBy": [
         "p01"
@@ -376,21 +376,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1791391053978
+      "updatedAt": 1797042468077
     },
     {
       "id": "t1_03",
       "name": "Migrate: Google - backup",
-      "notes": "",
+      "notes": "Moved from 2026-05-07 to 2027-01-06 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6.",
       "goal": "G1",
       "priority": "High",
       "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "M05",
-      "week": "",
+      "month": "M01",
+      "week": "W01",
       "startDate": "2026-05-01",
-      "dueDate": "2026-05-07",
+      "dueDate": "2027-01-06",
       "parentId": "p04",
       "blockedBy": [
         "p01"
@@ -404,21 +404,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1791391053979
+      "updatedAt": 1797042468078
     },
     {
       "id": "t1_04",
       "name": "Migrate: Outlook",
-      "notes": "",
+      "notes": "Moved from 2026-05-07 to 2027-01-06 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "M05",
-      "week": "",
+      "month": "M01",
+      "week": "W01",
       "startDate": "2026-05-01",
-      "dueDate": "2026-05-07",
+      "dueDate": "2027-01-06",
       "parentId": "p04",
       "blockedBy": [
         "p01"
@@ -432,21 +432,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1791391053980
+      "updatedAt": 1797042468079
     },
     {
       "id": "t1_05",
       "name": "Migrate: Outlook-Tesla",
-      "notes": "",
+      "notes": "Moved from 2026-05-07 to 2027-01-06 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "M05",
-      "week": "",
+      "month": "M01",
+      "week": "W01",
       "startDate": "2026-05-01",
-      "dueDate": "2026-05-07",
+      "dueDate": "2027-01-06",
       "parentId": "p04",
       "blockedBy": [
         "p01"
@@ -460,7 +460,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1791391053981
+      "updatedAt": 1797042468080
     },
     {
       "id": "t1_06",
@@ -661,16 +661,16 @@
     {
       "id": "t1_13",
       "name": "Migrate: Fidelity",
-      "notes": "",
+      "notes": "Moved from 2026-05-12 to 2027-01-06 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "M05",
-      "week": "",
+      "month": "M01",
+      "week": "W01",
       "startDate": "2026-05-05",
-      "dueDate": "2026-05-12",
+      "dueDate": "2027-01-06",
       "parentId": "p04",
       "blockedBy": [
         "p01"
@@ -684,21 +684,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1791391053989
+      "updatedAt": 1797042468081
     },
     {
       "id": "t1_14",
       "name": "Migrate: PayPal",
-      "notes": "",
+      "notes": "Moved from 2026-05-12 to 2027-01-13 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "M05",
-      "week": "",
+      "month": "M01",
+      "week": "W02",
       "startDate": "2026-05-05",
-      "dueDate": "2026-05-12",
+      "dueDate": "2027-01-13",
       "parentId": "p04",
       "blockedBy": [
         "p01"
@@ -712,21 +712,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1791391053990
+      "updatedAt": 1797042468082
     },
     {
       "id": "t1_15",
       "name": "Migrate: Card Center Direct",
-      "notes": "",
+      "notes": "Moved from 2026-05-12 to 2027-01-13 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "M05",
-      "week": "",
+      "month": "M01",
+      "week": "W02",
       "startDate": "2026-05-05",
-      "dueDate": "2026-05-12",
+      "dueDate": "2027-01-13",
       "parentId": "p04",
       "blockedBy": [
         "p01"
@@ -740,21 +740,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1791391053991
+      "updatedAt": 1797042468083
     },
     {
       "id": "t1_16",
       "name": "Migrate: H&R Block",
-      "notes": "",
+      "notes": "Moved from 2026-05-12 to 2027-01-13 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "M05",
-      "week": "",
+      "month": "M01",
+      "week": "W02",
       "startDate": "2026-05-05",
-      "dueDate": "2026-05-12",
+      "dueDate": "2027-01-13",
       "parentId": "p04",
       "blockedBy": [
         "p01"
@@ -768,7 +768,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1791391053992
+      "updatedAt": 1797042468084
     },
     {
       "id": "t1_17",
@@ -801,16 +801,16 @@
     {
       "id": "t1_18",
       "name": "Migrate: State Farm",
-      "notes": "",
+      "notes": "Moved from 2026-05-12 to 2027-01-13 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "M05",
-      "week": "",
+      "month": "M01",
+      "week": "W02",
       "startDate": "2026-05-05",
-      "dueDate": "2026-05-12",
+      "dueDate": "2027-01-13",
       "parentId": "p04",
       "blockedBy": [
         "p01"
@@ -824,7 +824,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1791391053994
+      "updatedAt": 1797042468085
     },
     {
       "id": "t1_19",
@@ -857,16 +857,16 @@
     {
       "id": "t1_20",
       "name": "Migrate: Delta Dental",
-      "notes": "",
+      "notes": "Moved from 2026-05-14 to 2027-01-13 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "M05",
-      "week": "",
+      "month": "M01",
+      "week": "W02",
       "startDate": "2026-05-08",
-      "dueDate": "2026-05-14",
+      "dueDate": "2027-01-13",
       "parentId": "p04",
       "blockedBy": [
         "p01"
@@ -880,7 +880,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1791391053996
+      "updatedAt": 1797042468086
     },
     {
       "id": "t1_21",
@@ -941,16 +941,16 @@
     {
       "id": "t1_23",
       "name": "Migrate: Quest Diagnostics / Patient Portal",
-      "notes": "",
+      "notes": "Moved from 2026-05-14 to 2027-01-20 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "M05",
-      "week": "",
+      "month": "M01",
+      "week": "W03",
       "startDate": "2026-05-08",
-      "dueDate": "2026-05-14",
+      "dueDate": "2027-01-20",
       "parentId": "p04",
       "blockedBy": [
         "p01"
@@ -964,21 +964,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1791391053999
+      "updatedAt": 1797042468087
     },
     {
       "id": "t1_24",
       "name": "Migrate: Tanner Clinic Patient Portal",
-      "notes": "",
+      "notes": "Moved from 2026-05-14 to 2027-01-20 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "M05",
-      "week": "",
+      "month": "M01",
+      "week": "W03",
       "startDate": "2026-05-08",
-      "dueDate": "2026-05-14",
+      "dueDate": "2027-01-20",
       "parentId": "p04",
       "blockedBy": [
         "p01"
@@ -992,21 +992,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1791391054000
+      "updatedAt": 1797042468088
     },
     {
       "id": "t1_25",
       "name": "Migrate: ADP",
-      "notes": "May be IT-controlled — attempt migration, escalate to IT if blocked.",
+      "notes": "May be IT-controlled — attempt migration, escalate to IT if blocked. | Moved from 2026-05-15 to 2027-01-20 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "M05",
-      "week": "",
+      "month": "M01",
+      "week": "W03",
       "startDate": "2026-05-10",
-      "dueDate": "2026-05-15",
+      "dueDate": "2027-01-20",
       "parentId": "p04",
       "blockedBy": [
         "p01"
@@ -1020,21 +1020,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1791391054001
+      "updatedAt": 1797042468089
     },
     {
       "id": "t1_26",
       "name": "Migrate: Northgrum",
-      "notes": "May be IT-controlled — attempt migration, escalate to IT if blocked.",
+      "notes": "May be IT-controlled — attempt migration, escalate to IT if blocked. | Moved from 2026-05-15 to 2027-01-20 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "M05",
-      "week": "",
+      "month": "M01",
+      "week": "W03",
       "startDate": "2026-05-10",
-      "dueDate": "2026-05-15",
+      "dueDate": "2027-01-20",
       "parentId": "p04",
       "blockedBy": [
         "p01"
@@ -1048,21 +1048,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1791391054002
+      "updatedAt": 1797042468090
     },
     {
       "id": "t1_27",
       "name": "Migrate: LinkedIn",
-      "notes": "",
+      "notes": "Moved from 2026-05-15 to 2027-01-20 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "M05",
-      "week": "",
+      "month": "M01",
+      "week": "W03",
       "startDate": "2026-05-10",
-      "dueDate": "2026-05-15",
+      "dueDate": "2027-01-20",
       "parentId": "p04",
       "blockedBy": [
         "p01"
@@ -1076,21 +1076,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1791391054003
+      "updatedAt": 1797042468091
     },
     {
       "id": "t1_28",
       "name": "Migrate: DocuSign",
-      "notes": "",
+      "notes": "Moved from 2026-05-15 to 2027-01-27 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "M05",
-      "week": "",
+      "month": "M01",
+      "week": "W04",
       "startDate": "2026-05-10",
-      "dueDate": "2026-05-15",
+      "dueDate": "2027-01-27",
       "parentId": "p04",
       "blockedBy": [
         "p01"
@@ -1104,21 +1104,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1791391054004
+      "updatedAt": 1797042468092
     },
     {
       "id": "t1_29",
       "name": "Migrate: Fieldprint",
-      "notes": "",
+      "notes": "Moved from 2026-05-15 to 2027-01-27 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "M05",
-      "week": "",
+      "month": "M01",
+      "week": "W04",
       "startDate": "2026-05-10",
-      "dueDate": "2026-05-15",
+      "dueDate": "2027-01-27",
       "parentId": "p04",
       "blockedBy": [
         "p01"
@@ -1132,21 +1132,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1791391054005
+      "updatedAt": 1797042468093
     },
     {
       "id": "t1_30",
       "name": "Migrate: GitHub",
-      "notes": "",
+      "notes": "Moved from 2026-05-15 to 2027-01-27 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "M05",
-      "week": "",
+      "month": "M01",
+      "week": "W04",
       "startDate": "2026-05-10",
-      "dueDate": "2026-05-15",
+      "dueDate": "2027-01-27",
       "parentId": "p04",
       "blockedBy": [
         "p01"
@@ -1160,21 +1160,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1791391054006
+      "updatedAt": 1797042468094
     },
     {
       "id": "t1_31",
       "name": "Migrate: My Group Life @ Aflac",
-      "notes": "",
+      "notes": "Moved from 2026-05-15 to 2027-01-27 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "M05",
-      "week": "",
+      "month": "M01",
+      "week": "W04",
       "startDate": "2026-05-10",
-      "dueDate": "2026-05-15",
+      "dueDate": "2027-01-27",
       "parentId": "p04",
       "blockedBy": [
         "p01"
@@ -1188,21 +1188,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1791391054007
+      "updatedAt": 1797042468095
     },
     {
       "id": "p05",
       "name": "Migrate Tier 2 accounts to SimpleLogin aliases (core services, social, health apps)",
-      "notes": "",
+      "notes": "Moved from 2026-05-28 to 2027-05-19 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6. Parent closes with the last Tier 2 bundle.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "",
-      "week": "",
+      "month": "M05",
+      "week": "W20",
       "startDate": "2026-05-15",
-      "dueDate": "2026-05-28",
+      "dueDate": "2027-05-19",
       "parentId": "",
       "blockedBy": [
         "p04"
@@ -1216,21 +1216,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1789088386260
+      "updatedAt": 1797042468106
     },
     {
       "id": "t2_01",
       "name": "Migrate T2: Financial — Venmo, Robinhood, Webull, Public, YNAB, Mint, Pocketguard, APMEX, Money Metals Exchange",
-      "notes": "",
+      "notes": "Moved from 2026-05-18 to 2027-02-10 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6. Bundle date = the week its last account lands; the weekly queue is in claude/Digital_Sovereignty_Queue.md.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "",
-      "week": "",
+      "month": "M02",
+      "week": "W06",
       "startDate": "2026-05-15",
-      "dueDate": "2026-05-18",
+      "dueDate": "2027-02-10",
       "parentId": "p05",
       "blockedBy": [
         "p04"
@@ -1244,21 +1244,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1789088386260
+      "updatedAt": 1797042468097
     },
     {
       "id": "t2_02",
       "name": "Migrate T2: Utilities — Conservice, Dominion Energy, Rocky Mountain Power, Enbridge Gas, T-Mobile, Intermountain Billpay",
-      "notes": "",
+      "notes": "Moved from 2026-05-18 to 2027-02-17 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6. Bundle date = the week its last account lands; the weekly queue is in claude/Digital_Sovereignty_Queue.md.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "",
-      "week": "",
+      "month": "M02",
+      "week": "W07",
       "startDate": "2026-05-15",
-      "dueDate": "2026-05-18",
+      "dueDate": "2027-02-17",
       "parentId": "p05",
       "blockedBy": [
         "p04"
@@ -1272,21 +1272,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1789088386260
+      "updatedAt": 1797042468098
     },
     {
       "id": "t2_03",
       "name": "Migrate T2: Crypto — Gemini, Phantom Wallet, Brave Wallet, Photon, Axiom, Bullx, Banana Gun, Cielo, Sol Sniper",
-      "notes": "",
+      "notes": "Moved from 2026-05-21 to 2027-03-03 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6. Bundle date = the week its last account lands; the weekly queue is in claude/Digital_Sovereignty_Queue.md.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "",
-      "week": "",
+      "month": "M03",
+      "week": "W09",
       "startDate": "2026-05-18",
-      "dueDate": "2026-05-21",
+      "dueDate": "2027-03-03",
       "parentId": "p05",
       "blockedBy": [
         "p04"
@@ -1300,21 +1300,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1789088386260
+      "updatedAt": 1797042468099
     },
     {
       "id": "t2_04",
       "name": "Migrate T2: Health apps — Marek Health, Biolife, Grifols, Everlywell, Peptide Sciences, CVS Specialty, Cronometer, EOS Fitness, Fitbod, Fitbit, FITINDEX, Elite HRV, Keto-Mojo, MyFitnessPal, Polar Flow",
-      "notes": "",
+      "notes": "Moved from 2026-05-22 to 2027-03-24 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6. Bundle date = the week its last account lands; the weekly queue is in claude/Digital_Sovereignty_Queue.md.",
       "goal": "G1",
       "priority": "Mid",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "",
-      "week": "",
+      "month": "M03",
+      "week": "W12",
       "startDate": "2026-05-18",
-      "dueDate": "2026-05-22",
+      "dueDate": "2027-03-24",
       "parentId": "p05",
       "blockedBy": [
         "p04"
@@ -1328,21 +1328,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1789088386260
+      "updatedAt": 1797042468100
     },
     {
       "id": "t2_05",
       "name": "Migrate T2: Work & productivity — Indeed, Mega.nz, Nextcloud, Todoist, Toggl, Wrike, OneDrive Personal Vault, Make.com, Monday",
-      "notes": "",
+      "notes": "Moved from 2026-05-24 to 2027-04-07 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6. Bundle date = the week its last account lands; the weekly queue is in claude/Digital_Sovereignty_Queue.md.",
       "goal": "G1",
       "priority": "Mid",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "",
-      "week": "",
+      "month": "M04",
+      "week": "W14",
       "startDate": "2026-05-21",
-      "dueDate": "2026-05-24",
+      "dueDate": "2027-04-07",
       "parentId": "p05",
       "blockedBy": [
         "p04"
@@ -1356,21 +1356,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1789088386260
+      "updatedAt": 1797042468101
     },
     {
       "id": "t2_06",
       "name": "Migrate T2: Social & comms — Signal, Telegram, Discord, Reddit, Snapchat, Instagram, USPS Informed Delivery, Meetup",
-      "notes": "",
+      "notes": "Moved from 2026-05-24 to 2027-04-14 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6. Bundle date = the week its last account lands; the weekly queue is in claude/Digital_Sovereignty_Queue.md.",
       "goal": "G1",
       "priority": "Mid",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "",
-      "week": "",
+      "month": "M04",
+      "week": "W15",
       "startDate": "2026-05-21",
-      "dueDate": "2026-05-24",
+      "dueDate": "2027-04-14",
       "parentId": "p05",
       "blockedBy": [
         "p04"
@@ -1384,21 +1384,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1789088386260
+      "updatedAt": 1797042468102
     },
     {
       "id": "t2_07",
       "name": "Migrate T2: Shopping — Amazon, Walmart, eBay, Costco, iHerb, Chemyo, Swisschems, UtahGunExchange",
-      "notes": "",
+      "notes": "Moved from 2026-05-26 to 2027-04-28 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6. Bundle date = the week its last account lands; the weekly queue is in claude/Digital_Sovereignty_Queue.md.",
       "goal": "G1",
       "priority": "Mid",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "",
-      "week": "",
+      "month": "M05",
+      "week": "W17",
       "startDate": "2026-05-24",
-      "dueDate": "2026-05-26",
+      "dueDate": "2027-04-28",
       "parentId": "p05",
       "blockedBy": [
         "p04"
@@ -1412,21 +1412,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1789088386260
+      "updatedAt": 1797042468103
     },
     {
       "id": "t2_08",
       "name": "Migrate T2: Smart home — Arlo, August, Ring-Troy, Home Assistant, Bad-Blink, Brivo, Tile Pro, Samsung-Google",
-      "notes": "",
+      "notes": "Moved from 2026-05-26 to 2027-05-12 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6. Bundle date = the week its last account lands; the weekly queue is in claude/Digital_Sovereignty_Queue.md.",
       "goal": "G1",
       "priority": "Mid",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "",
-      "week": "",
+      "month": "M05",
+      "week": "W19",
       "startDate": "2026-05-24",
-      "dueDate": "2026-05-26",
+      "dueDate": "2027-05-12",
       "parentId": "p05",
       "blockedBy": [
         "p04"
@@ -1440,21 +1440,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1789088386260
+      "updatedAt": 1797042468104
     },
     {
       "id": "t2_09",
       "name": "Migrate T2: Entertainment — Netflix, Hulu, YouTube, Tidal, Ground News, ChatGPT, Claude, Stability AI",
-      "notes": "",
+      "notes": "Moved from 2026-05-28 to 2027-05-19 (Connor, Dec 11, overdue triage): Digital Sovereignty at 5 accounts a week, Wednesdays from Jan 6. Bundle date = the week its last account lands; the weekly queue is in claude/Digital_Sovereignty_Queue.md.",
       "goal": "G1",
       "priority": "Mid",
-      "status": "backlog",
+      "status": "todo",
       "section": "Digital Sovereignty",
       "level": 1,
-      "month": "",
-      "week": "",
+      "month": "M05",
+      "week": "W20",
       "startDate": "2026-05-26",
-      "dueDate": "2026-05-28",
+      "dueDate": "2027-05-19",
       "parentId": "p05",
       "blockedBy": [
         "p04"
@@ -1468,12 +1468,12 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1789088386260
+      "updatedAt": 1797042468105
     },
     {
       "id": "p06",
       "name": "Migrate Tier 3 accounts to SimpleLogin aliases (low-stakes, shopping, misc)",
-      "notes": "",
+      "notes": "Moved from 2026-05-31 to backlog, no date (Connor, Dec 11, overdue triage): dated once Tier 3 is counted from the categorized account list (p03) and Tier 1 and 2 are done.",
       "goal": "G1",
       "priority": "Mid",
       "status": "backlog",
@@ -1482,7 +1482,7 @@
       "month": "",
       "week": "",
       "startDate": "2026-05-28",
-      "dueDate": "2026-05-31",
+      "dueDate": "",
       "parentId": "",
       "blockedBy": [
         "p05"
@@ -1496,12 +1496,12 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1789088386260
+      "updatedAt": 1797042468107
     },
     {
       "id": "p07",
       "name": "Confirm Microsoft account fully detached — no Tier 1 accounts remaining",
-      "notes": "Verify no Tier 1 (identity/financial/medical/career) login still routes through the Microsoft account — closes out the SimpleLogin migration for the highest-stakes accounts.",
+      "notes": "Verify no Tier 1 (identity/financial/medical/career) login still routes through the Microsoft account — closes out the SimpleLogin migration for the highest-stakes accounts. | Moved from 2026-05-31 to backlog, no date (Connor, Dec 11, overdue triage): dated once Tier 3 is counted from the categorized account list (p03) and Tier 1 and 2 are done.",
       "goal": "G1",
       "priority": "High",
       "status": "backlog",
@@ -1510,7 +1510,7 @@
       "month": "",
       "week": "",
       "startDate": "2026-05-28",
-      "dueDate": "2026-05-31",
+      "dueDate": "",
       "parentId": "",
       "blockedBy": [
         "p06"
@@ -1524,7 +1524,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958079,
-      "updatedAt": 1789088386260
+      "updatedAt": 1797042468108
     },
     {
       "id": "a02",
