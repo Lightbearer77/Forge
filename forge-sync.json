@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-12T02:21:50.546Z",
+  "lastUpdated": "2026-12-12T02:24:48.295Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -8194,16 +8194,16 @@
     {
       "id": "f26_071",
       "name": "Give Andrew one small, kind gesture — no strings, no ask attached; note how it lands",
-      "notes": "Rewritten in place Nov 15 (Connor) (was: Forge Filter vetting pipeline, target 4-6 over time). Inner circle = people who reliably get together with Connor (Robbie is one). The tribe (the Asatru group, about 7) is a separate, looser thing; headcount is no longer the measure, reliability is. Connor's working hypothesis, held loosely: Andrew's pulling back may be about trust and pressure; the gesture tests it and also shows what the problem is not about. Rules: small and thoughtful, not valuable; never tied to an invitation or to anything Andrew does; not a strain on Connor's budget; not too strong, not too many. No further status conversation with Andrew: that is already done and more would read as pressure. Floor for Mu: one gesture given, and the result noted (his reaction, and whether he reaches out or accepts the next invitation within about two weeks). Log it in the Rep:: log or the Daily Recap. | Moved from 11-22 to 12-01 (Connor, Nov 29 milestone review): the gesture has not happened; it comes before the Dec 2 scoring task (f26_210). | Moved from 2026-12-01 to 2026-12-07 (Connor, Dec 4 Mu close sweep).",
+      "notes": "Rewritten in place Nov 15 (Connor) (was: Forge Filter vetting pipeline, target 4-6 over time). Inner circle = people who reliably get together with Connor (Robbie is one). The tribe (the Asatru group, about 7) is a separate, looser thing; headcount is no longer the measure, reliability is. Connor's working hypothesis, held loosely: Andrew's pulling back may be about trust and pressure; the gesture tests it and also shows what the problem is not about. Rules: small and thoughtful, not valuable; never tied to an invitation or to anything Andrew does; not a strain on Connor's budget; not too strong, not too many. No further status conversation with Andrew: that is already done and more would read as pressure. Floor for Mu: one gesture given, and the result noted (his reaction, and whether he reaches out or accepts the next invitation within about two weeks). Log it in the Rep:: log or the Daily Recap. | Moved from 11-22 to 12-01 (Connor, Nov 29 milestone review): the gesture has not happened; it comes before the Dec 2 scoring task (f26_210). | Moved from 2026-12-01 to 2026-12-07 (Connor, Dec 4 Mu close sweep). | Moved from 2026-12-07 to 2026-12-18 (Connor, Dec 11, overdue triage): Date chosen by Claude Dec 11, the day before Bros-mas.",
       "goal": "G2",
       "priority": "High",
       "status": "todo",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
-      "week": "W50",
+      "week": "W51",
       "startDate": "",
-      "dueDate": "2026-12-07",
+      "dueDate": "2026-12-18",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -8215,7 +8215,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1796433134954
+      "updatedAt": 1797042288161
     },
     {
       "id": "f26_073",
@@ -8612,16 +8612,16 @@
     {
       "id": "f26_088",
       "name": "Draft 2027 execution chunk from the 5-year plan (Growth year)",
-      "notes": "moved from Dec 28 — drafting must precede assessment | Moved from 2026-12-02 to 2026-12-09 (Connor, Dec 4 Mu close sweep).",
+      "notes": "moved from Dec 28 — drafting must precede assessment | Moved from 2026-12-02 to 2026-12-09 (Connor, Dec 4 Mu close sweep). | Moved from 2026-12-09 to 2026-12-22 (Connor, Dec 11, overdue triage): Date chosen by Claude Dec 11: after the Dec 16 Trajectory Read, before Dec 29 f26_103.",
       "goal": "G2",
       "priority": "High",
       "status": "in-progress",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
-      "week": "W50",
+      "week": "W52",
       "startDate": "",
-      "dueDate": "2026-12-09",
+      "dueDate": "2026-12-22",
       "parentId": "",
       "blockedBy": [
         "f26_140"
@@ -8635,7 +8635,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1796433134954
+      "updatedAt": 1797042288162
     },
     {
       "id": "f26_089",
@@ -8748,16 +8748,16 @@
     {
       "id": "f26_093",
       "name": "Land or explicitly kill every open 2026 item — no silent carry-forward",
-      "notes": "a killed item is a decision; an ignored item is a leak | Nov 15 (Connor): triage call. The journal search is moved with a date (ms8_05, end of Beta 2027), not landed or killed; a dated move is not a silent carry.",
+      "notes": "a killed item is a decision; an ignored item is a leak | Nov 15 (Connor): triage call. The journal search is moved with a date (ms8_05, end of Beta 2027), not landed or killed; a dated move is not a silent carry. | Moved from 2026-12-09 to 2026-12-29 (Connor, Dec 11, overdue triage): Date chosen by Claude Dec 11: closes with the Dec 29 session once the triage items are landed or killed.",
       "goal": "G1",
       "priority": "High",
       "status": "backlog",
       "section": "Planning & Review",
       "level": 0,
       "month": "M13",
-      "week": "W50",
+      "week": "W53",
       "startDate": "",
-      "dueDate": "2026-12-09",
+      "dueDate": "2026-12-29",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -8769,7 +8769,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1794770813103
+      "updatedAt": 1797042288163
     },
     {
       "id": "f26_094",
@@ -11173,16 +11173,16 @@
     {
       "id": "f26_200",
       "name": "Book the Evolt scan #3 (before Dec 30)",
-      "notes": "Added Nov 8 with the outcome measures. Scan #3 is the only measurement that shows whether the training and the Nov 2 diet are building lean mass; without it the Dec 30 gate scores attendance only. Book a slot that lands by Dec 23 (f26_082 is the scan itself). Baseline to beat: lean mass 121.3 lb (Evolt, May 7). Treat this scan as the reset baseline for the locked carnivore protocol (Nov 2). | Moved from 2026-11-18 to 2026-12-07 (Connor, Dec 4 Mu close sweep).",
+      "notes": "Added Nov 8 with the outcome measures. Scan #3 is the only measurement that shows whether the training and the Nov 2 diet are building lean mass; without it the Dec 30 gate scores attendance only. Book a slot that lands by Dec 23 (f26_082 is the scan itself). Baseline to beat: lean mass 121.3 lb (Evolt, May 7). Treat this scan as the reset baseline for the locked carnivore protocol (Nov 2). | Moved from 2026-11-18 to 2026-12-07 (Connor, Dec 4 Mu close sweep). | Moved from 2026-12-07 to 2026-12-14 (Connor, Dec 11, overdue triage): Date chosen by Claude Dec 11 so the scan lands by Dec 23.",
       "goal": "G3",
       "priority": "Mid",
       "status": "todo",
       "section": "Health & Body",
       "level": 0,
       "month": "M13",
-      "week": "W50",
+      "week": "W51",
       "startDate": "",
-      "dueDate": "2026-12-07",
+      "dueDate": "2026-12-14",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -11194,7 +11194,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794199956590,
-      "updatedAt": 1796433134954
+      "updatedAt": 1797042288160
     },
     {
       "id": "f26_201",
@@ -12154,16 +12154,16 @@
     {
       "id": "f26_237",
       "name": "Plan the menu: feast, light dinner, goodies",
-      "notes": "Feast as the centerpiece (a roast, ham or prime rib fits the carnivore protocol). Sweets come from the guests. If there is a treat exception for Connor, name it and set its time in advance.",
+      "notes": "Feast as the centerpiece (a roast, ham or prime rib fits the carnivore protocol). Sweets come from the guests. If there is a treat exception for Connor, name it and set its time in advance. | Moved from 2026-12-05 to 2026-12-16 (Connor, Dec 11, overdue triage): Dec 11 (Connor): not done, but it is a potluck, so the menu fills in as the date closes. Date set to check the guest dishes against the feast and fill gaps.",
       "goal": "G2",
       "priority": "Mid",
       "status": "todo",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
-      "week": "W49",
+      "week": "W51",
       "startDate": "",
-      "dueDate": "2026-12-05",
+      "dueDate": "2026-12-16",
       "parentId": "f26_231",
       "blockedBy": [],
       "milestone": false,
@@ -12175,7 +12175,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794869604376,
-      "updatedAt": 1794869604376
+      "updatedAt": 1797042288159
     },
     {
       "id": "f26_238",
@@ -12336,16 +12336,16 @@
     {
       "id": "f26_244",
       "name": "Plan out Bros-mas",
-      "notes": "Planning counterpart to the older \"Bros-mas setup\" task (t_1794262690453_x554y4, due Dec 11, no section). Created in the Tasks app Nov 28, due Dec 5, High. From the Tasks-app inbox (Nov 29 export).",
+      "notes": "Planning counterpart to the older \"Bros-mas setup\" task (t_1794262690453_x554y4, due Dec 11, no section). Created in the Tasks app Nov 28, due Dec 5, High. From the Tasks-app inbox (Nov 29 export). | Moved from 2026-12-05 to 2026-12-14 (Connor, Dec 11, overdue triage): Dec 11 (Connor): plan not formally finished; stays open.",
       "goal": "G2",
       "priority": "High",
       "status": "todo",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
-      "week": "W49",
+      "week": "W51",
       "startDate": "",
-      "dueDate": "2026-12-05",
+      "dueDate": "2026-12-14",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -12357,7 +12357,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1795977756463,
-      "updatedAt": 1795977756463
+      "updatedAt": 1797042288158
     },
     {
       "id": "f26_245",
