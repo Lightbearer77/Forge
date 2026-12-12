@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-12T20:43:37.638Z",
+  "lastUpdated": "2026-12-12T20:49:55.433Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -13239,10 +13239,10 @@
     {
       "id": "f26_278",
       "name": "Add an event-debrief rollup to the EoM template",
-      "notes": "Split from f26_246 (Dec 12). A dataviewjs section in the EoM that reads that month's Event Debriefs folder and lists each event with its rating, GoalMet, and the three Change:: lines, so event lessons feed the month decision. Connor uploaded the current EoM template Dec 12; Claude patches, Connor places (patch the template and the existing Nu EoM). Test it on the Bros-giving and Brosmas debriefs. The Dec 21 due date is Claude's, not Connor's: it lets the rollup be checked on real data after the Dec 19 event and land before Nu closes; move it if wrong. Related: f26_246, f26_228.",
+      "notes": "Split from f26_246 (Dec 12). A dataviewjs section in the EoM that reads that month's Event Debriefs folder and lists each event with its rating, GoalMet, and the three Change:: lines, so event lessons feed the month decision. Connor uploaded the current EoM template Dec 12; Claude patches, Connor places (patch the template and the existing Nu EoM). Test it on the Bros-giving and Brosmas debriefs. The Dec 21 due date is Claude's, not Connor's: it lets the rollup be checked on real data after the Dec 19 event and land before Nu closes; move it if wrong. Related: f26_246, f26_228. | Marked done Dec 12 (Connor): section 6b \"Events This Month\" added to the EoM template and the Nu EoM; Nu Section F brought in line with the template. Not yet seen rendering in Obsidian; first real check is the Brosmas debrief after Dec 19.",
       "goal": "G2",
       "priority": "Mid",
-      "status": "todo",
+      "status": "done",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
@@ -13253,14 +13253,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-12",
       "sortOrder": 278,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1797108217581,
-      "updatedAt": 1797108217581
+      "updatedAt": 1797108595365
     }
   ],
   "milestones": [
