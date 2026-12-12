@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-12T02:13:36.027Z",
+  "lastUpdated": "2026-12-12T02:21:50.546Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -4718,16 +4718,16 @@
     {
       "id": "v14",
       "name": "Identify one community project or mentorship opportunity to lead by Q4 — research options and commit to one",
-      "notes": "Research options and commit to leading one community project or mentorship effort by Q4.",
+      "notes": "Research options and commit to leading one community project or mentorship effort by Q4. | Moved from 2026-06-30 to 2027-02-25 (Connor, Dec 11, overdue triage: redate; date chosen by Claude, change if wrong). The old 'by Q4' framing is gone; research options and commit to one. Thursday: handled at 5:00 pm.",
       "goal": "G2",
       "priority": "Mid",
       "status": "backlog",
       "section": "Identity & Practice",
       "level": 3,
-      "month": "M06",
-      "week": "W26",
+      "month": "M02",
+      "week": "W08",
       "startDate": "",
-      "dueDate": "2026-06-30",
+      "dueDate": "2027-02-25",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -4739,7 +4739,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784393287371,
-      "updatedAt": 1785960969568
+      "updatedAt": 1797042110427
     },
     {
       "id": "v15",
@@ -6258,16 +6258,16 @@
     {
       "id": "f26_011",
       "name": "Attend first social event with intention of meeting quality women",
-      "notes": "overdue Jun 6",
+      "notes": "overdue Jun 6 | Moved from 2026-08-08 to 2027-01-09 (Connor, Dec 11, overdue triage: redate; date chosen by Claude, a Saturday, change if it clashes). Find the event first (Thu night to Sun afternoon, within reach of Salt Lake City); the rep counts in the shared aMCC log.",
       "goal": "G2",
       "priority": "Mid",
       "status": "todo",
       "section": "Longhouse & Tribe",
       "level": 0,
-      "month": "M08",
-      "week": "W32",
+      "month": "M01",
+      "week": "W01",
       "startDate": "",
-      "dueDate": "2026-08-08",
+      "dueDate": "2027-01-09",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -6279,7 +6279,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1784582884128
+      "updatedAt": 1797042110426
     },
     {
       "id": "f26_118",
@@ -7205,17 +7205,17 @@
     },
     {
       "id": "f26_033",
-      "name": "Phase 1 → Phase 2 assessment — is the squad ready for first formal quorum?",
-      "notes": "Evaluate whether the current informal group (Phase 1) is ready to move to a formally recognized quorum (Phase 2).",
+      "name": "Rework the Phase 1 → Phase 2 squad assessment (is a formal quorum realistic?)",
+      "notes": "Evaluate whether the current informal group (Phase 1) is ready to move to a formally recognized quorum (Phase 2). | Rewritten in place Dec 11 (Connor): the original yes/no assessment is not answerable now. Connor does not know the squad will ever be ready, but Robbie seems to want it, so the work continues as a rework: define what 'ready' would mean and how it would be seen, then re-assess. Moved from 2026-08-12 to backlog, no date (overdue triage); give it a date when the rework is scoped.",
       "goal": "G2",
       "priority": "High",
-      "status": "todo",
+      "status": "backlog",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "",
       "week": "",
       "startDate": "",
-      "dueDate": "2026-08-12",
+      "dueDate": "",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -7227,7 +7227,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1789088386260
+      "updatedAt": 1797042110425
     },
     {
       "id": "f26_034",
@@ -7310,16 +7310,16 @@
     {
       "id": "f26_037",
       "name": "Metabolic health re-test completed",
-      "notes": "Re-run the metabolic health panel to check progress since the original baseline test.",
+      "notes": "Re-run the metabolic health panel to check progress since the original baseline test. | Moved from 2026-08-20 to 2026-12-12 (Connor, Dec 11): has the go-ahead, needs one day to go in. Saturday, arrive 9:00 am (the morning-slot rule from f26_213; fasting per the order, ask if unsure). Lab hours checked Dec 11: Tanner Clinic Layton Parkway blood draw is Sat 8 am-12 pm; Quest Layton is closed Saturdays. Confirm which lab holds the order. If this is the same draw as f26_215 (redraw + EKG), close that too.",
       "goal": "G3",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Health & Body",
       "level": 0,
-      "month": "M09",
-      "week": "W34",
+      "month": "M13",
+      "week": "W50",
       "startDate": "",
-      "dueDate": "2026-08-20",
+      "dueDate": "2026-12-12",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -7331,7 +7331,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1785960969568
+      "updatedAt": 1797042110424
     },
     {
       "id": "f26_038",
@@ -8168,10 +8168,10 @@
     {
       "id": "f26_070",
       "name": "Winter Nights blót (Vetrnætr) — held at the Vé",
-      "notes": "wheel-of-year cadence: nothing between Midsummer and Yule",
+      "notes": "wheel-of-year cadence: nothing between Midsummer and Yule | Marked done Dec 11 (Connor's word; the actual completion date was not logged).",
       "goal": "G2",
       "priority": "Mid",
-      "status": "backlog",
+      "status": "done",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M11",
@@ -8182,14 +8182,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-11",
       "sortOrder": 70,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1784582884128
+      "updatedAt": 1797042110423
     },
     {
       "id": "f26_071",
@@ -12021,10 +12021,10 @@
     {
       "id": "f26_232",
       "name": "Book the clubhouse for Sat Dec 19",
-      "notes": "Clubhouse fee: $75, rolled into the rent payment, plus $25 per hour on top (Connor, Nov 16). Settle the hours first (setup and cleanup count). Confirm: capacity, kitchen access, decoration and alcohol rules, cleaning expectations, keys or access. Also ask whether Dec 12 and Dec 5 are open as backups. | Moved from 2026-11-19 to 2026-12-05 (Connor, Dec 4 Mu close sweep).",
+      "notes": "Clubhouse fee: $75, rolled into the rent payment, plus $25 per hour on top (Connor, Nov 16). Settle the hours first (setup and cleanup count). Confirm: capacity, kitchen access, decoration and alcohol rules, cleaning expectations, keys or access. Also ask whether Dec 12 and Dec 5 are open as backups. | Moved from 2026-11-19 to 2026-12-05 (Connor, Dec 4 Mu close sweep). | Marked done Dec 11 (Connor's word; the actual completion date was not logged).",
       "goal": "G2",
       "priority": "High",
-      "status": "todo",
+      "status": "done",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
@@ -12035,14 +12035,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-11",
       "sortOrder": 232,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794869604376,
-      "updatedAt": 1796433134954
+      "updatedAt": 1797042110419
     },
     {
       "id": "f26_233",
@@ -12073,10 +12073,10 @@
     {
       "id": "f26_234",
       "name": "Lock the date and send the invitations",
-      "notes": "Send once the clubhouse is booked and the squad has answered. Include date, start and end time, what to bring (sweets are the guests' contribution), and the gift-sharing rules. If Dec 19 fails, move the clubhouse booking to the date that wins. | Moved from 2026-11-30 to 2026-12-05 (Connor, Dec 4 Mu close sweep).",
+      "notes": "Send once the clubhouse is booked and the squad has answered. Include date, start and end time, what to bring (sweets are the guests' contribution), and the gift-sharing rules. If Dec 19 fails, move the clubhouse booking to the date that wins. | Moved from 2026-11-30 to 2026-12-05 (Connor, Dec 4 Mu close sweep). | Marked done Dec 11 (Connor's word; the actual completion date was not logged).",
       "goal": "G2",
       "priority": "High",
-      "status": "todo",
+      "status": "done",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
@@ -12090,14 +12090,14 @@
       ],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-11",
       "sortOrder": 234,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794869604376,
-      "updatedAt": 1796433134954
+      "updatedAt": 1797042110420
     },
     {
       "id": "f26_235",
@@ -12310,10 +12310,10 @@
     {
       "id": "f26_243",
       "name": "Call Hannah Burgess (GI) and book a gastroenterologist appointment",
-      "notes": "Mu 20 lesson fix (Nov 29, Connor): book the gastroenterologist now that the deductible is met. Call Mon Nov 30 at 8:00am, same calendar block as the Tanner Clinic call for Dr. Baxter. Ask: (1) are you in-network; (2) is a PCP referral required, and if so can Dr. Baxter's office send it, or does it need to follow the Baxter visit; (3) earliest new-patient slot and whether a morning is possible; (4) cash-price estimate for the visit if out of network (HSA-eligible). If a referral is required, add a task to get it from the Baxter visit. | Moved from 2026-11-30 to 2026-12-07 (Connor, Dec 4 Mu close sweep).",
+      "notes": "Mu 20 lesson fix (Nov 29, Connor): book the gastroenterologist now that the deductible is met. Call Mon Nov 30 at 8:00am, same calendar block as the Tanner Clinic call for Dr. Baxter. Ask: (1) are you in-network; (2) is a PCP referral required, and if so can Dr. Baxter's office send it, or does it need to follow the Baxter visit; (3) earliest new-patient slot and whether a morning is possible; (4) cash-price estimate for the visit if out of network (HSA-eligible). If a referral is required, add a task to get it from the Baxter visit. | Moved from 2026-11-30 to 2026-12-07 (Connor, Dec 4 Mu close sweep). | Marked done Dec 11 (Connor's word; the actual completion date was not logged).",
       "goal": "G3",
       "priority": "Mid",
-      "status": "todo",
+      "status": "done",
       "section": "Health & Body",
       "level": 0,
       "month": "M13",
@@ -12324,14 +12324,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-11",
       "sortOrder": 243,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1795976143255,
-      "updatedAt": 1796433134954
+      "updatedAt": 1797042110422
     },
     {
       "id": "f26_244",
@@ -12884,10 +12884,10 @@
     {
       "id": "f26_265",
       "name": "Set up the cooking sheets for Bros-mas and for Christmas with Mom and Dad, and send each to the people responsible",
-      "notes": "Added Dec 6 (Connor, WA49 close): Bros-mas and Christmas with Mom and with Dad are planned separately, each with its own cooking Excel sheet, sent out to whoever is responsible for each dish, the way it was done for Thanksgiving. Context: Bros-mas/Friendsmas feast is Sat Dec 19 at the clubhouse (f26_231, f26_237 menu); Mom's visit starts Wed Dec 23 (f26_258); Dad's date is not picked yet (f26_261, due Dec 11), so his sheet needs that date. The Dec 11 errand tasks (Bros-mas setup, brut wine, groceries, Champagne glasses) wait for what the sheets say; re-date them after this task.",
+      "notes": "Added Dec 6 (Connor, WA49 close): Bros-mas and Christmas with Mom and with Dad are planned separately, each with its own cooking Excel sheet, sent out to whoever is responsible for each dish, the way it was done for Thanksgiving. Context: Bros-mas/Friendsmas feast is Sat Dec 19 at the clubhouse (f26_231, f26_237 menu); Mom's visit starts Wed Dec 23 (f26_258); Dad's date is not picked yet (f26_261, due Dec 11), so his sheet needs that date. The Dec 11 errand tasks (Bros-mas setup, brut wine, groceries, Champagne glasses) wait for what the sheets say; re-date them after this task. | Marked done Dec 11 (Connor's word; the actual completion date was not logged).",
       "goal": "G2",
       "priority": "High",
-      "status": "todo",
+      "status": "done",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
@@ -12898,14 +12898,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-11",
       "sortOrder": 265,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1796595714227,
-      "updatedAt": 1796595714227
+      "updatedAt": 1797042110421
     },
     {
       "id": "f26_266",

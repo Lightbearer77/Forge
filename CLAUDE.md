@@ -195,13 +195,19 @@ Forge owns "this is due".
 
 Not built (deliberately): overdue digest, per-task offsets, snooze.
 
+## Retired fields
+
+- **`level` field: RETIRED by Connor, Dec 11, 2026 (f26_039).** Dead
+  pre-reformation residue: nothing reads it, new tasks write 0, and the old
+  values (about 183 tasks carry 1–5) are ignored. It is NOT removed from the
+  schema or normalizeTask (that would need a schema change and an app build);
+  it simply stays inert. Do not give it a job, display it, or filter on it.
+
 ## Parked decisions — Connor's, not yours
 
-- **`level` field**: carried inert since Eta (pre-reformation residue).
-  Ratify-or-retire is HIS call. Surface it; do not decide it.
-- **Unbound Time tracker**: listed for Forge in his notes, but needs his
-  spec (what is tracked, how the earned tier accrues) before anything is
-  built. Do not design it unprompted.
+- **Unbound Time tracker**: RULED Dec 11, 2026 (f26_035): tracking stays in
+  the vault. The Weekly Mini §4 computes the threshold from Forge data; no
+  tracker is built in the app. Do not design one unprompted.
 
 ## Known bugs / remaining Kappa work (ordinary — safe for any model)
 
