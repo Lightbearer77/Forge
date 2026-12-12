@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-12T02:27:48.147Z",
+  "lastUpdated": "2026-12-12T02:31:16.125Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -13267,7 +13267,7 @@
     {
       "id": "ms11_01",
       "name": "Microplastics protocol to maintained standard; deferred environmental items done",
-      "notes": "Aggregate of two tasks — shift the microplastics protocol from active project to maintained habit, plus catch-up on deferred items (bedding, air purifiers, clothing audit, rug replacement). | On hold (Connor, Nov 2; was Nov 4). New date to be set, possibly 2027.",
+      "notes": "Aggregate of two tasks — shift the microplastics protocol from active project to maintained habit, plus catch-up on deferred items (bedding, air purifiers, clothing audit, rug replacement). | On hold (Connor, Nov 2; was Nov 4). New date to be set, possibly 2027. | Closed Dec 11 (Connor, overdue triage): the microplastics effort is finished as a project (duplicate pair ms6_06 and ms11_01; every linked task is done, retired or gone). Tombstoned, not completed, so it does not count as an achievement.",
       "goal": "G3",
       "month": "",
       "dueDate": "",
@@ -13280,9 +13280,9 @@
       "completed": false,
       "completedAt": "",
       "sortOrder": 0,
-      "deleted": false,
+      "deleted": true,
       "createdAt": 1784393287371,
-      "updatedAt": 1793903772078
+      "updatedAt": 1797042676008
     },
     {
       "id": "ms11_02",
@@ -14216,7 +14216,7 @@
     {
       "id": "ms6_06",
       "name": "Full home microplastics audit completed — all major vectors controlled",
-      "notes": "Aggregate of eight tasks — single-use plastic ban plus room-by-room audits (kitchen, bathroom, bedroom/living), a consolidated replacement list, carpet/rug swap, and a final capstone sweep.",
+      "notes": "Aggregate of eight tasks — single-use plastic ban plus room-by-room audits (kitchen, bathroom, bedroom/living), a consolidated replacement list, carpet/rug swap, and a final capstone sweep. | Closed Dec 11 (Connor, overdue triage): the microplastics effort is finished as a project (duplicate pair ms6_06 and ms11_01; every linked task is done, retired or gone). Tombstoned, not completed, so it does not count as an achievement.",
       "goal": "G3",
       "month": "M07",
       "dueDate": "2026-06-30",
@@ -14235,9 +14235,9 @@
       "completed": false,
       "completedAt": "",
       "sortOrder": 0,
-      "deleted": false,
+      "deleted": true,
       "createdAt": 1784316958081,
-      "updatedAt": 1786728570260
+      "updatedAt": 1797042676007
     },
     {
       "id": "ms7_02",
