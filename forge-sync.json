@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-12T20:13:04.319Z",
-  "updatedBy": "Claude",
+  "lastUpdated": "2026-12-12T20:17:13.554Z",
+  "updatedBy": "Forge",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -14587,25 +14587,6 @@
       "updatedAt": 1796431946293
     },
     {
-      "id": "ms6_03",
-      "name": "Protective order reviewed — proof gathered that it no longer applies, sent to friend",
-      "notes": "Single-task checkpoint — confirm current status, compile documentation, share with contact. Not an enforcement matter. | Moved from 2026-12-01 to 2026-12-10 (Connor, Dec 4 Mu close sweep): a dated move, not a silent carry. | Moved from 2026-12-10 to 2026-12-30 (Connor, Dec 11, overdue triage): held; to be finished before the end of the year.",
-      "goal": "G2",
-      "month": "M13",
-      "dueDate": "2026-12-30",
-      "msTag": "MS13",
-      "msWeek": "MSW53",
-      "taskIds": [
-        "c01"
-      ],
-      "completed": false,
-      "completedAt": "",
-      "sortOrder": 0,
-      "deleted": false,
-      "createdAt": 1784316958081,
-      "updatedAt": 1797042746081
-    },
-    {
       "id": "ms6_01",
       "name": "Inner circle: find a third reliable member alongside Robbie (Andrew first)",
       "notes": "Rewritten in place Nov 15 (Connor) (was: Tribe at 4-6 members with vetting process started, due Oct 31). Floor: one kind gesture to Andrew, result noted. Target: two hangouts in a Greek month without Robbie prompting. Ceiling: Andrew starts a message or suggestion himself. Real read: Feb 25, 2027 (f26_211). Manual checkpoint; a35 (wife-search vetting criteria, already done) removed from this milestone. | Moved from 2026-12-02 to 2026-12-21 (Connor, Dec 4 Mu close sweep): a dated move, not a silent carry.",
@@ -14723,6 +14704,50 @@
       "updatedAt": 1794781256185
     },
     {
+      "id": "ms6_03",
+      "name": "Protective order reviewed — proof gathered that it no longer applies, sent to friend",
+      "notes": "Single-task checkpoint — confirm current status, compile documentation, share with contact. Not an enforcement matter. | Moved from 2026-12-01 to 2026-12-10 (Connor, Dec 4 Mu close sweep): a dated move, not a silent carry. | Moved from 2026-12-10 to 2026-12-30 (Connor, Dec 11, overdue triage): held; to be finished before the end of the year.",
+      "goal": "G2",
+      "month": "M13",
+      "dueDate": "2026-12-30",
+      "msTag": "MS13",
+      "msWeek": "MSW53",
+      "taskIds": [
+        "c01"
+      ],
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 0,
+      "deleted": false,
+      "createdAt": 1784316958081,
+      "updatedAt": 1797042746081
+    },
+    {
+      "id": "ms13_03",
+      "name": "Emergency fund recovery plan live (card visible, plan reset, payroll re-routed)",
+      "notes": "Manual checkpoint (f26_272). The December part of the recovery roadmap (claude/Emergency_Fund_Recovery_Roadmap.md): see the card, test for debt carry, decide the new pace at f26_095, re-route payroll. Runs alongside ms5_06, whose $6,500 floor the Dec 10 balance of $6,218 already misses.",
+      "goal": "G4",
+      "month": "M13",
+      "dueDate": "2026-12-30",
+      "msTag": "MS13",
+      "msWeek": "MSW53",
+      "taskIds": [
+        "f26_266",
+        "f26_267",
+        "f26_268",
+        "f26_269",
+        "f26_270",
+        "f26_271",
+        "f26_272"
+      ],
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 5,
+      "deleted": false,
+      "createdAt": 1796905965299,
+      "updatedAt": 1796905965299
+    },
+    {
       "id": "ms13_01",
       "name": "Visit a synagogue once, to see how it feels (no commitment)",
       "notes": "Single-task checkpoint. Dec 4 (Connor): softened from 'Decide faith path: Asatru or Orthodox conversion' (was due 2026-12-30) to a first visit, to see how it feels before committing to a faith. Moved from 2026-12-30 to 2027-01-09. The decision itself is not scheduled; the G2 re-spine and the fork sweep stay open until it is.",
@@ -14829,73 +14854,6 @@
       "updatedAt": 1797102688677
     },
     {
-      "id": "ms9_06",
-      "name": "Bury the Chest v1 — 3-2-1 backup protocol defined and running across Qubes + server",
-      "notes": "Aggregate of two tasks — full data backup protocol and an encrypted offsite copy, both tracing back to the lesson that no backup protocol existed before the drive-recovery effort. | Dec 4 (Connor): Bury the Chest runs across Qubes + server, so it waits for the server build. Dated 2027-03-26, after server up (v10, 2027-03-12). Was unscheduled. | Dec 12 (Connor, linking pass): linked v06, f26_141 (automated backups; phone and watch backup), both dated before this checkpoint. Completion stays manual.",
-      "goal": "G1",
-      "month": "M04",
-      "dueDate": "2027-03-26",
-      "msTag": "MS2027",
-      "msWeek": "MSW12",
-      "taskIds": [
-        "v22",
-        "f26_021",
-        "v06",
-        "f26_141"
-      ],
-      "completed": false,
-      "completedAt": "",
-      "sortOrder": 0,
-      "deleted": false,
-      "createdAt": 1785859437942,
-      "updatedAt": 1797102688678
-    },
-    {
-      "id": "ms13_03",
-      "name": "Emergency fund recovery plan live (card visible, plan reset, payroll re-routed)",
-      "notes": "Manual checkpoint (f26_272). The December part of the recovery roadmap (claude/Emergency_Fund_Recovery_Roadmap.md): see the card, test for debt carry, decide the new pace at f26_095, re-route payroll. Runs alongside ms5_06, whose $6,500 floor the Dec 10 balance of $6,218 already misses.",
-      "goal": "G4",
-      "month": "M13",
-      "dueDate": "2026-12-30",
-      "msTag": "MS13",
-      "msWeek": "MSW53",
-      "taskIds": [
-        "f26_266",
-        "f26_267",
-        "f26_268",
-        "f26_269",
-        "f26_270",
-        "f26_271",
-        "f26_272"
-      ],
-      "completed": false,
-      "completedAt": "",
-      "sortOrder": 5,
-      "deleted": false,
-      "createdAt": 1796905965299,
-      "updatedAt": 1796905965299
-    },
-    {
-      "id": "ms13_04",
-      "name": "Emergency fund back at the 3-month floor ($11,775)",
-      "notes": "Manual checkpoint (f26_274). Provisional date, six months from the Dec 15 decision; the f26_095 review sets the real one. From $6,218 on Dec 10 the gap is $5,557. See the roadmap doc (claude/Emergency_Fund_Recovery_Roadmap.md) for months-to-floor at each net deposit rate.",
-      "goal": "G4",
-      "month": "M06",
-      "dueDate": "2027-06-17",
-      "msTag": "MS2027",
-      "msWeek": "MSW24",
-      "taskIds": [
-        "f26_273",
-        "f26_274"
-      ],
-      "completed": false,
-      "completedAt": "",
-      "sortOrder": 6,
-      "deleted": false,
-      "createdAt": 1796905965299,
-      "updatedAt": 1796905965299
-    },
-    {
       "id": "ms13_05",
       "name": "Server services running: drives pooled, Immich and Nextcloud live, build documented",
       "notes": "Added Dec 12 (Connor, G1 linking pass). Sits between the baseline gate (ms13_02, firewall and updates) and the backup checkpoint (ms9_06): the drives, Immich, Nextcloud, SSL and the rebuild guide had no milestone above them. Checkpoint task: v10 (server up, Mar 12). Includes the 2TB drive SMART check and pool release (f26_206, f26_207) because the drive feeds v04. Dated Mar 25, the last Thursday of Gamma, same day as ms13_02; handle at 5:00 pm. Completion is manual.",
@@ -14925,6 +14883,28 @@
       "updatedAt": 1797102688680
     },
     {
+      "id": "ms9_06",
+      "name": "Bury the Chest v1 — 3-2-1 backup protocol defined and running across Qubes + server",
+      "notes": "Aggregate of two tasks — full data backup protocol and an encrypted offsite copy, both tracing back to the lesson that no backup protocol existed before the drive-recovery effort. | Dec 4 (Connor): Bury the Chest runs across Qubes + server, so it waits for the server build. Dated 2027-03-26, after server up (v10, 2027-03-12). Was unscheduled. | Dec 12 (Connor, linking pass): linked v06, f26_141 (automated backups; phone and watch backup), both dated before this checkpoint. Completion stays manual.",
+      "goal": "G1",
+      "month": "M04",
+      "dueDate": "2027-03-26",
+      "msTag": "MS2027",
+      "msWeek": "MSW12",
+      "taskIds": [
+        "v22",
+        "f26_021",
+        "v06",
+        "f26_141"
+      ],
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 0,
+      "deleted": false,
+      "createdAt": 1785859437942,
+      "updatedAt": 1797102688678
+    },
+    {
       "id": "ms13_06",
       "name": "Digital Sovereignty migration: Tier 1 and Tier 2 accounts moved to SimpleLogin aliases",
       "notes": "Added Dec 12 (Connor, G1 linking pass). Operational checkpoint under the 5-accounts-a-week pace (Dec 10): Tier 1 done Jan 27 (p04), Tier 2 done May 19 (p05). p06 (Tier 3) and p07 (Microsoft account detached) are linked but undated. This is not the G1 gate line: the wording of any gate line such as 'Big Tech dependencies retired' is Connor's to write on Dec 29 (f26_103). Completion is manual.",
@@ -14945,6 +14925,26 @@
       "deleted": false,
       "createdAt": 1797102688681,
       "updatedAt": 1797102688681
+    },
+    {
+      "id": "ms13_04",
+      "name": "Emergency fund back at the 3-month floor ($11,775)",
+      "notes": "Manual checkpoint (f26_274). Provisional date, six months from the Dec 15 decision; the f26_095 review sets the real one. From $6,218 on Dec 10 the gap is $5,557. See the roadmap doc (claude/Emergency_Fund_Recovery_Roadmap.md) for months-to-floor at each net deposit rate.",
+      "goal": "G4",
+      "month": "M06",
+      "dueDate": "2027-06-17",
+      "msTag": "MS2027",
+      "msWeek": "MSW24",
+      "taskIds": [
+        "f26_273",
+        "f26_274"
+      ],
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 6,
+      "deleted": false,
+      "createdAt": 1796905965299,
+      "updatedAt": 1796905965299
     }
   ],
   "runes": [
