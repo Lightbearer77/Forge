@@ -118,9 +118,9 @@ function AppContent() {
   const runSync = useCallback(async (quiet = false) => {
     setSyncing(true);
     try {
-      const file = await fetchSyncFile();
+      const file = await fetchSyncFile({ token: await getSetting('syncToken') });
       if (!file) {
-        if (!quiet) Alert.alert('Sync', 'No sync file published yet.');
+        if (!quiet) Alert.alert('Sync', 'No sync file found. If the repo is private, save a token in Settings.');
         return;
       }
       const [local, localMs, localRunes] = await Promise.all([

@@ -35,7 +35,7 @@ const { newTask, normalizeTask, fromWebTask, STATUSES, PRIORITIES, GOALS,
   newMilestone, normalizeMilestone, fromWebMilestone,
   newRune, normalizeRune } =
   await import(pathToFileURL(join(stage, 'model.mjs')).href);
-const { mergeSyncFile, serializeTasks, SYNC_FILE_VERSION } =
+const { mergeSyncFile, serializeTasks, SYNC_FILE_VERSION, fetchSyncFile, pushSyncFile, DEFAULT_SYNC_URL } =
   await import(pathToFileURL(join(stage, 'sync.mjs')).href);
 const { NU_2026_RUNE_ASSIGNMENTS, RUNE_GLYPHS } =
   await import(pathToFileURL(join(stage, 'runeData.mjs')).href);
@@ -1210,6 +1210,56 @@ ok(vcreate.includes('flag TEXT') && vcreate.includes('flag_date TEXT'), 'fresh-i
 ok(/SCHEMA_VERSION = 5/.test(storageSrc), 'schema version is 5');
 ok(/\n\s*5: async \(db\)/.test(storageSrc) && storageSrc.includes("PRAGMA table_info(tasks)"),
   'migration 5 exists and is guarded by PRAGMA table_info');
+
+// sync transport: signed-in reads, anonymous fallback only when no token exists
+{
+  const realFetch = globalThis.fetch;
+  let calls = [];
+  const stub = (status, body = { version: SYNC_FILE_VERSION, tasks: [] }) => {
+    calls = [];
+    globalThis.fetch = async (url, opts = {}) => {
+      calls.push({ url, opts });
+      return { status, ok: status >= 200 && status < 300, json: async () => body, text: async () => '' };
+    };
+  };
+  const threw = async (fn) => { try { await fn(); return false; } catch (e) { return e.message; } };
+
+  stub(200);
+  await fetchSyncFile();
+  ok(calls[0].url.startsWith(`${DEFAULT_SYNC_URL}?t=`), 'no token reads the raw URL');
+  ok(!calls[0].opts.headers.Authorization, 'no token sends no Authorization header');
+
+  stub(200);
+  await fetchSyncFile({ token: '   ' });
+  ok(calls[0].url.startsWith(DEFAULT_SYNC_URL), 'blank token counts as no token');
+
+  stub(200);
+  const got = await fetchSyncFile({ token: ' abc ' });
+  ok(got.version === SYNC_FILE_VERSION, 'signed-in read returns the file');
+  ok(calls[0].url.startsWith('https://api.github.com/repos/Lightbearer77/Forge/contents/forge-sync.json?t='),
+    'token reads the Contents API');
+  ok(calls[0].opts.headers.Authorization === 'token abc', 'token is trimmed into the header');
+  ok(calls[0].opts.headers.Accept === 'application/vnd.github.raw+json', 'raw media type requested');
+
+  for (const status of [401, 403, 404, 500]) {
+    stub(status);
+    ok(await threw(() => fetchSyncFile({ token: 'abc' })), `signed-in HTTP ${status} is an error`);
+    ok(calls.length === 1, `signed-in HTTP ${status} never falls back to the raw URL`);
+  }
+
+  stub(404);
+  ok((await fetchSyncFile()) === null, 'anonymous 404 returns null');
+
+  stub(200, { version: 99 });
+  ok(await threw(() => fetchSyncFile({ token: 'abc' })), 'unknown version is rejected');
+
+  stub(200, { sha: 's1' });
+  await pushSyncFile({ token: 'abc', tasks: [], milestones: [] });
+  ok(calls[0].opts.headers.Accept === 'application/vnd.github.object+json', 'push probe works past 1 MB');
+  ok(JSON.parse(calls[1].opts.body).sha === 's1', 'push sends the probed sha');
+
+  globalThis.fetch = realFetch;
+}
 
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

@@ -15,7 +15,7 @@ import {
 // The sync token is a FINE-GRAINED GitHub PAT scoped to the Forge repo only
 // (Contents: read/write). It is typed here once, stored in the on-device
 // SQLite settings table, and never leaves the phone except as the
-// Authorization header on pushes.
+// Authorization header on sync and push requests to api.github.com.
 export default function SettingsPanel({ visible, onClose }) {
   const [token, setToken] = useState('');
   const [tokenDirty, setTokenDirty] = useState(false);
@@ -152,10 +152,11 @@ export default function SettingsPanel({ visible, onClose }) {
           </View>
 
           <ScrollView contentContainerStyle={styles.body} keyboardShouldPersistTaps="handled">
-            <Text style={styles.sectionTitle}>SYNC · OUTBOUND</Text>
+            <Text style={styles.sectionTitle}>SYNC</Text>
             <Text style={styles.help}>
               Fine-grained GitHub token, scoped to the Forge repo only
-              (Contents: read & write). Stored on this device.
+              (Contents: read & write). Used by SYNC and PUSH, and required
+              once the repo is private. Stored on this device.
             </Text>
             <View style={styles.tokenRow}>
               <TextInput

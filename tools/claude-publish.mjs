@@ -1,14 +1,16 @@
 #!/usr/bin/env node
 // Claude-side publish discipline, mechanized. Fetches the CURRENT
-// forge-sync.json, merges your changes into it with the repo's tested LWW
-// engine, and emits the full merged snapshot to stdout — ready to PUT via
-// the GitHub Contents API. This ordering is what guarantees a publish can
+// forge-sync.json from origin/main with git (works public or private, using
+// the clone's own access), merges your changes into it with the repo's tested LWW
+// engine, and emits the full merged snapshot to stdout — ready to write over
+// forge-sync.json, commit and push. This ordering is what guarantees a publish can
 // never clobber a phone push you haven't seen.
 //
 // Usage: node tools/claude-publish.mjs my-changes.json > merged.json
 //   my-changes.json = { "tasks": [...], "milestones": [...], "runes": [...] }
 //   (entries need id + updatedAt in ms; tombstones = { id, updatedAt, deleted: true })
 
+import { execFileSync } from 'child_process';
 import { mkdtempSync, readFileSync, writeFileSync } from 'fs';
 import { tmpdir } from 'os';
 import { join, dirname } from 'path';
@@ -22,18 +24,27 @@ for (const name of ['constants', 'model', 'sync', 'selectors']) {
     .replace(/from '\.\/constants'/g, "from './constants.mjs'");
   writeFileSync(join(stage, `${name}.mjs`), src);
 }
-const { mergeSyncFile, DEFAULT_SYNC_URL, SYNC_FILE_VERSION } =
+const { mergeSyncFile, SYNC_FILE_VERSION } =
   await import(pathToFileURL(join(stage, 'sync.mjs')).href);
 
 const changesPath = process.argv[2];
 if (!changesPath) { console.error('Usage: claude-publish.mjs <changes.json>'); process.exit(1); }
 const changes = JSON.parse(readFileSync(changesPath, 'utf8'));
 
-// Current published state (404 → clean slate)
+// Current published state. A failed fetch stops here — never merge into a
+// stale copy. A repo without the file yet is a clean slate.
 let current = { tasks: [], milestones: [], runes: [] };
-const res = await fetch(`${DEFAULT_SYNC_URL}?t=${Date.now()}`);
-if (res.ok) current = await res.json();
-else if (res.status !== 404) { console.error(`Fetch failed: HTTP ${res.status}`); process.exit(1); }
+const git = (...args) => execFileSync('git', ['-C', root, ...args],
+  { encoding: 'utf8', maxBuffer: 128 * 1024 * 1024 });
+try {
+  git('fetch', '--quiet', 'origin', 'main');
+  if (git('ls-tree', 'FETCH_HEAD', '--', 'forge-sync.json').trim()) {
+    current = JSON.parse(git('show', 'FETCH_HEAD:forge-sync.json'));
+  }
+} catch (e) {
+  console.error(`Could not read the current sync file from origin/main: ${e.message}`);
+  process.exit(1);
+}
 
 // Direction: published file = "local", your changes = "incoming".
 // LWW + tombstones + absence-keeps do the rest.

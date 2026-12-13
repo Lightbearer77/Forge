@@ -134,10 +134,25 @@ profile → standalone APK. Owner `lightbearer77`, EAS project id
       plugin writes them as Tasks-cancelled (`[-] … ❌ date`); the MA
       Dataview queries must be checked for how they treat `[-]`.
 
+13. **Sync reads are signed in (v0.10.4), so the repo can be private.** The
+    file holds personal data; keep it out of public view. Readers and their
+    credentials:
+    - App: SYNC and PUSH use the on-device `syncToken` (Contents RW).
+    - `forge-sync-obsidian` (0.3.0+) and the vault list scripts: a READ-ONLY
+      fine-grained token pasted into the Forge Sync plugin settings
+      (`.obsidian/plugins/forge-sync/data.json`). That file must never sync
+      to Drive or enter any repo.
+    - Claude: `tools/claude-publish.mjs` reads `origin/main` with git, so the
+      session needs this repo attached (push access to publish).
+    A configured token that fails is an error, never a silent fall back to the
+    anonymous raw URL. Do not reintroduce an anonymous-only reader.
+
 ## forge-sync.json — authoring guide for Claude instances
 
 This file is the Claude ⇄ Forge bridge. The app pulls on launch and via
 ⟳ SYNC; the phone pushes full snapshots via ⚙ → PUSH.
+Once the repo is private, the raw.githubusercontent.com URL stops working
+without a token: read the file from an attached clone instead.
 
 Shape:
 ```json
@@ -151,7 +166,10 @@ Shape:
    phone may have pushed since you last looked.
 2. Merge your changes INTO it using the same LWW rules (use
    `tools/claude-publish.mjs`, which reuses the repo's tested merge engine).
-3. Push the full merged result via the GitHub Contents API (GET sha → PUT).
+3. Write the merged result over `forge-sync.json`, commit and push to main.
+   A rejected (non-fast-forward) push means the phone pushed meanwhile: reset
+   to origin/main and run the publish again. The GitHub Contents API
+   (GET sha → PUT) also works where a token is available.
 4. Every entry you author gets `updatedAt: Date.now()` at write time. Never
    lower an existing updatedAt. Never omit it.
 5. To delete: `{ "id": ..., "updatedAt": <now>, "deleted": true }`.
