@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-12T20:49:55.433Z",
+  "lastUpdated": "2026-12-13T05:19:12.771Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -12730,10 +12730,10 @@
     {
       "id": "f26_259",
       "name": "Message Mom the visit dates (at least a week ahead)",
-      "notes": "Send the arrival date and rough length of stay. Section F lead time: one week.",
+      "notes": "Send the arrival date and rough length of stay. Section F lead time: one week. | Marked done Dec 12 (Connor's word; the actual send date and the chosen dates were not logged).",
       "goal": "G2",
       "priority": "Mid",
-      "status": "todo",
+      "status": "done",
       "section": "Family",
       "level": 0,
       "month": "M13",
@@ -12744,14 +12744,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-12",
       "sortOrder": 259,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1796509216918,
-      "updatedAt": 1796509216918
+      "updatedAt": 1797139152711
     },
     {
       "id": "f26_260",
@@ -12782,10 +12782,10 @@
     {
       "id": "f26_261",
       "name": "Pick Dad's visit date and message him (1-hour drive)",
-      "notes": "Options (Connor, Dec 5): the weekend before Christmas or Christmas Day. Dec 19 is Friendsmas at the clubhouse and Dec 20 is its close-out (f26_240), so Fri Dec 18 or Sun Dec 20 afternoon fit; Dec 25 overlaps Mom's visit. Length of stay not decided. Message him at least a week ahead.",
+      "notes": "Options (Connor, Dec 5): the weekend before Christmas or Christmas Day. Dec 19 is Friendsmas at the clubhouse and Dec 20 is its close-out (f26_240), so Fri Dec 18 or Sun Dec 20 afternoon fit; Dec 25 overlaps Mom's visit. Length of stay not decided. Message him at least a week ahead. | Marked done Dec 12 (Connor's word; the actual send date and the chosen dates were not logged).",
       "goal": "G2",
       "priority": "Mid",
-      "status": "todo",
+      "status": "done",
       "section": "Family",
       "level": 0,
       "month": "M13",
@@ -12796,14 +12796,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-12",
       "sortOrder": 261,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1796509216918,
-      "updatedAt": 1796509216918
+      "updatedAt": 1797139152711
     },
     {
       "id": "f26_262",
