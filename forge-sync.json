@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-13T05:23:29.808Z",
+  "lastUpdated": "2026-12-13T05:25:55.702Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -12180,7 +12180,7 @@
     {
       "id": "f26_238",
       "name": "Shop for Brosmas on the Thursday shopping day",
-      "notes": "Thursday Dec 17 after work, on the designated shopping day. Work from the menu list; anything needed earlier goes on the list.",
+      "notes": "Thursday Dec 17 after work, on the designated shopping day. Work from the menu list; anything needed earlier goes on the list. | Dec 12 (Connor): this one trip also covers Christmas staples for Mom's (dinner Dec 24, cooked at Mom's kitchen) and Dad's (Dec 27): eggs, milk, cream, half-and-half, French bread, butter, with dairy dates checked to last through Dec 27. The Dec 23 shopping trip is cancelled (a workday).",
       "goal": "G2",
       "priority": "Mid",
       "status": "todo",
@@ -12201,7 +12201,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794869604376,
-      "updatedAt": 1797105579775
+      "updatedAt": 1797139555661
     },
     {
       "id": "f26_239",
