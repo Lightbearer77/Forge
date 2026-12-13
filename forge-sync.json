@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-13T20:09:20.714Z",
+  "lastUpdated": "2026-12-13T20:22:00.781Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -11577,10 +11577,10 @@
     {
       "id": "f26_215",
       "name": "Redraw + EKG done (morning slot)",
-      "notes": "The draw itself. Results arrive after this; the review and findings follow (f26_031). Ceiling for Mu's G3 line: done before Dec 30. Nov 15 (Connor).",
+      "notes": "The draw itself. Results arrive after this; the review and findings follow (f26_031). Ceiling for Mu's G3 line: done before Dec 30. Nov 15 (Connor). | Done (Connor, Dec 13): EKG taken care of the week before; marked done with the Dec 12 draw.",
       "goal": "G3",
       "priority": "High",
-      "status": "todo",
+      "status": "done",
       "section": "Health & Body",
       "level": 0,
       "month": "M13",
@@ -11593,14 +11593,14 @@
       ],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-12",
       "sortOrder": 215,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794777560922,
-      "updatedAt": 1794777560922
+      "updatedAt": 1797193320544
     },
     {
       "id": "f26_216",
