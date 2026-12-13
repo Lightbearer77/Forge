@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-13T05:19:12.771Z",
+  "lastUpdated": "2026-12-13T05:20:42.061Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -12704,7 +12704,7 @@
     {
       "id": "f26_258",
       "name": "Mom visit: arrive Wed Dec 23, stay at least three days (1-hour drive)",
-      "notes": "Christmas weekend visit (Connor, Dec 5). Dec 23 and 24 are workdays; Dec 25 is a holiday and Dec 28-31 is the year-end shutdown. Supplementation v1 (f26_046) and the Christmas dessert (f26_252) are done at Mom's. Section F block: after the visit, log it.",
+      "notes": "Christmas weekend visit (Connor, Dec 5). Dec 23 and 24 are workdays; Dec 25 is a holiday and Dec 28-31 is the year-end shutdown. Supplementation v1 (f26_046) and the Christmas dessert (f26_252) are done at Mom's. Section F block: after the visit, log it. | Dates set Dec 12 (Connor): Wed Dec 23 to Sat Dec 26 (the \"at least three days\" is now four).",
       "goal": "G2",
       "priority": "Mid",
       "status": "todo",
@@ -12725,12 +12725,12 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1796509216918,
-      "updatedAt": 1796509216918
+      "updatedAt": 1797139242016
     },
     {
       "id": "f26_259",
       "name": "Message Mom the visit dates (at least a week ahead)",
-      "notes": "Send the arrival date and rough length of stay. Section F lead time: one week. | Marked done Dec 12 (Connor's word; the actual send date and the chosen dates were not logged).",
+      "notes": "Send the arrival date and rough length of stay. Section F lead time: one week. | Marked done Dec 12 (Connor's word; the actual send date and the chosen dates were not logged). | Dates logged Dec 12 (Connor): Mom's visit is Dec 23 to 26.",
       "goal": "G2",
       "priority": "Mid",
       "status": "done",
@@ -12751,7 +12751,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1796509216918,
-      "updatedAt": 1797139152711
+      "updatedAt": 1797139242016
     },
     {
       "id": "f26_260",
@@ -12782,7 +12782,7 @@
     {
       "id": "f26_261",
       "name": "Pick Dad's visit date and message him (1-hour drive)",
-      "notes": "Options (Connor, Dec 5): the weekend before Christmas or Christmas Day. Dec 19 is Friendsmas at the clubhouse and Dec 20 is its close-out (f26_240), so Fri Dec 18 or Sun Dec 20 afternoon fit; Dec 25 overlaps Mom's visit. Length of stay not decided. Message him at least a week ahead. | Marked done Dec 12 (Connor's word; the actual send date and the chosen dates were not logged).",
+      "notes": "Options (Connor, Dec 5): the weekend before Christmas or Christmas Day. Dec 19 is Friendsmas at the clubhouse and Dec 20 is its close-out (f26_240), so Fri Dec 18 or Sun Dec 20 afternoon fit; Dec 25 overlaps Mom's visit. Length of stay not decided. Message him at least a week ahead. | Marked done Dec 12 (Connor's word; the actual send date and the chosen dates were not logged). | Date logged Dec 12 (Connor): Dad's visit is Sun Dec 27 (Mom's visit ends Sat Dec 26). Length of stay and the list of things to cover are still open.",
       "goal": "G2",
       "priority": "Mid",
       "status": "done",
@@ -12803,7 +12803,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1796509216918,
-      "updatedAt": 1797139152711
+      "updatedAt": 1797139242016
     },
     {
       "id": "f26_262",
