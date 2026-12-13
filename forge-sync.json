@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-13T17:46:21.410Z",
+  "lastUpdated": "2026-12-13T20:09:20.714Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -3331,16 +3331,16 @@
     {
       "id": "b24",
       "name": "Begin consistent in-person settings and approach practice — minimum 2/week (Thu night to Sun afternoon)",
-      "notes": "Rewritten in place Nov 15 (Connor) (viability flag cleared: the task is kept and rescoped, not retired). Standing habit: at least two in-person settings per week where eligible women are present, inside Thursday night to Sunday afternoon (work schedule), independent of dating apps. First setting: f26_208 (Nov 21). No-gear options (Connor has no cold-weather hiking gear): Game Night Games open gaming (Fri/Sat, check hours); WMC indoor socials (wasatchmountainclub.org/socializing); DF Dance Studio Havana on State, 2nd and 4th Fridays (Nov 27) `⟂ fork`, since mixed partner dancing does not fit the Orthodox branch. Orthodox-branch venues cluster on Shabbat and depend on how Shabbat is kept `⟂ fork`. Log every conversation with a new woman as a social rep in the same Rep:: log as the aMCC season (avoided reps recorded as well as taken ones). Measures are on f26_081. | Moved from 2026-12-02 to 2026-12-12 (Connor, Dec 4 Mu close sweep).\n[Dec 5] Saturday daytime settings stay open until the synagogue visit (f26_181, Jan 9, 2027); revisit at the f26_255 check-in (Connor).",
+      "notes": "Rewritten in place Nov 15 (Connor) (viability flag cleared: the task is kept and rescoped, not retired). Standing habit: at least two in-person settings per week where eligible women are present, inside Thursday night to Sunday afternoon (work schedule), independent of dating apps. First setting: f26_208 (Nov 21). No-gear options (Connor has no cold-weather hiking gear): Game Night Games open gaming (Fri/Sat, check hours); WMC indoor socials (wasatchmountainclub.org/socializing); DF Dance Studio Havana on State, 2nd and 4th Fridays (Nov 27) `⟂ fork`, since mixed partner dancing does not fit the Orthodox branch. Orthodox-branch venues cluster on Shabbat and depend on how Shabbat is kept `⟂ fork`. Log every conversation with a new woman as a social rep in the same Rep:: log as the aMCC season (avoided reps recorded as well as taken ones). Measures are on f26_081. | Moved from 2026-12-02 to 2026-12-12 (Connor, Dec 4 Mu close sweep).\n[Dec 5] Saturday daytime settings stay open until the synagogue visit (f26_181, Jan 9, 2027); revisit at the f26_255 check-in (Connor). | Moved from 2026-12-12 to 2026-12-20 (Connor, Dec 13, next-week load review).",
       "goal": "G2",
       "priority": "High",
       "status": "todo",
       "section": "Longhouse & Tribe",
       "level": 3,
       "month": "M13",
-      "week": "W50",
+      "week": "W51",
       "startDate": "2026-11-21",
-      "dueDate": "2026-12-12",
+      "dueDate": "2026-12-20",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -3352,7 +3352,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958080,
-      "updatedAt": 1796509216918
+      "updatedAt": 1797192560463
     },
     {
       "id": "b25",
@@ -7310,10 +7310,10 @@
     {
       "id": "f26_037",
       "name": "Metabolic health re-test completed",
-      "notes": "Re-run the metabolic health panel to check progress since the original baseline test. | Moved from 2026-08-20 to 2026-12-12 (Connor, Dec 11): has the go-ahead, needs one day to go in. Saturday, arrive 9:00 am (the morning-slot rule from f26_213; fasting per the order, ask if unsure). Lab hours checked Dec 11: Tanner Clinic Layton Parkway blood draw is Sat 8 am-12 pm; Quest Layton is closed Saturdays. Confirm which lab holds the order. If this is the same draw as f26_215 (redraw + EKG), close that too.",
+      "notes": "Re-run the metabolic health panel to check progress since the original baseline test. | Moved from 2026-08-20 to 2026-12-12 (Connor, Dec 11): has the go-ahead, needs one day to go in. Saturday, arrive 9:00 am (the morning-slot rule from f26_213; fasting per the order, ask if unsure). Lab hours checked Dec 11: Tanner Clinic Layton Parkway blood draw is Sat 8 am-12 pm; Quest Layton is closed Saturdays. Confirm which lab holds the order. If this is the same draw as f26_215 (redraw + EKG), close that too. | Done Dec 12: blood drawn (Connor, confirmed Dec 13).",
       "goal": "G3",
       "priority": "High",
-      "status": "todo",
+      "status": "done",
       "section": "Health & Body",
       "level": 0,
       "month": "M13",
@@ -7324,14 +7324,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-12",
       "sortOrder": 37,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1797042110424
+      "updatedAt": 1797192560463
     },
     {
       "id": "f26_038",
@@ -8930,16 +8930,16 @@
     {
       "id": "f26_100",
       "name": "Runestone consecration — 2026 beads earned, bracelet consecrated",
-      "notes": "inaugural ceremony",
+      "notes": "inaugural ceremony | Moved from 2026-12-19 to 2026-12-21 (Connor, Dec 13, next-week load review).",
       "goal": "G2",
       "priority": "High",
       "status": "backlog",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
-      "week": "W51",
+      "week": "W52",
       "startDate": "",
-      "dueDate": "2026-12-19",
+      "dueDate": "2026-12-21",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -8951,7 +8951,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1784582884128
+      "updatedAt": 1797192560463
     },
     {
       "id": "f26_101",
@@ -11173,16 +11173,16 @@
     {
       "id": "f26_200",
       "name": "Book the Evolt scan #3 (before Dec 30)",
-      "notes": "Added Nov 8 with the outcome measures. Scan #3 is the only measurement that shows whether the training and the Nov 2 diet are building lean mass; without it the Dec 30 gate scores attendance only. Book a slot that lands by Dec 23 (f26_082 is the scan itself). Baseline to beat: lean mass 121.3 lb (Evolt, May 7). Treat this scan as the reset baseline for the locked carnivore protocol (Nov 2). | Moved from 2026-11-18 to 2026-12-07 (Connor, Dec 4 Mu close sweep). | Moved from 2026-12-07 to 2026-12-14 (Connor, Dec 11, overdue triage): Date chosen by Claude Dec 11 so the scan lands by Dec 23. | Moved from 2026-12-14 to 2026-12-12 (Connor, Dec 11): he has time tomorrow.",
+      "notes": "Added Nov 8 with the outcome measures. Scan #3 is the only measurement that shows whether the training and the Nov 2 diet are building lean mass; without it the Dec 30 gate scores attendance only. Book a slot that lands by Dec 23 (f26_082 is the scan itself). Baseline to beat: lean mass 121.3 lb (Evolt, May 7). Treat this scan as the reset baseline for the locked carnivore protocol (Nov 2). | Moved from 2026-11-18 to 2026-12-07 (Connor, Dec 4 Mu close sweep). | Moved from 2026-12-07 to 2026-12-14 (Connor, Dec 11, overdue triage): Date chosen by Claude Dec 11 so the scan lands by Dec 23. | Moved from 2026-12-14 to 2026-12-12 (Connor, Dec 11): he has time tomorrow. | Moved from 2026-12-12 to 2026-12-14 (Connor, Dec 13, next-week load review).",
       "goal": "G3",
       "priority": "Mid",
       "status": "todo",
       "section": "Health & Body",
       "level": 0,
       "month": "M13",
-      "week": "W50",
+      "week": "W51",
       "startDate": "",
-      "dueDate": "2026-12-12",
+      "dueDate": "2026-12-14",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -11194,7 +11194,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794199956590,
-      "updatedAt": 1797042820145
+      "updatedAt": 1797192560463
     },
     {
       "id": "f26_201",
@@ -11306,16 +11306,16 @@
     {
       "id": "f26_205",
       "name": "Schedule the 2027 journal recovery: set the search tasks and dates so ms8_05 lands by end of Beta (Feb 25, 2027)",
-      "notes": "Decided Nov 15 (Connor): server first; the journal search is backlogged until the server is up, then resolved (recovered or formally abandoned) by the end of Beta 2027. Starting points: PhotoRec carve of the 2TB drive's image (r04) and the carve of the NVMe image on the Seagate (r08). Blocked on the verified NVMe image (f26_204). Dated Dec 16 (Trajectory Read day, f26_099); Connor can move it within Nu. | Update Nov 15 (Connor): the 2TB HDD recovery (r04-r06) is back in Mu, so this task now schedules what is left: the NVMe image carve (r08) and the final gate (r07).",
+      "notes": "Decided Nov 15 (Connor): server first; the journal search is backlogged until the server is up, then resolved (recovered or formally abandoned) by the end of Beta 2027. Starting points: PhotoRec carve of the 2TB drive's image (r04) and the carve of the NVMe image on the Seagate (r08). Blocked on the verified NVMe image (f26_204). Dated Dec 16 (Trajectory Read day, f26_099); Connor can move it within Nu. | Update Nov 15 (Connor): the 2TB HDD recovery (r04-r06) is back in Mu, so this task now schedules what is left: the NVMe image carve (r08) and the final gate (r07). | Moved from 2026-12-16 to 2026-12-22 (Connor, Dec 13, next-week load review).",
       "goal": "G1",
       "priority": "Mid",
       "status": "todo",
       "section": "Planning & Review",
       "level": 0,
       "month": "M13",
-      "week": "W51",
+      "week": "W52",
       "startDate": "",
-      "dueDate": "2026-12-16",
+      "dueDate": "2026-12-22",
       "parentId": "",
       "blockedBy": [
         "f26_204"
@@ -11329,7 +11329,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794770813103,
-      "updatedAt": 1794771828602
+      "updatedAt": 1797192560463
     },
     {
       "id": "f26_206",
@@ -12912,7 +12912,7 @@
     {
       "id": "f26_266",
       "name": "Add the Sam's Club card to Monarch (get it off the hidden Finicity connection)",
-      "notes": "Added Dec 10 (Connor), from the f26_216 reconciliation. Monarch sees the Zions payments to the Sam's Club card but not the card's own charges or balance, because the card sits on a hidden Finicity connection. Without it: (1) the Failure Mode 4 test (card balance carried 2+ cycles) cannot be run; (2) the roughly $2.4k/month of card payments cannot be broken into what was bought; (3) f26_216 open item 2 (what the card was charged for) stays open. Done when the card shows in Monarch as a live account with its balance and charges. Due date Dec 12 was set when the task was added; change it if needed.",
+      "notes": "Added Dec 10 (Connor), from the f26_216 reconciliation. Monarch sees the Zions payments to the Sam's Club card but not the card's own charges or balance, because the card sits on a hidden Finicity connection. Without it: (1) the Failure Mode 4 test (card balance carried 2+ cycles) cannot be run; (2) the roughly $2.4k/month of card payments cannot be broken into what was bought; (3) f26_216 open item 2 (what the card was charged for) stays open. Done when the card shows in Monarch as a live account with its balance and charges. Due date Dec 12 was set when the task was added; change it if needed. | Moved from 2026-12-12 to 2026-12-13 (Connor, Dec 13, next-week load review).",
       "goal": "G4",
       "priority": "High",
       "status": "todo",
@@ -12921,7 +12921,7 @@
       "month": "M13",
       "week": "W50",
       "startDate": "",
-      "dueDate": "2026-12-12",
+      "dueDate": "2026-12-13",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -12933,12 +12933,12 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1796905499718,
-      "updatedAt": 1796905499718
+      "updatedAt": 1797192560463
     },
     {
       "id": "f26_267",
       "name": "Check Zions for returned items and overdrafts (NSF returns on Oct 29 and Nov 17)",
-      "notes": "Added Dec 10 (Connor), emergency fund recovery roadmap (claude/Emergency_Fund_Recovery_Roadmap.md). Two transfers from Axos Savings to Zions came back as Returned NSF Item Credit ($2,000 on Oct 29, $1,250 on Nov 17). Find out which account came up short, whether any NSF or overdraft fees were charged, and whether Zions checking has gone negative at other times. Recurring overdrafts in Zions checking are a Failure Mode 4 signal. Record dates and fees here.",
+      "notes": "Added Dec 10 (Connor), emergency fund recovery roadmap (claude/Emergency_Fund_Recovery_Roadmap.md). Two transfers from Axos Savings to Zions came back as Returned NSF Item Credit ($2,000 on Oct 29, $1,250 on Nov 17). Find out which account came up short, whether any NSF or overdraft fees were charged, and whether Zions checking has gone negative at other times. Recurring overdrafts in Zions checking are a Failure Mode 4 signal. Record dates and fees here. | Moved from 2026-12-11 to 2026-12-13 (Connor, Dec 13, next-week load review).",
       "goal": "G4",
       "priority": "High",
       "status": "todo",
@@ -12947,7 +12947,7 @@
       "month": "M13",
       "week": "W50",
       "startDate": "",
-      "dueDate": "2026-12-11",
+      "dueDate": "2026-12-13",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -12959,12 +12959,12 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1796905965299,
-      "updatedAt": 1796905965299
+      "updatedAt": 1797192560463
     },
     {
       "id": "f26_268",
       "name": "Answer three open money questions from the reconciliation",
-      "notes": "Added Dec 10 (Connor), emergency fund recovery roadmap (claude/Emergency_Fund_Recovery_Roadmap.md). (1) The Nov 2 $1,100 out of Zions checking to payee Connor Colvin, and the Oct 6 $1,100 in from Zions Bank - Personal/Business: whose accounts are these, and is there a Zions account that Monarch does not see? (2) What was the one-time $4,242 that moved from Zions into savings in March? (3) Is an EdAssist reimbursement pending for the $2,308 CSU Global payment of Nov 13 (paid from Axos Checking)? Write the answers into these notes; they change the baseline that f26_095 decides from.",
+      "notes": "Added Dec 10 (Connor), emergency fund recovery roadmap (claude/Emergency_Fund_Recovery_Roadmap.md). (1) The Nov 2 $1,100 out of Zions checking to payee Connor Colvin, and the Oct 6 $1,100 in from Zions Bank - Personal/Business: whose accounts are these, and is there a Zions account that Monarch does not see? (2) What was the one-time $4,242 that moved from Zions into savings in March? (3) Is an EdAssist reimbursement pending for the $2,308 CSU Global payment of Nov 13 (paid from Axos Checking)? Write the answers into these notes; they change the baseline that f26_095 decides from. | Moved from 2026-12-12 to 2026-12-13 (Connor, Dec 13, next-week load review).",
       "goal": "G4",
       "priority": "High",
       "status": "todo",
@@ -12973,7 +12973,7 @@
       "month": "M13",
       "week": "W50",
       "startDate": "",
-      "dueDate": "2026-12-12",
+      "dueDate": "2026-12-13",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -12985,7 +12985,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1796905965299,
-      "updatedAt": 1796905965299
+      "updatedAt": 1797192560463
     },
     {
       "id": "f26_269",
