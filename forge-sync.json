@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-13T05:27:04.370Z",
-  "updatedBy": "Forge",
+  "lastUpdated": "2026-12-13T17:46:21.410Z",
+  "updatedBy": "Claude",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -8748,10 +8748,10 @@
     {
       "id": "f26_093",
       "name": "Land or explicitly kill every open 2026 item — no silent carry-forward",
-      "notes": "a killed item is a decision; an ignored item is a leak | Nov 15 (Connor): triage call. The journal search is moved with a date (ms8_05, end of Beta 2027), not landed or killed; a dated move is not a silent carry. | Moved from 2026-12-09 to 2026-12-29 (Connor, Dec 11, overdue triage): Date chosen by Claude Dec 11: closes with the Dec 29 session once the triage items are landed or killed.",
+      "notes": "a killed item is a decision; an ignored item is a leak | Nov 15 (Connor): triage call. The journal search is moved with a date (ms8_05, end of Beta 2027), not landed or killed; a dated move is not a silent carry. | Moved from 2026-12-09 to 2026-12-29 (Connor, Dec 11, overdue triage): Date chosen by Claude Dec 11: closes with the Dec 29 session once the triage items are landed or killed. | Marked done Dec 11 (Connor, confirmed Dec 13): the Dec 11 overdue triage gave every overdue 2026 item a decision or a date. Two days past the Dec 9 gate.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "done",
       "section": "Planning & Review",
       "level": 0,
       "month": "M13",
@@ -8762,14 +8762,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-11",
       "sortOrder": 93,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1797042288163
+      "updatedAt": 1797183981246
     },
     {
       "id": "f26_094",
