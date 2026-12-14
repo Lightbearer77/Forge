@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-14T00:57:36.978Z",
+  "lastUpdated": "2026-12-14T20:24:06.957Z",
   "updatedBy": "Forge",
   "tasks": [
     {
@@ -11176,7 +11176,7 @@
       "notes": "Added Nov 8 with the outcome measures. Scan #3 is the only measurement that shows whether the training and the Nov 2 diet are building lean mass; without it the Dec 30 gate scores attendance only. Book a slot that lands by Dec 23 (f26_082 is the scan itself). Baseline to beat: lean mass 121.3 lb (Evolt, May 7). Treat this scan as the reset baseline for the locked carnivore protocol (Nov 2). | Moved from 2026-11-18 to 2026-12-07 (Connor, Dec 4 Mu close sweep). | Moved from 2026-12-07 to 2026-12-14 (Connor, Dec 11, overdue triage): Date chosen by Claude Dec 11 so the scan lands by Dec 23. | Moved from 2026-12-14 to 2026-12-12 (Connor, Dec 11): he has time tomorrow. | Moved from 2026-12-12 to 2026-12-14 (Connor, Dec 13, next-week load review).",
       "goal": "G3",
       "priority": "Mid",
-      "status": "todo",
+      "status": "done",
       "section": "Health & Body",
       "level": 0,
       "month": "M13",
@@ -11187,14 +11187,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-14",
       "sortOrder": 200,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794199956590,
-      "updatedAt": 1797192560463
+      "updatedAt": 1797274978513
     },
     {
       "id": "f26_201",
