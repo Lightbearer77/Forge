@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-14T00:24:10.602Z",
+  "lastUpdated": "2026-12-14T00:43:53.649Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -12912,10 +12912,10 @@
     {
       "id": "f26_266",
       "name": "Add the Sam's Club card to Monarch (get it off the hidden Finicity connection)",
-      "notes": "Added Dec 10 (Connor), from the f26_216 reconciliation. Monarch sees the Zions payments to the Sam's Club card but not the card's own charges or balance, because the card sits on a hidden Finicity connection. Without it: (1) the Failure Mode 4 test (card balance carried 2+ cycles) cannot be run; (2) the roughly $2.4k/month of card payments cannot be broken into what was bought; (3) f26_216 open item 2 (what the card was charged for) stays open. Done when the card shows in Monarch as a live account with its balance and charges. Due date Dec 12 was set when the task was added; change it if needed. | Moved from 2026-12-12 to 2026-12-13 (Connor, Dec 13, next-week load review).",
+      "notes": "Added Dec 10 (Connor), from the f26_216 reconciliation. Monarch sees the Zions payments to the Sam's Club card but not the card's own charges or balance, because the card sits on a hidden Finicity connection. Without it: (1) the Failure Mode 4 test (card balance carried 2+ cycles) cannot be run; (2) the roughly $2.4k/month of card payments cannot be broken into what was bought; (3) f26_216 open item 2 (what the card was charged for) stays open. Done when the card shows in Monarch as a live account with its balance and charges. Due date Dec 12 was set when the task was added; change it if needed. | Moved from 2026-12-12 to 2026-12-13 (Connor, Dec 13, next-week load review). | Done Dec 13 (Connor): the card shows in the Monarch app with balance and charges. It is still on the Finicity connection, so Claude cannot read it; f26_270 needs a reconnect or card statements.",
       "goal": "G4",
       "priority": "High",
-      "status": "todo",
+      "status": "done",
       "section": "Financial",
       "level": 0,
       "month": "M13",
@@ -12926,14 +12926,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-13",
       "sortOrder": 266,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1796905499718,
-      "updatedAt": 1797192560463
+      "updatedAt": 1797209032988
     },
     {
       "id": "f26_267",
@@ -12990,10 +12990,10 @@
     {
       "id": "f26_269",
       "name": "Test Failure Mode 4: is the Sam's Club card balance carried month to month?",
-      "notes": "Added Dec 10 (Connor), emergency fund recovery roadmap (claude/Emergency_Fund_Recovery_Roadmap.md). Blocked until the card shows in Monarch (f26_266). Read the card statement balances for the last 3 or more cycles. Eight payments of $947 to $4,431 went to the card from Apr to Dec, but payments are not spend, so the balance is unknown. If a balance was carried two or more cycles, Failure Mode 4 is tripped (mandatory review): its counter-measure is a 30-day freeze on discretionary categories in Monarch and zero-balance discipline before anything else. If the card is paid in full each month, record that and move on.",
+      "notes": "Added Dec 10 (Connor), emergency fund recovery roadmap (claude/Emergency_Fund_Recovery_Roadmap.md). Blocked until the card shows in Monarch (f26_266). Read the card statement balances for the last 3 or more cycles. Eight payments of $947 to $4,431 went to the card from Apr to Dec, but payments are not spend, so the balance is unknown. If a balance was carried two or more cycles, Failure Mode 4 is tripped (mandatory review): its counter-measure is a 30-day freeze on discretionary categories in Monarch and zero-balance discipline before anything else. If the card is paid in full each month, record that and move on. | Done Dec 13 (Connor): not tripped. The statement closed Nov 18 shows the prior balance paid in full and no interest charged in 2026. The Dec 11 payment was made Dec 13 and autopay is now set.",
       "goal": "G4",
       "priority": "High",
-      "status": "todo",
+      "status": "done",
       "section": "Financial",
       "level": 0,
       "month": "M13",
@@ -13006,14 +13006,14 @@
       ],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-13",
       "sortOrder": 269,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1796905965299,
-      "updatedAt": 1796905965299
+      "updatedAt": 1797209032988
     },
     {
       "id": "f26_270",
