@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-14T00:43:53.649Z",
+  "lastUpdated": "2026-12-14T00:45:49.986Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -12938,10 +12938,10 @@
     {
       "id": "f26_267",
       "name": "Check Zions for returned items and overdrafts (NSF returns on Oct 29 and Nov 17)",
-      "notes": "Added Dec 10 (Connor), emergency fund recovery roadmap (claude/Emergency_Fund_Recovery_Roadmap.md). Two transfers from Axos Savings to Zions came back as Returned NSF Item Credit ($2,000 on Oct 29, $1,250 on Nov 17). Find out which account came up short, whether any NSF or overdraft fees were charged, and whether Zions checking has gone negative at other times. Recurring overdrafts in Zions checking are a Failure Mode 4 signal. Record dates and fees here. | Moved from 2026-12-11 to 2026-12-13 (Connor, Dec 13, next-week load review).",
+      "notes": "Added Dec 10 (Connor), emergency fund recovery roadmap (claude/Emergency_Fund_Recovery_Roadmap.md). Two transfers from Axos Savings to Zions came back as Returned NSF Item Credit ($2,000 on Oct 29, $1,250 on Nov 17). Find out which account came up short, whether any NSF or overdraft fees were charged, and whether Zions checking has gone negative at other times. Recurring overdrafts in Zions checking are a Failure Mode 4 signal. Record dates and fees here. | Moved from 2026-12-11 to 2026-12-13 (Connor, Dec 13, next-week load review). | Done Dec 13. Axos Savings came up short both times ($2,000 returned Nov 2, $1,250 returned Nov 19). One $29 Zions overdraft fee on Nov 5, the only one found in 2026; no Axos fee seen. No negative end-of-day balance since Sep 1 (low $68 on Oct 6). Connor: the money was still processing and landed the following day. Not a recurring pattern.",
       "goal": "G4",
       "priority": "High",
-      "status": "todo",
+      "status": "done",
       "section": "Financial",
       "level": 0,
       "month": "M13",
@@ -12952,14 +12952,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-13",
       "sortOrder": 267,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1796905965299,
-      "updatedAt": 1797192560463
+      "updatedAt": 1797209149499
     },
     {
       "id": "f26_268",
