@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-15T12:20:44.505Z",
-  "updatedBy": "Forge",
+  "lastUpdated": "2026-12-15T16:43:58.183Z",
+  "updatedBy": "Claude",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -13161,10 +13161,10 @@
     {
       "id": "f26_275",
       "name": "Follow up with HR on Microsoft exam and training access",
-      "notes": "Added Dec 12 (Connor). The Microsoft path is now an access question: the only access point is at work, and the at-home route does not work from home. HR has not replied to f26_217. Reach out again and ask (1) whether the exam can be taken at work or on work time, (2) whether employer education assistance covers the exam fee and training, (3) whether any at-home training route is approved. If HR cannot help, next routes: a Pearson VUE test center on a Friday off, or a personal Microsoft Learn account at home. See claude/2027_G4_Chunk_Draft.md, gate line 4.",
+      "notes": "Added Dec 12 (Connor). The Microsoft path is now an access question: the only access point is at work, and the at-home route does not work from home. HR has not replied to f26_217. Reach out again and ask (1) whether the exam can be taken at work or on work time, (2) whether employer education assistance covers the exam fee and training, (3) whether any at-home training route is approved. If HR cannot help, next routes: a Pearson VUE test center on a Friday off, or a personal Microsoft Learn account at home. See claude/2027_G4_Chunk_Draft.md, gate line 4. | Marked done Dec 15 (Connor): already checked off in the vault; Claude recorded it in the Forge. Completion date is the day it was recorded, not necessarily the day the follow-up happened.",
       "goal": "G4",
       "priority": "Mid",
-      "status": "todo",
+      "status": "done",
       "section": "Career & Credentials",
       "level": 0,
       "month": "M13",
@@ -13175,14 +13175,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-15",
       "sortOrder": 275,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1797102221841,
-      "updatedAt": 1797102221841
+      "updatedAt": 1797353037432
     },
     {
       "id": "f26_276",
