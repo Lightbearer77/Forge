@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-15T12:13:58.625Z",
-  "updatedBy": "Claude",
+  "lastUpdated": "2026-12-15T12:20:44.505Z",
+  "updatedBy": "Forge",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -8907,7 +8907,7 @@
       "notes": "is new 2027 volume execution surface or tracking surface?\n[Nov 8] Add the effort-vs-outcome section: read the Outcome Scoreboard; flag any goal whose outcome is flat for 2 checkpoints while effort is healthy. Also create the 2027 dated copies of the outcome checks f26_201 and f26_202 (recurrence is inert). | Moved from 2026-12-16 to 2026-12-29 (Connor, Dec 13, next-week load review). | [Dec 15] Input from f26_229 (Sunday reset test): not passed, 0 of 4 Mondays at 6h+ actual sleep (3h56, 2h52, 4h45, 5h57; average 4h22 vs 4h54 baseline). Claude's proposal, not decided: keep the protocol running and run a second round, with Monday and Tuesday night sleep latency and actual sleep as the outcome and the pass line set before it starts. Carry-in task: f26_284.",
       "goal": "G1",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Planning & Review",
       "level": 0,
       "month": "M13",
@@ -8925,7 +8925,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1797336838114
+      "updatedAt": 1797337137434
     },
     {
       "id": "f26_100",
