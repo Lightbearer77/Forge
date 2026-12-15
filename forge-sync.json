@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-14T20:24:06.957Z",
-  "updatedBy": "Forge",
+  "lastUpdated": "2026-12-15T12:09:11.931Z",
+  "updatedBy": "Claude",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -11943,10 +11943,10 @@
     {
       "id": "f26_229",
       "name": "Sunday reset test: final Monday-sleep read",
-      "notes": "Added Nov 16 (Connor), from the f26_062 review. Test of the Sunday reset, Nov 20 to Dec 14: weekend wake by ~08:00 plus outdoor light within 30 min; Sunday in bed ~21:30-22:00, get up if awake over 20-30 min. Pass: at least 3 of 4 Mondays (Nov 23, Nov 30, Dec 7, Dec 14) with 6h+ actual sleep in Samsung Health. First read at the Mu EoM (Dec 2): Nov 23 and Nov 30. Baseline: Sun-to-Mon sleep averaged 4.9h in Oct-Nov, and the last 10 Mondays were all under 6.5h. The 04:00 alarm stays (pre-work gym hour). Record the result in the Outcome Scoreboard.",
+      "notes": "Added Nov 16 (Connor), from the f26_062 review. Test of the Sunday reset, Nov 20 to Dec 14: weekend wake by ~08:00 plus outdoor light within 30 min; Sunday in bed ~21:30-22:00, get up if awake over 20-30 min. Pass: at least 3 of 4 Mondays (Nov 23, Nov 30, Dec 7, Dec 14) with 6h+ actual sleep in Samsung Health. First read at the Mu EoM (Dec 2): Nov 23 and Nov 30. Baseline: Sun-to-Mon sleep averaged 4.9h in Oct-Nov, and the last 10 Mondays were all under 6.5h. The 04:00 alarm stays (pre-work gym hour). Record the result in the Outcome Scoreboard. | Done Dec 15 (Connor): not passed. 0 of 4 Mondays at 6h+ actual sleep in Samsung Health (Nov 23 3h56, Nov 30 2h52, Dec 7 4h45, Dec 14 5h57; average 4h22 vs the 4h54 baseline). Dec 14 missed by 3 minutes. Connor's own observation, not yet tested: the weekend protocol makes it easier to fall asleep on Monday and Tuesday nights.",
       "goal": "G3",
       "priority": "Mid",
-      "status": "todo",
+      "status": "done",
       "section": "Health & Body",
       "level": 0,
       "month": "M13",
@@ -11957,14 +11957,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-15",
       "sortOrder": 229,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794844501101,
-      "updatedAt": 1794844501101
+      "updatedAt": 1797336551020
     },
     {
       "id": "f26_230",
