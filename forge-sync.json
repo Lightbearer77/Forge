@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-15T16:43:58.183Z",
+  "lastUpdated": "2026-12-16T03:18:03.668Z",
   "updatedBy": "Claude",
   "tasks": [
     {
@@ -8800,7 +8800,7 @@
     {
       "id": "f26_095",
       "name": "Annual review — 2026 (G4)",
-      "notes": "Year-end financial (G4) review combined with final benefits open-enrollment actions for 2026.\n[Nov 8] Pace question for this review: the G4 plan has the emergency fund at 100% ($23,550) in Q2 2027, and live investing waits on it. From about $9,000 at the end of 2026 that needs roughly $2,400 a month; $1,100 a month reaches it in early 2028. Decide: raise the deposit rate or move the Q2 date. Confirm first that the full $1,100 goes to the fund.\n[Nov 15] Year-end target is now about $8,000, not $9,000 (f26_084). From $8,000, 100% ($23,550) is $15,550 away: about 14 months at $1,100/month. Diagnosis in f26_216: the fund's deposits run about $1,083/month but withdrawals of $7,550 in six weeks outran them. | [Dec 4] Benefits open enrollment is done (Connor; see f26_074), so this task is now the annual G4 review only.\n[Dec 10] Inputs changed (f26_216 closed; project doc claude/2026-12-10_EmergencyFund_Reconciliation.md). There is no separate $1,100 transfer: payroll splits fund the fund, and the fund has been paying rent and the Sam's Club card. Net, the fund fell about $4,762 from Mar close to Nov close (about -$600 a month) against a plan that needed +$1,100 a month. The fund is $6,218 on Dec 10, under the $11,775 floor (Failure Mode 5; also a Failure Mode 4 signal). Decide here: (1) the new automation rate, sized to the real monthly surplus, not $1,100 unless the deficit is closed first; (2) the reserve target and the floor-restoration date (100% by Q2 2027 would need about $2,700 a month, so it will not hold; at $1,100 a month the floor takes about 5 months and 100% about 16); (3) payroll routing, executed by f26_271; (4) whether $23,550 is still the right 6-month target, since observed outflows look like $4.4k to $4.5k a month against the $3,925 it assumes; (5) contribution levers above the employer match, per the Failure Mode 5 counter-measure (redirect investment contributions until the floor is back). Roadmap and tasks: claude/Emergency_Fund_Recovery_Roadmap.md, ms13_03, ms13_04. | [Dec 13] Base-pay finding: the roadmap figure of about $4.1k a month includes overtime, bonuses and tuition reimbursement. Base take-home looks like about $2.8k a month (inferred from the Dec 4 deposits and the Nov 20 stub; confirm with the Dec 4 stub). On a base check the fixed Axos and Varo splits come off first and leave almost nothing for Zions, which pays the bills. Re-run the plan and f26_271 on base pay, and net tuition out of both income and spending.",
+      "notes": "Year-end financial (G4) review combined with final benefits open-enrollment actions for 2026.\n[Nov 8] Pace question for this review: the G4 plan has the emergency fund at 100% ($23,550) in Q2 2027, and live investing waits on it. From about $9,000 at the end of 2026 that needs roughly $2,400 a month; $1,100 a month reaches it in early 2028. Decide: raise the deposit rate or move the Q2 date. Confirm first that the full $1,100 goes to the fund.\n[Nov 15] Year-end target is now about $8,000, not $9,000 (f26_084). From $8,000, 100% ($23,550) is $15,550 away: about 14 months at $1,100/month. Diagnosis in f26_216: the fund's deposits run about $1,083/month but withdrawals of $7,550 in six weeks outran them. | [Dec 4] Benefits open enrollment is done (Connor; see f26_074), so this task is now the annual G4 review only.\n[Dec 10] Inputs changed (f26_216 closed; project doc claude/2026-12-10_EmergencyFund_Reconciliation.md). There is no separate $1,100 transfer: payroll splits fund the fund, and the fund has been paying rent and the Sam's Club card. Net, the fund fell about $4,762 from Mar close to Nov close (about -$600 a month) against a plan that needed +$1,100 a month. The fund is $6,218 on Dec 10, under the $11,775 floor (Failure Mode 5; also a Failure Mode 4 signal). Decide here: (1) the new automation rate, sized to the real monthly surplus, not $1,100 unless the deficit is closed first; (2) the reserve target and the floor-restoration date (100% by Q2 2027 would need about $2,700 a month, so it will not hold; at $1,100 a month the floor takes about 5 months and 100% about 16); (3) payroll routing, executed by f26_271; (4) whether $23,550 is still the right 6-month target, since observed outflows look like $4.4k to $4.5k a month against the $3,925 it assumes; (5) contribution levers above the employer match, per the Failure Mode 5 counter-measure (redirect investment contributions until the floor is back). Roadmap and tasks: claude/Emergency_Fund_Recovery_Roadmap.md, ms13_03, ms13_04. | [Dec 13] Base-pay finding: the roadmap figure of about $4.1k a month includes overtime, bonuses and tuition reimbursement. Base take-home looks like about $2.8k a month (inferred from the Dec 4 deposits and the Nov 20 stub; confirm with the Dec 4 stub). On a base check the fixed Axos and Varo splits come off first and leave almost nothing for Zions, which pays the bills. Re-run the plan and f26_271 on base pay, and net tuition out of both income and spending. | [Dec 15] Decisions made in session; plan wording awaits Connor's ratification, so this stays open. Reserve $6,218 on Dec 15. Floor $11,550, target $23,100 (sized on a $3,850 budget). Floor date moves to early Jun 2027 at $930 a month retained; 100% moves to Mar-Jun 2028. Both depend on closing the gap (base take-home $2,766 vs $3,490 budget, about $724 short). Brokerage and DCA items slide to 2028.",
       "goal": "G4",
       "priority": "High",
       "status": "backlog",
@@ -8821,7 +8821,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1797209820392
+      "updatedAt": 1797391083270
     },
     {
       "id": "f26_096",
@@ -13018,10 +13018,10 @@
     {
       "id": "f26_270",
       "name": "Review 90 days of Sam's Club card charges and set a monthly card cap",
-      "notes": "Added Dec 10 (Connor), emergency fund recovery roadmap (claude/Emergency_Fund_Recovery_Roadmap.md). Blocked until the card is in Monarch (f26_266). Card payments ran about $2.4k a month, 86% of the fund withdrawals. Categorize the last 90 days of charges, find the largest lines, and propose a monthly cap that the re-planned payroll can fund. The cap is Connor's decision; it sizes the Zions share in f26_271.",
+      "notes": "Added Dec 10 (Connor), emergency fund recovery roadmap (claude/Emergency_Fund_Recovery_Roadmap.md). Blocked until the card is in Monarch (f26_266). Card payments ran about $2.4k a month, 86% of the fund withdrawals. Categorize the last 90 days of charges, find the largest lines, and propose a monthly cap that the re-planned payroll can fund. The cap is Connor's decision; it sizes the Zions share in f26_271. | Done Dec 15. Card cap set from six statements (Jun to Nov), because the card is still on the Finicity connection and Claude cannot read it. Monthly cap: ceiling $1,200, target $1,000. The cap sizes the Zions share in f26_271.",
       "goal": "G4",
       "priority": "Mid",
-      "status": "todo",
+      "status": "done",
       "section": "Financial",
       "level": 0,
       "month": "M13",
@@ -13034,19 +13034,19 @@
       ],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-15",
       "sortOrder": 270,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1796905965299,
-      "updatedAt": 1796905965299
+      "updatedAt": 1797391083270
     },
     {
       "id": "f26_271",
       "name": "Re-route payroll to match the new plan (Axos split back into the fund, or into Zions for bills)",
-      "notes": "Added Dec 10 (Connor), emergency fund recovery roadmap (claude/Emergency_Fund_Recovery_Roadmap.md). Decided at f26_095 and sized with the card cap from f26_270. Today: Varo $500 per paycheck reaches the fund; since Jul 3 the Axos $750 split lands in Axos Checking (outside the fund); fixed bills are paid by pulling from savings. Set the direct-deposit split so that (a) enough lands in Zions to cover rent, car, phone and the card cap, and (b) the savings share goes into accounts the Monarch Emergency fund goal counts. Decide whether Axos Checking joins the goal or stops receiving pay. Pay is biweekly (Dec 4 was the last, so Dec 18 and Jan 1 follow): aim to have it set before Jan 1.",
+      "notes": "Added Dec 10 (Connor), emergency fund recovery roadmap (claude/Emergency_Fund_Recovery_Roadmap.md). Decided at f26_095 and sized with the card cap from f26_270. Today: Varo $500 per paycheck reaches the fund; since Jul 3 the Axos $750 split lands in Axos Checking (outside the fund); fixed bills are paid by pulling from savings. Set the direct-deposit split so that (a) enough lands in Zions to cover rent, car, phone and the card cap, and (b) the savings share goes into accounts the Monarch Emergency fund goal counts. Decide whether Axos Checking joins the goal or stops receiving pay. Pay is biweekly (Dec 4 was the last, so Dec 18 and Jan 1 follow): aim to have it set before Jan 1. | [Dec 15] Decided at the annual review: Axos $0, Zions fixed $750, Varo as the remainder account. Connor still has to change the split in the Northrop payroll portal by Dec 17 (practical last day to hit the Jan 1 paycheck). Base take-home is $2,766 a month against a $3,490 Monarch budget, about $724 short, so draws on the reserve are expected until that gap closes. Not done until the portal change is made.",
       "goal": "G4",
       "priority": "High",
       "status": "todo",
@@ -13070,12 +13070,12 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1796905965299,
-      "updatedAt": 1796905965299
+      "updatedAt": 1797391083270
     },
     {
       "id": "f26_272",
       "name": "Recovery plan live: card visible, Failure Mode 4 tested, plan reset, payroll re-routed",
-      "notes": "Added Dec 10 (Connor), emergency fund recovery roadmap (claude/Emergency_Fund_Recovery_Roadmap.md). Checkpoint for the December milestone. Done when f26_266, f26_269, the f26_095 decision and f26_271 are complete, and the new targets are written into the G4 plan (Connor ratifies the wording).",
+      "notes": "Added Dec 10 (Connor), emergency fund recovery roadmap (claude/Emergency_Fund_Recovery_Roadmap.md). Checkpoint for the December milestone. Done when f26_266, f26_269, the f26_095 decision and f26_271 are complete, and the new targets are written into the G4 plan (Connor ratifies the wording). | [Dec 15] Card is visible (f26_266) and Failure Mode 4 was tested (f26_269). Still waiting on f26_271 (the payroll portal change) and Connor's ratification of the plan wording from f26_095.",
       "goal": "G4",
       "priority": "High",
       "status": "todo",
@@ -13100,7 +13100,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1796905965299,
-      "updatedAt": 1796905965299
+      "updatedAt": 1797391083270
     },
     {
       "id": "f26_273",
