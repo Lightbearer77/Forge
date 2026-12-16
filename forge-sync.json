@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-16T19:55:42.651Z",
-  "updatedBy": "Claude",
+  "lastUpdated": "2026-12-16T19:56:56.739Z",
+  "updatedBy": "Forge",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -12157,7 +12157,7 @@
       "notes": "Feast as the centerpiece (a roast, ham or prime rib fits the carnivore protocol). Sweets come from the guests. If there is a treat exception for Connor, name it and set its time in advance. | Moved from 2026-12-05 to 2026-12-16 (Connor, Dec 11, overdue triage): Dec 11 (Connor): not done, but it is a potluck, so the menu fills in as the date closes. Date set to check the guest dishes against the feast and fill gaps.",
       "goal": "G2",
       "priority": "Mid",
-      "status": "todo",
+      "status": "in-progress",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
@@ -12175,7 +12175,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794869604376,
-      "updatedAt": 1797042288159
+      "updatedAt": 1797432638097
     },
     {
       "id": "f26_238",
