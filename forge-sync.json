@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-16T03:35:52.388Z",
+  "lastUpdated": "2026-12-16T14:11:53.743Z",
   "updatedBy": "Forge",
   "tasks": [
     {
@@ -8457,7 +8457,7 @@
       "notes": "Third body-composition scan, taken just before the year-end gate review.\n[Nov 5] Off the Mu schedule: a third scan can't be guaranteed this month. Take the first available slot; milestone parked at #MS2027.\n[Nov 8] Dated Dec 23 so the result is in before the Dec 30 gate scoring. This is the outcome test of the training and the Nov 2 diet; booking task f26_200. Baseline: lean mass 121.3 lb (May 7). Reset baseline for the carnivore protocol.\n[Dec 5] Moved from 2026-12-23 to 2026-12-18 (Connor): Mom's visit starts Dec 23. Dec 18 is an off Friday.",
       "goal": "G3",
       "priority": "High",
-      "status": "todo",
+      "status": "done",
       "section": "Health & Body",
       "level": 0,
       "month": "M13",
@@ -8468,14 +8468,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-16",
       "sortOrder": 82,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1796509216918
+      "updatedAt": 1797427093911
     },
     {
       "id": "f26_083",
