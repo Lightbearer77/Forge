@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-16T14:43:06.158Z",
-  "updatedBy": "Forge",
+  "lastUpdated": "2026-12-16T19:55:42.651Z",
+  "updatedBy": "Claude",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -13417,6 +13417,32 @@
       "deleted": false,
       "createdAt": 1797336838114,
       "updatedAt": 1797336838114
+    },
+    {
+      "id": "f26_285",
+      "name": "Make follow-up with Dr. Baxter (blood panel)",
+      "notes": "Added Dec 16 (Connor): Dr. Baxter's office called Dec 15 asking for a follow-up on the blood panel; booked. Unplanned mid-week task.",
+      "goal": "G3",
+      "priority": "Mid",
+      "status": "done",
+      "section": "Health & Body",
+      "level": 0,
+      "month": "M13",
+      "week": "W51",
+      "startDate": "",
+      "dueDate": "2026-12-16",
+      "parentId": "",
+      "blockedBy": [],
+      "milestone": false,
+      "recurrence": "none",
+      "completed": true,
+      "completedAt": "2026-12-16",
+      "sortOrder": 285,
+      "flag": "",
+      "flagDate": "",
+      "deleted": false,
+      "createdAt": 1797450941926,
+      "updatedAt": 1797450941926
     }
   ],
   "milestones": [
@@ -14958,14 +14984,15 @@
       "msTag": "MS2027",
       "msWeek": "MSW04",
       "taskIds": [
-        "f26_031"
+        "f26_031",
+        "f26_285"
       ],
       "completed": false,
       "completedAt": "",
       "sortOrder": 0,
       "deleted": false,
       "createdAt": 1784393287371,
-      "updatedAt": 1794777560922
+      "updatedAt": 1797450941926
     },
     {
       "id": "ms12_02",
