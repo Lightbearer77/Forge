@@ -424,6 +424,11 @@ ok(matchesSearch(searchSet[0], '') === true, 'matchesSearch: empty query matches
 const hits = searchTasks(searchSet, 'hsa');
 ok(hits.map(t => t.id).join(',') === 'a,b', `searchTasks name+notes match, tombstone excluded: ${hits.map(t=>t.id)}`);
 ok(searchTasks(searchSet, 'HSA').map(t => t.id).join(',') === 'a,b', 'searchTasks case-insensitive');
+ok(matchesSearch({ id: 'f26_261', name: 'x' }, 'F26_261'), 'matchesSearch: full task code');
+ok(matchesSearch({ id: 'f26_261', name: 'x' }, 'f26_26'), 'matchesSearch: partial underscore code');
+ok(matchesSearch({ id: 'a12', name: 'x' }, 'a12'), 'matchesSearch: short code exact');
+ok(!matchesSearch({ id: 'a12', name: 'x' }, 'a1'), 'matchesSearch: short code is not prefix-matched');
+ok(!matchesSearch({ id: 'f26_261', name: 'x' }, '261'), 'matchesSearch: bare number does not match id');
 ok(searchTasks(searchSet, 'nonexistentxyz').length === 0, 'searchTasks: no matches -> empty array');
 ok(searchTasks(searchSet, '').length === 3, 'searchTasks: empty query -> all live tasks, tombstones excluded');
 ok(searchTasks(searchSet, '   ').length === 3, 'searchTasks: whitespace-only query -> all live tasks');

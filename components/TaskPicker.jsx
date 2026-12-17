@@ -2,6 +2,7 @@ import { useState, useMemo } from 'react';
 import { View, Text, TextInput, TouchableOpacity, FlatList, Modal, StyleSheet } from 'react-native';
 import { COLORS, FONTS, GOAL_COLORS } from '../lib/theme';
 import { STATUS_LABELS } from '../lib/model';
+import { matchesId } from '../lib/selectors';
 
 // Generic task chooser: used for "blocked by" and milestone task links.
 export default function TaskPicker({ visible, tasks, excludeIds = [], title, onPick, onClose }) {
@@ -12,7 +13,7 @@ export default function TaskPicker({ visible, tasks, excludeIds = [], title, onP
     return tasks
       .filter(t => !excluded.has(t.id))
       .filter(t => t.status !== 'retired')
-      .filter(t => !q || t.name.toLowerCase().includes(q))
+      .filter(t => !q || matchesId(t, q) || t.name.toLowerCase().includes(q))
       .slice(0, 60);
   }, [tasks, excluded, query]);
 
