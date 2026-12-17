@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-16T19:56:56.739Z",
+  "lastUpdated": "2026-12-17T17:39:22.203Z",
   "updatedBy": "Forge",
   "tasks": [
     {
@@ -12157,7 +12157,7 @@
       "notes": "Feast as the centerpiece (a roast, ham or prime rib fits the carnivore protocol). Sweets come from the guests. If there is a treat exception for Connor, name it and set its time in advance. | Moved from 2026-12-05 to 2026-12-16 (Connor, Dec 11, overdue triage): Dec 11 (Connor): not done, but it is a potluck, so the menu fills in as the date closes. Date set to check the guest dishes against the feast and fill gaps.",
       "goal": "G2",
       "priority": "Mid",
-      "status": "in-progress",
+      "status": "done",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
@@ -12168,14 +12168,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-16",
       "sortOrder": 237,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794869604376,
-      "updatedAt": 1797432638097
+      "updatedAt": 1797475874396
     },
     {
       "id": "f26_238",
@@ -13049,7 +13049,7 @@
       "notes": "Added Dec 10 (Connor), emergency fund recovery roadmap (claude/Emergency_Fund_Recovery_Roadmap.md). Decided at f26_095 and sized with the card cap from f26_270. Today: Varo $500 per paycheck reaches the fund; since Jul 3 the Axos $750 split lands in Axos Checking (outside the fund); fixed bills are paid by pulling from savings. Set the direct-deposit split so that (a) enough lands in Zions to cover rent, car, phone and the card cap, and (b) the savings share goes into accounts the Monarch Emergency fund goal counts. Decide whether Axos Checking joins the goal or stops receiving pay. Pay is biweekly (Dec 4 was the last, so Dec 18 and Jan 1 follow): aim to have it set before Jan 1. | [Dec 15] Decided at the annual review: Axos $0, Zions fixed $750, Varo as the remainder account. Connor still has to change the split in the Northrop payroll portal by Dec 17 (practical last day to hit the Jan 1 paycheck). Base take-home is $2,766 a month against a $3,490 Monarch budget, about $724 short, so draws on the reserve are expected until that gap closes. Not done until the portal change is made.",
       "goal": "G4",
       "priority": "High",
-      "status": "todo",
+      "status": "done",
       "section": "Financial",
       "level": 0,
       "month": "M13",
@@ -13063,14 +13063,14 @@
       ],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-17",
       "sortOrder": 271,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1796905965299,
-      "updatedAt": 1797391083270
+      "updatedAt": 1797529157827
     },
     {
       "id": "f26_272",
