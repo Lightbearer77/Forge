@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-17T17:39:22.203Z",
-  "updatedBy": "Forge",
+  "lastUpdated": "2026-12-17T20:59:52.845Z",
+  "updatedBy": "Claude",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -8559,8 +8559,8 @@
     },
     {
       "id": "f26_086",
-      "name": "Investment thesis finalized — ready for 2027 deployment decision",
-      "notes": "Finalize the 2027 investment thesis, ready to act on when the deployment window opens. | Moved from 2026-12-02 to 2026-12-21 (Connor, Dec 4 Mu close sweep).",
+      "name": "Investment thesis finalized — ready for 2028 deployment decision",
+      "notes": "Finalize the 2028 investment thesis, ready to act on when the deployment window opens. | Moved from 2026-12-02 to 2026-12-21 (Connor, Dec 4 Mu close sweep). | [Dec 17] 2027 changed to 2028 (Connor): live investing moved to 2028.",
       "goal": "G4",
       "priority": "High",
       "status": "in-progress",
@@ -8581,7 +8581,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1796433134954
+      "updatedAt": 1797541192461
     },
     {
       "id": "f26_087",
@@ -13132,8 +13132,8 @@
     },
     {
       "id": "f26_274",
-      "name": "Fund at or above the 3-month floor ($11,775) at month-end",
-      "notes": "Added Dec 10 (Connor), emergency fund recovery roadmap (claude/Emergency_Fund_Recovery_Roadmap.md). Checkpoint for the floor milestone. Provisional date: six months from the Dec 15 decision, the restoration window in Failure Mode 5; it needs about +$930 a month net into the fund from Dec 15. The Dec 15 review sets the real date; if it moves, write Moved from X to Y and why. Measure: Monarch Emergency fund goal balance. The floor is 50% of $23,550 = $11,775; reset it first if f26_095 changes the target.",
+      "name": "Take-home covers the budget by Jun 17, 2027",
+      "notes": "Added Dec 10 (Connor), emergency fund recovery roadmap (claude/Emergency_Fund_Recovery_Roadmap.md). Checkpoint for the floor milestone. Provisional date: six months from the Dec 15 decision, the restoration window in Failure Mode 5; it needs about +$930 a month net into the fund from Dec 15. The Dec 15 review sets the real date; if it moves, write Moved from X to Y and why. Measure: Monarch Emergency fund goal balance. The floor is 50% of $23,550 = $11,775; reset it first if f26_095 changes the target. | [Dec 17] Renamed (Connor) from \"Fund at or above the 3-month floor ($11,775) at month-end\". The $11,775 floor by Jun 17 target is withdrawn: the plan now requires take-home, overtime included, to cover the budget by Jun 17, 2027, with no floor or 100% date until it does. Floor is now $11,550. Due date unchanged.",
       "goal": "G4",
       "priority": "High",
       "status": "todo",
@@ -13156,7 +13156,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1796905965299,
-      "updatedAt": 1796905965299
+      "updatedAt": 1797541192461
     },
     {
       "id": "f26_275",
@@ -15137,8 +15137,8 @@
     },
     {
       "id": "ms13_04",
-      "name": "Emergency fund back at the 3-month floor ($11,775)",
-      "notes": "Manual checkpoint (f26_274). Provisional date, six months from the Dec 15 decision; the f26_095 review sets the real one. From $6,218 on Dec 10 the gap is $5,557. See the roadmap doc (claude/Emergency_Fund_Recovery_Roadmap.md) for months-to-floor at each net deposit rate.",
+      "name": "Take-home covers the budget by Jun 17, 2027",
+      "notes": "Manual checkpoint (f26_274). Provisional date, six months from the Dec 15 decision; the f26_095 review sets the real one. From $6,218 on Dec 10 the gap is $5,557. See the roadmap doc (claude/Emergency_Fund_Recovery_Roadmap.md) for months-to-floor at each net deposit rate. | [Dec 17] Renamed (Connor) from \"Emergency fund back at the 3-month floor ($11,775)\". The $11,775 floor by Jun 17 target is withdrawn: the plan now requires take-home, overtime included, to cover the budget by Jun 17, 2027, with no floor or 100% date until it does. Floor is now $11,550. Due date unchanged.",
       "goal": "G4",
       "month": "M06",
       "dueDate": "2027-06-17",
@@ -15153,7 +15153,7 @@
       "sortOrder": 6,
       "deleted": false,
       "createdAt": 1796905965299,
-      "updatedAt": 1796905965299
+      "updatedAt": 1797541192461
     }
   ],
   "runes": [
