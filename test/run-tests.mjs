@@ -1520,5 +1520,197 @@ ok(/\n\s*5: async \(db\)/.test(storageSrc) && storageSrc.includes("PRAGMA table_
   }
 }
 
+// ══ 9. Commentary log (tools/log-guard.mjs + claude-log.mjs) ══
+{
+  const { checkEntries, buildAppended, appendOnly, parseLogArgs, parseLog, logPath, LOG_DIR, MAX_TEXT, GOALS: LOG_GOALS } =
+    await import(pathToFileURL(join(root, 'tools', 'log-guard.mjs')).href);
+
+  ok(JSON.stringify(LOG_GOALS) === JSON.stringify(GOALS), 'log guard goal list matches the model');
+  ok(logPath('G2') === 'commentary/G2.jsonl' && LOG_DIR === 'commentary', 'each goal has its own file under commentary/');
+
+  const NOW = Date.parse('2026-12-18T20:00:00Z');
+  const current = {
+    tasks: [{ id: 'f1', goal: 'G2' }, { id: 'g1task', goal: 'G1' }, { id: 'nogoal' }, { id: 'dead', goal: 'G2', deleted: true }],
+    milestones: [{ id: 'ms1', goal: 'G2' }],
+  };
+  const E = (over = {}) => ({ goal: 'G2', date: '2026-12-18', text: 'Robbie started a hangout unprompted', ...over });
+  const run = (entries, over = {}) => checkEntries({ entries, existingText: '', current, goal: 'G2', now: NOW, ...over });
+  const bad = (r, text) => !r.ok && r.violations.some(v => v.includes(text));
+
+  // good entries
+  const g = run([E()]);
+  ok(g.ok && g.lines.length === 1, 'a minimal entry passes');
+  const rec = JSON.parse(g.lines[0]);
+  ok(rec.id === `c_G2_${NOW}` && rec.ts === NOW && rec.by === 'Claude:G2', 'id, ts and by are set by the tool');
+  ok(JSON.stringify(Object.keys(rec)) === JSON.stringify(['id', 'ts', 'date', 'goal', 'by', 'text']), 'a minimal entry carries only the base fields, in a stable order');
+  ok(!g.lines[0].includes('\n'), 'each entry is exactly one line');
+  const full = run([E({ ref: 'f1', topic: 'reliable', who: 'Robbie', counts: true, text: '  padded  ' })]);
+  const fr = full.ok ? JSON.parse(full.lines[0]) : {};
+  ok(full.ok && fr.ref === 'f1' && fr.topic === 'reliable' && fr.who === 'Robbie' && fr.counts === true, 'optional fields are kept');
+  ok(fr.text === 'padded', 'text is trimmed');
+  ok(run([E({ ref: 'ms1' })]).ok, 'a milestone can be a ref');
+  ok(run([E({ counts: false })]).ok, 'counts: false is allowed');
+  ok(JSON.parse(run([E({ text: 'line one\nline two "quoted"' })]).lines[0]).text === 'line one\nline two "quoted"', 'newlines and quotes in text survive and stay one line');
+  const two = run([E({ text: 'a' }), E({ text: 'b' })]);
+  ok(two.ok && new Set(two.lines.map(l => JSON.parse(l).id)).size === 2, 'several entries in one run get distinct ids');
+  ok(JSON.parse(run([E()], { admin: true }).lines[0]).by === 'Claude:admin', '--admin stamps the entry as admin');
+
+  // goal scope
+  ok(bad(run([E({ goal: 'G1' })]), "writes G2's log"), 'an entry for another goal is refused');
+  ok(bad(run([E({ goal: undefined })]), 'explicit goal'), 'an entry without a goal is refused');
+  ok(bad(run([E({ goal: 'G9' })]), 'explicit goal'), 'an invalid goal is refused');
+  const mixed = run([E({ text: 'ok one' }), E({ goal: 'G3', text: 'wrong goal' })]);
+  ok(!mixed.ok && mixed.violations.length === 1 && mixed.violations[0].startsWith('entry 2'), 'one bad entry fails the run and names only the bad one');
+  ok(!checkEntries({ entries: [E()], current, goal: 'G7', now: NOW }).ok, 'an invalid run goal is refused');
+
+  // dates
+  ok(bad(run([E({ date: '2026-02-30' })]), 'real calendar date'), 'an impossible date is refused');
+  ok(bad(run([E({ date: '12/18/2026' })]), 'YYYY-MM-DD'), 'a non-ISO date is refused');
+  ok(bad(run([E({ date: undefined })]), 'date'), 'a missing date is refused');
+  ok(bad(run([E({ date: '2027-01-05' })]), 'future'), 'a date in the future is refused');
+  ok(run([E({ date: '2026-12-19' })]).ok, 'tomorrow is allowed (time-zone slack)');
+  ok(run([E({ date: '2026-08-01' })]).ok, 'a past date is allowed (backfilling evidence)');
+
+  // text and short fields
+  ok(bad(run([E({ text: '' })]), 'text is required'), 'empty text is refused');
+  ok(bad(run([E({ text: '   ' })]), 'text is required'), 'whitespace-only text is refused');
+  ok(bad(run([E({ text: undefined })]), 'text is required'), 'missing text is refused');
+  ok(bad(run([E({ text: 'x'.repeat(MAX_TEXT + 1) })]), 'limit'), 'over-long text is refused');
+  ok(run([E({ text: 'x'.repeat(MAX_TEXT) })]).ok, 'text at the limit passes');
+  ok(bad(run([E({ who: '' })]), 'who'), 'an empty who is refused');
+  ok(bad(run([E({ topic: 'x'.repeat(61) })]), 'topic'), 'an over-long topic is refused');
+  ok(bad(run([E({ counts: 'yes' })]), 'counts'), 'a non-boolean counts is refused');
+
+  // authors cannot set tool-owned fields or invent new ones
+  ok(bad(run([E({ id: 'mine' })]), 'unknown field "id"'), 'an author-supplied id is refused');
+  ok(bad(run([E({ ts: 1 })]), 'unknown field "ts"'), 'an author-supplied ts is refused');
+  ok(bad(run([E({ by: 'Claude:G1' })]), 'unknown field "by"'), 'an author-supplied by is refused');
+  ok(bad(run([E({ mood: 'x' })]), 'unknown field'), 'an unknown field is refused');
+  ok(bad(run(['just text']), 'must be an object'), 'a non-object entry is refused');
+  ok(!run([]).ok && !run(undefined).ok && !run({}).ok, 'an empty or missing entries list is refused');
+
+  // refs
+  ok(bad(run([E({ ref: 'nope' })]), 'not a live task or milestone'), 'a ref that does not exist is refused');
+  ok(bad(run([E({ ref: 'dead' })]), 'not a live task or milestone'), 'a ref to a tombstone is refused');
+  ok(bad(run([E({ ref: '' })]), 'ref'), 'an empty ref is refused');
+  const cross = run([E({ ref: 'g1task' })]);
+  ok(cross.ok && cross.warnings.some(w => w.includes('belongs to G1')), 'a ref to another goal passes with a warning (commentary may mention it)');
+  ok(run([E({ ref: 'nogoal' })]).warnings.some(w => w.includes('belongs to G1')), 'a goal-less ref counts as G1 for the warning');
+
+  // existing log: dedupe, corrections, odd files
+  const prior = [
+    { id: 'c_G2_1', ts: 1, date: '2026-12-11', goal: 'G2', by: 'Claude:G2', text: 'earlier note' },
+    { id: 'c_G2_2', ts: 2, date: '2026-12-12', goal: 'G2', by: 'Claude:G2', text: 'another' },
+  ];
+  const priorText = prior.map(r => JSON.stringify(r)).join('\n') + '\n';
+  ok(bad(run([E({ date: '2026-12-11', text: 'earlier note' })], { existingText: priorText }), 'already logged'), 'repeating an existing entry is refused (a retried run does not double up)');
+  ok(run([E({ date: '2026-12-12', text: 'earlier note' })], { existingText: priorText }).ok, 'the same text on another date is a new entry');
+  ok(bad(run([E({ text: 'twice' }), E({ text: 'twice' })]), 'already logged'), 'a repeat inside one run is refused');
+  ok(run([E({ corrects: 'c_G2_1', text: 'correction: it was the 12th' })], { existingText: priorText }).ok, 'a correction pointing at an existing entry passes');
+  ok(bad(run([E({ corrects: 'c_G2_99' })], { existingText: priorText }), 'corrects'), 'a correction of an unknown id is refused');
+  ok(bad(run([E({ corrects: 'c_G2_1' })]), 'corrects'), 'a correction in an empty log is refused');
+  const odd = run([E({ text: 'fresh' })], { existingText: priorText + 'not json at all\n[1,2]\n' });
+  ok(odd.ok && odd.warnings.length === 2, 'unparsable existing lines warn but do not block new entries');
+  ok(parseLog('').records.length === 0 && parseLog(undefined).records.length === 0, 'an empty or missing log parses to nothing');
+
+  // append-only construction
+  const added = ['{"a":1}', '{"b":2}'];
+  ok(buildAppended('', added) === '{"a":1}\n{"b":2}\n', 'a new log is just the new lines');
+  ok(buildAppended('{"x":0}\n', added) === '{"x":0}\n{"a":1}\n{"b":2}\n', 'new lines follow the old ones');
+  ok(buildAppended('{"x":0}', added) === '{"x":0}\n{"a":1}\n{"b":2}\n', 'a missing final newline is supplied, the old bytes stay');
+  ok(buildAppended(priorText, added).startsWith(priorText), 'the old file is an exact prefix of the new one');
+  ok(appendOnly(priorText, buildAppended(priorText, added)), 'appendOnly accepts a true append');
+  ok(appendOnly('', buildAppended('', added)), 'appendOnly accepts a first write');
+  ok(!appendOnly(priorText, priorText.replace('earlier note', 'edited note') + '{"a":1}\n'), 'appendOnly rejects an edited old line');
+  ok(!appendOnly(priorText, priorText.split('\n').slice(1).join('\n') + '{"a":1}\n'), 'appendOnly rejects a dropped old line');
+  ok(!appendOnly(priorText, '{"a":1}\n' + priorText), 'appendOnly rejects a line inserted before the old ones');
+  ok(!appendOnly(priorText, priorText + '{"a":1}'), 'appendOnly rejects a partial last line');
+
+  // argument parsing
+  ok(parseLogArgs(['e.json', '--goal', 'G2']).goal === 'G2', 'parses --goal G2');
+  ok(parseLogArgs(['--goal=G3', 'e.json']).goal === 'G3', 'parses --goal=G3 in any order');
+  ok(parseLogArgs(['e.json', '--goal', 'G1', '--admin']).admin === true, '--admin is allowed with a goal');
+  ok(parseLogArgs(['e.json']).error, 'no goal is an error');
+  ok(parseLogArgs(['e.json', '--admin']).error, '--admin alone is an error (it must name whose log)');
+  ok(parseLogArgs(['e.json', '--goal', 'G5']).error, 'a bad goal is an error');
+  ok(parseLogArgs(['--goal', 'G1']).error, 'a missing entries file is an error');
+  ok(parseLogArgs(['e.json', '--wat']).error, 'an unknown option is an error');
+
+  // ── end to end: the real CLI against a throwaway git origin ──
+  const hasGit = spawnSync('git', ['--version']).status === 0;
+  if (!hasGit) {
+    console.log('note: git not found, skipping the log CLI end-to-end tests');
+  } else {
+    const tmp = mkdtempSync(join(tmpdir(), 'forge-log-e2e-'));
+    const origin = join(tmp, 'origin.git');
+    const work = join(tmp, 'work');
+    const git = (cwd, ...a) => execFileSync('git', ['-c', 'user.email=t@t', '-c', 'user.name=t', ...a], { cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+    mkdirSync(origin); git(origin, 'init', '--bare', '-b', 'main');
+    mkdirSync(work);
+    cpSync(join(root, 'tools'), join(work, 'tools'), { recursive: true });
+    const fixture = {
+      version: 1, lastUpdated: '2026-01-01T00:00:00.000Z', updatedBy: 'Forge',
+      tasks: [{ id: 'f26_033', name: 'readiness', goal: 'G2', status: 'todo', updatedAt: 1000 }, { id: 'a4', name: 'G4 task', goal: 'G4', status: 'todo', updatedAt: 1000 }],
+      milestones: [], runes: [],
+    };
+    writeFileSync(join(work, 'forge-sync.json'), JSON.stringify(fixture));
+    git(work, 'init', '-b', 'main'); git(work, 'add', '-A'); git(work, 'commit', '-m', 'fixture');
+    git(work, 'remote', 'add', 'origin', origin); git(work, 'push', 'origin', 'main');
+
+    const log = (entries, ...flags) => {
+      const f = join(tmp, 'entries.json');
+      writeFileSync(f, JSON.stringify({ entries }));
+      return spawnSync('node', [join(work, 'tools', 'claude-log.mjs'), f, ...flags], { encoding: 'utf8' });
+    };
+    const land = (r, goal) => { // what Claude does with a good run: write, commit, push
+      mkdirSync(join(work, 'commentary'), { recursive: true });
+      writeFileSync(join(work, 'commentary', `${goal}.jsonl`), r.stdout);
+      git(work, 'add', '-A'); git(work, 'commit', '-m', `[${goal}] log`); git(work, 'push', 'origin', 'main');
+    };
+
+    const first = log([E({ ref: 'f26_033', who: 'Robbie', topic: 'reliable', counts: true })], '--goal', 'G2');
+    ok(first.status === 0, 'e2e: a first entry in a new log succeeds');
+    ok(first.stdout.split('\n').filter(Boolean).length === 1 && first.stdout.endsWith('\n'), 'e2e: the output is one entry, newline-terminated');
+    ok(JSON.parse(first.stdout.trim()).by === 'Claude:G2', 'e2e: the entry is stamped with its goal');
+    land(first, 'G2');
+
+    const second = log([E({ date: '2026-12-19', text: 'a second observation' })], '--goal', 'G2');
+    ok(second.status === 0, 'e2e: a second run appends');
+    const lines = second.stdout.split('\n').filter(Boolean);
+    ok(lines.length === 2 && lines[0] === first.stdout.trim(), 'e2e: the first entry comes through byte-for-byte');
+    ok(JSON.parse(lines[1]).text === 'a second observation', 'e2e: the new entry is last');
+    ok(JSON.parse(lines[1]).id !== JSON.parse(lines[0]).id, 'e2e: ids stay distinct across runs');
+
+    const firstId = JSON.parse(first.stdout.trim()).id;
+    const fix = log([E({ date: '2026-12-19', text: 'correction: the meetup was the 12th', corrects: firstId })], '--goal', 'G2');
+    ok(fix.status === 0, 'e2e: a correction against the live log passes');
+
+    const dup = log([E({ ref: 'f26_033', who: 'Robbie', topic: 'reliable', counts: true })], '--goal', 'G2');
+    ok(dup.status === 2 && dup.stdout === '' && dup.stderr.includes('already logged'), 'e2e: re-running a landed entry is refused with nothing on stdout');
+
+    const wrong = log([E({ goal: 'G4' })], '--goal', 'G2');
+    ok(wrong.status === 2 && wrong.stdout === '' && wrong.stderr.includes('REFUSED') && wrong.stderr.includes("writes G2's log"), 'e2e: another goal\'s entry is refused and says why');
+
+    const ghost = log([E({ ref: 'nope' })], '--goal', 'G2');
+    ok(ghost.status === 2 && ghost.stderr.includes('not a live task'), 'e2e: a ref that is not in forge-sync.json is refused');
+
+    const noScope = log([E()]);
+    ok(noScope.status === 1 && noScope.stdout === '', 'e2e: running without a goal is refused');
+
+    const adm = log([E({ date: '2026-12-20', text: 'coach note' })], '--goal', 'G2', '--admin');
+    ok(adm.status === 0 && adm.stdout.trim().split('\n').pop().includes('Claude:admin'), 'e2e: an admin run is stamped admin');
+
+    // another goal's log is independent, and G2 entries do not leak into it
+    const g4 = log([E({ goal: 'G4', text: 'g4 note', ref: 'a4' })], '--goal', 'G4');
+    ok(g4.status === 0 && g4.stdout.trim().split('\n').length === 1, 'e2e: a different goal starts its own log');
+
+    // a hand-edited (newline-less) log is still appended to without touching old bytes
+    writeFileSync(join(work, 'commentary', 'G3.jsonl'), '{"id":"hand","text":"hand written"}');
+    git(work, 'add', '-A'); git(work, 'commit', '-m', 'hand file'); git(work, 'push', 'origin', 'main');
+    const g3 = log([E({ goal: 'G3', text: 'after a hand edit' })], '--goal', 'G3');
+    ok(g3.status === 0 && g3.stdout.startsWith('{"id":"hand","text":"hand written"}\n'), 'e2e: a log missing its final newline is still appended safely');
+  }
+}
+
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);
