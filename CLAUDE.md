@@ -214,6 +214,40 @@ goal and milestone rules, not the hygiene checks. This is a guard rail, not a
 lock: do not write `forge-sync.json` by hand around it.
 Rules live in `tools/scope-guard.mjs`; tests are section 8 of `npm test`.
 
+### Commentary log (Dec 18, 2026)
+
+A place for dated observations that do not belong in a task's notes field:
+evidence, decisions, running commentary, raw material for the annual report.
+One **append-only** file per goal, `commentary/G1.jsonl` … `G4.jsonl`. Each goal's
+project writes ONLY its own file and may read all four (from the attached clone).
+The app never reads it and it never travels in `forge-sync.json`.
+
+```
+node tools/claude-log.mjs entries.json --goal G2 > commentary/G2.jsonl
+```
+(`mkdir -p commentary` the first time. Add `--admin` when the Coach project
+writes a goal's log; the entry is stamped `Claude:admin`.) `entries.json` is
+`{ "entries": [ { "goal", "date", "text", + optional "ref", "topic", "who", "counts", "corrects" } ] }`:
+- `goal`, `date` (a real YYYY-MM-DD, not later than tomorrow) and `text` (up to 2,000
+  characters) are required. `ref` must be a live task or milestone id in
+  `forge-sync.json`. `counts` is true/false for logs that follow a rule such as
+  G2's two-different-months readiness test.
+- `id`, `ts` and `by` are set by the tool. An entry that supplies them, or any
+  unknown field, is refused. No backdating the stamp, no spoofing the author.
+- **Append-only.** The tool emits the old file byte-for-byte plus new lines, and
+  proves that before printing. There is no edit and no delete: to fix an entry,
+  append a new one with `"corrects": "<the old entry's id>"`. A repeat of an
+  existing goal+date+text is refused, so a retried run cannot double up.
+- A run is refused, whole (exit 2, nothing on stdout), if any entry is for another
+  goal, has a bad or future date, points at a missing ref, corrects an id that
+  is not in the log, or repeats an entry. The commit message starts with `[G#]`
+  (or `[admin]`). A non-fast-forward push means someone logged meanwhile: reset to
+  origin/main and run again.
+- Entries can name people (G2's tribe notes do). The repo must stay private
+  (decision 13); never copy the log into a public place.
+
+Rules live in `tools/log-guard.mjs`; tests are section 9 of `npm test`.
+
 ## Web → native migration (not yet executed)
 
 Connor's real corpus still lives in the web Forge's localStorage. Procedure:
