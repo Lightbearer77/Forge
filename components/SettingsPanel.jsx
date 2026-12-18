@@ -5,7 +5,10 @@ import {
 } from 'react-native';
 import Constants from 'expo-constants';
 import { COLORS, FONTS } from '../lib/theme';
-import { getSetting, setSetting, getAllTasks, getAllMilestones, getAllRunes } from '../lib/storage';
+import {
+  getSetting, setSetting, getAllTasks, getAllMilestones, getAllRunes,
+  saveTasks, saveMilestones, saveRunes,
+} from '../lib/storage';
 import { pushSyncFile, serializeTasks } from '../lib/sync';
 import {
   getNotifySettings, setNotifySettings, refreshAllNotifications,
@@ -16,7 +19,7 @@ import {
 // (Contents: read/write). It is typed here once, stored in the on-device
 // SQLite settings table, and never leaves the phone except as the
 // Authorization header on sync and push requests to api.github.com.
-export default function SettingsPanel({ visible, onClose }) {
+export default function SettingsPanel({ visible, onClose, onSynced }) {
   const [token, setToken] = useState('');
   const [tokenDirty, setTokenDirty] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -60,7 +63,20 @@ export default function SettingsPanel({ visible, onClose }) {
       const stored = (await getSetting('syncToken')).trim();
       const { tasks, milestones, runes } = await gatherSnapshot();
       const res = await pushSyncFile({ token: stored, tasks, milestones, runes });
-      Alert.alert('Pushed', `${res.pushed} records published to forge-sync.json.`);
+      // The pushed file now contains records that were newer on GitHub than
+      // here (a Claude publish since your last sync). Save them locally so the
+      // phone and the file agree.
+      const { tasks: ct, milestones: cm, runes: cr } = res.changed;
+      if (ct.length) await saveTasks(ct);
+      if (cm.length) await saveMilestones(cm);
+      if (cr.length) await saveRunes(cr);
+      const pulled = ct.length + cm.length + cr.length;
+      if (pulled > 0 && onSynced) await onSynced();
+      Alert.alert(
+        'Pushed',
+        `${res.pushed} records published to forge-sync.json.` +
+        (pulled > 0 ? `\n${pulled} newer records from GitHub were merged in first.` : '')
+      );
     } catch (e) {
       Alert.alert('Push failed', String(e?.message || e));
     } finally {

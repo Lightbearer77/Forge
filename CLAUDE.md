@@ -147,6 +147,18 @@ profile → standalone APK. Owner `lightbearer77`, EAS project id
     A configured token that fails is an error, never a silent fall back to the
     anonymous raw URL. Do not reintroduce an anonymous-only reader.
 
+14. **PUSH merges before it overwrites (v0.10.6).** Until then the app's PUSH
+    sent the phone's whole local copy over the file, so any Claude publish since
+    the last SYNC (including tombstones) was silently erased. `pushSyncFile`
+    now probes the file's sha, reads that exact blob, merges it into the local
+    snapshot with the same LWW engine (nothing newer is ever rolled back), and
+    PUTs with that sha. A concurrent publish makes GitHub refuse the PUT
+    (409/422); it re-reads and retries, 3 attempts, then errors without
+    writing. Records that arrived from the remote are returned in `changed`
+    and Settings saves them locally, so PUSH also acts as a sync. Do not
+    "simplify" this back to blind-overwrite. Builds before v0.10.6 still have
+    the old behavior: SYNC before PUSH there.
+
 ## forge-sync.json — authoring guide for Claude instances
 
 This file is the Claude ⇄ Forge bridge. The app pulls on launch and via
