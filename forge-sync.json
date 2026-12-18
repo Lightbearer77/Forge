@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-18T02:30:44.672Z",
+  "lastUpdated": "2026-12-18T03:04:43.275Z",
   "updatedBy": "Forge",
   "tasks": [
     {
@@ -12183,7 +12183,7 @@
       "notes": "Thursday Dec 17 after work, on the designated shopping day. Work from the menu list; anything needed earlier goes on the list. | Dec 12 (Connor): this one trip also covers Christmas staples for Mom's (dinner Dec 24, cooked at Mom's kitchen) and Dad's (Dec 27): eggs, milk, cream, half-and-half, French bread, butter, with dairy dates checked to last through Dec 27. The Dec 23 shopping trip is cancelled (a workday).",
       "goal": "G2",
       "priority": "Mid",
-      "status": "todo",
+      "status": "done",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
@@ -12194,14 +12194,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-17",
       "sortOrder": 238,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794869604376,
-      "updatedAt": 1797139555661
+      "updatedAt": 1797561068911
     },
     {
       "id": "f26_239",
@@ -12445,7 +12445,7 @@
       "notes": "Rosie is the Ecovacs robot floor cleaner. Undated, so back-burner. From the Tasks-app inbox (Nov 29 export).",
       "goal": "G2",
       "priority": "Mid",
-      "status": "backlog",
+      "status": "done",
       "section": "Home & Smart Home",
       "level": 0,
       "month": "",
@@ -12456,14 +12456,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-17",
       "sortOrder": 248,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1795977756467,
-      "updatedAt": 1795977756467
+      "updatedAt": 1797561073280
     },
     {
       "id": "f26_249",
