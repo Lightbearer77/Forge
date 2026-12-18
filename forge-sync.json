@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-18T03:28:56.765Z",
-  "updatedBy": "Claude",
+  "lastUpdated": "2026-12-18T15:16:12.117Z",
+  "updatedBy": "Claude:G1",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -13469,6 +13469,32 @@
       "deleted": false,
       "createdAt": 1797564536448,
       "updatedAt": 1797564536448
+    },
+    {
+      "id": "zz_test_g1_001",
+      "name": "ZZ TEST - delete me",
+      "notes": "Forge access test (G1). Safe to delete.",
+      "goal": "G1",
+      "priority": "Low",
+      "status": "backlog",
+      "section": "Planning & Review",
+      "level": 0,
+      "month": "",
+      "week": "",
+      "startDate": "",
+      "dueDate": "",
+      "parentId": "",
+      "blockedBy": [],
+      "milestone": false,
+      "recurrence": "none",
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 99999,
+      "flag": "",
+      "flagDate": "",
+      "deleted": false,
+      "createdAt": 1797606966604,
+      "updatedAt": 1797606966604
     }
   ],
   "milestones": [
