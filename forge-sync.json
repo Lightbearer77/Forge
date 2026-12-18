@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-18T15:26:24.537Z",
-  "updatedBy": "Claude:admin",
+  "lastUpdated": "2026-12-18T19:30:06.100Z",
+  "updatedBy": "Claude:G2",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -7206,16 +7206,16 @@
     {
       "id": "f26_033",
       "name": "Rework the Phase 1 → Phase 2 squad assessment (is a formal quorum realistic?)",
-      "notes": "Evaluate whether the current informal group (Phase 1) is ready to move to a formally recognized quorum (Phase 2). | Rewritten in place Dec 11 (Connor): the original yes/no assessment is not answerable now. Connor does not know the squad will ever be ready, but Robbie seems to want it, so the work continues as a rework: define what 'ready' would mean and how it would be seen, then re-assess. Moved from 2026-08-12 to backlog, no date (overdue triage); give it a date when the rework is scoped.",
+      "notes": "Evaluate whether the current informal group (Phase 1) is ready to move to a formally recognized quorum (Phase 2). | Rewritten in place Dec 11 (Connor): the original yes/no assessment is not answerable now. Connor does not know the squad will ever be ready, but Robbie seems to want it, so the work continues as a rework: define what 'ready' would mean and how it would be seen, then re-assess. Moved from 2026-08-12 to backlog, no date (overdue triage); give it a date when the rework is scoped. | Scoped Dec 18 (Connor + Claude), re-assess due Dec 22 (feeds ms12_01). DEFINITION: ready = Connor plus at least two others, each opting in on their own; any 'not yet' = not ready, and 'not yet' is a valid answer. Per member: (1) reliable: at 2 of the last 3 gatherings; (2) self-starting: starts a message or hangout unprompted at least twice a month for 3 months; (3) wants structure: says so unprompted, in their own words, logged with a date; (4) clean: a Fireside conversation on the foundation held, each gives yes / no / not yet, no tension left. SEEN BY: a dated log entry per item; an item counts as yes only with entries in two different months. EVIDENCE SO FAR: Robbie is reliable (monthly to weekly meetups) and has told Connor he wants a third person in the inner circle who would do things like share a Lagoon season pass. That is the right direction but not the same as wanting the Longhouse structure; Robbie has not been told the wider plans, so item 3 is still unread. Andrew: pulled back, one self-started message so far (mead); real read Feb 25, 2027 (f26_211). Third seat open. VERDICT Dec 18: formal quorum not realistic yet; year-end read for ms12_01 is informal entering 2027. NEXT STEP: one-on-one with Robbie before anything involves Andrew: what would he want made formal, and what would it require of him.",
       "goal": "G2",
       "priority": "High",
-      "status": "backlog",
+      "status": "todo",
       "section": "Longhouse & Tribe",
       "level": 0,
-      "month": "",
-      "week": "",
+      "month": "M13",
+      "week": "W52",
       "startDate": "",
-      "dueDate": "",
+      "dueDate": "2026-12-22",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -7227,7 +7227,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1797042110425
+      "updatedAt": 1797622205611
     },
     {
       "id": "f26_034",
