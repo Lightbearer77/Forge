@@ -604,7 +604,7 @@ function AppContent() {
         />
       )}
 
-      <SettingsPanel visible={showSettings} onClose={() => setShowSettings(false)} />
+      <SettingsPanel visible={showSettings} onClose={() => setShowSettings(false)} onSynced={reload} />
     </View>
   );
 }

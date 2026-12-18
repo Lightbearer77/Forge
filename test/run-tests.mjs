@@ -1259,10 +1259,110 @@ ok(/\n\s*5: async \(db\)/.test(storageSrc) && storageSrc.includes("PRAGMA table_
   stub(200, { version: 99 });
   ok(await threw(() => fetchSyncFile({ token: 'abc' })), 'unknown version is rejected');
 
-  stub(200, { sha: 's1' });
-  await pushSyncFile({ token: 'abc', tasks: [], milestones: [] });
-  ok(calls[0].opts.headers.Accept === 'application/vnd.github.object+json', 'push probe works past 1 MB');
-  ok(JSON.parse(calls[1].opts.body).sha === 's1', 'push sends the probed sha');
+  globalThis.fetch = realFetch;
+}
+
+// ══ 7b. Push merges first (PUSH must never roll back what Claude published) ══
+{
+  const realFetch = globalThis.fetch;
+  const threw = async (fn) => { try { await fn(); return false; } catch (e) { return e.message; } };
+  const T = (id, name, updatedAt, over = {}) => normalizeTask({ id, name, goal: 'G1', updatedAt, createdAt: 1, ...over });
+  const TOMB = (id, updatedAt) => ({ id, updatedAt, deleted: true });
+  const file = (tasks, extra = {}) => ({ version: SYNC_FILE_VERSION, lastUpdated: 'x', updatedBy: 'Claude:G1', tasks, ...extra });
+
+  // A tiny GitHub: one file with a sha, blobs by sha, PUT guarded by sha.
+  const fakeGithub = (initial, { raceOnPut = null, blobStatus = 200 } = {}) => {
+    const st = { file: initial, sha: initial ? 'sha1' : null, n: 1, calls: [], puts: 0, raced: 0, blobs: new Map() };
+    if (initial) st.blobs.set('sha1', initial);
+    const write = (obj) => { st.n++; st.sha = `sha${st.n}`; st.file = obj; st.blobs.set(st.sha, obj); };
+    const res = (status, body) => ({ status, ok: status >= 200 && status < 300, json: async () => body, text: async () => JSON.stringify(body) });
+    globalThis.fetch = async (url, opts = {}) => {
+      st.calls.push({ url, opts });
+      const method = opts.method || 'GET';
+      if (url.includes('/git/blobs/')) {
+        if (blobStatus !== 200) return res(blobStatus, {});
+        const sha = url.split('/git/blobs/')[1].split('?')[0];
+        return st.blobs.has(sha) ? res(200, st.blobs.get(sha)) : res(404, {});
+      }
+      if (method === 'GET') return st.sha ? res(200, { sha: st.sha }) : res(404, {});
+      st.puts++;
+      if (raceOnPut && st.raced < raceOnPut.times) { st.raced++; write(raceOnPut.make(st)); }
+      const body = JSON.parse(opts.body);
+      if (st.sha && !body.sha) return res(422, {});
+      if ((body.sha ?? null) !== st.sha) return res(409, {});
+      st.lastBody = body;
+      write(JSON.parse(Buffer.from(body.content, 'base64').toString('utf8')));
+      return res(200, {});
+    };
+    return st;
+  };
+  const ids = (f) => (f.tasks || []).map(t => t.id).sort().join(',');
+  const byId = (f, id) => (f.tasks || []).find(t => t.id === id);
+
+  // protocol: probe, read that blob, PUT with that sha
+  let gh = fakeGithub(file([T('a', 'A', 1000)]));
+  let out = await pushSyncFile({ token: 'abc', tasks: [T('a', 'A', 1000)], milestones: [] });
+  ok(gh.calls[0].opts.headers.Accept === 'application/vnd.github.object+json', 'push probe works past 1 MB');
+  ok(gh.calls[1].url.includes('/git/blobs/sha1') && gh.calls[1].opts.headers.Accept === 'application/vnd.github.raw+json', 'push reads the blob at the probed sha');
+  ok(JSON.parse(gh.lastBody ? JSON.stringify(gh.lastBody) : '{}').sha === 'sha1', 'push sends the probed sha');
+  ok(out.pushed === 1 && out.changed.tasks.length === 0, 'nothing to pull in when local is current');
+
+  // the bug this fixes: Claude published a tombstone, the phone still has the live task
+  gh = fakeGithub(file([TOMB('x', 5000), T('keep', 'Keep', 1000)]));
+  out = await pushSyncFile({ token: 'abc', tasks: [T('x', 'Live X', 1000), T('keep', 'Keep', 1000)], milestones: [] });
+  ok(byId(gh.file, 'x')?.deleted === true, 'a newer remote tombstone survives a push');
+  ok(out.changed.tasks.length === 1 && out.changed.tasks[0].id === 'x' && out.changed.tasks[0].deleted, 'the tombstone is handed back to apply locally');
+
+  // newer remote edit and remote-only record are kept, local-only is kept
+  gh = fakeGithub(file([T('a', 'A from Claude', 9000), T('r', 'Remote only', 2000)]));
+  out = await pushSyncFile({ token: 'abc', tasks: [T('a', 'A old', 1000), T('l', 'Local only', 3000)], milestones: [] });
+  ok(byId(gh.file, 'a').name === 'A from Claude', 'a newer remote edit wins');
+  ok(ids(gh.file) === 'a,l,r', 'push keeps remote-only and local-only records (union)');
+  ok(out.changed.tasks.map(t => t.id).sort().join(',') === 'a,r', 'both remote arrivals are handed back');
+
+  // newer local edit wins and nothing needs pulling
+  gh = fakeGithub(file([T('a', 'A old', 1000)]));
+  out = await pushSyncFile({ token: 'abc', tasks: [T('a', 'A phone edit', 7000)], milestones: [] });
+  ok(byId(gh.file, 'a').name === 'A phone edit' && out.changed.tasks.length === 0, 'a newer local edit wins and is pushed');
+
+  // a newer local edit resurrects an older remote tombstone (symmetric LWW)
+  gh = fakeGithub(file([TOMB('z', 1000)]));
+  await pushSyncFile({ token: 'abc', tasks: [T('z', 'Z back', 4000)], milestones: [] });
+  ok(byId(gh.file, 'z').deleted !== true, 'a newer local edit beats an older tombstone');
+
+  // milestones and runes are merged too
+  gh = fakeGithub(file([], {
+    milestones: [{ id: 'ms1', name: 'Remote MS', goal: 'G4', updatedAt: 5000, createdAt: 1 }],
+    runes: [{ id: 'rune_Remote', name: 'Remote', updatedAt: 5000, createdAt: 1 }],
+  }));
+  out = await pushSyncFile({ token: 'abc', tasks: [], milestones: [], runes: [] });
+  ok((gh.file.milestones || []).some(m => m.id === 'ms1') && (gh.file.runes || []).some(r => r.id === 'rune_Remote'), 'remote milestones and runes are kept');
+  ok(out.changed.milestones.length === 1 && out.changed.runes.length === 1, 'they are handed back too');
+
+  // someone publishes between our read and our PUT: retry from the new file, lose nothing
+  gh = fakeGithub(file([T('a', 'A', 1000)]), { raceOnPut: { times: 1, make: (st) => file([...st.file.tasks, T('claude_new', 'Published mid-push', 8000)]) } });
+  out = await pushSyncFile({ token: 'abc', tasks: [T('a', 'A', 1000), T('l', 'Local', 2000)], milestones: [] });
+  ok(gh.puts === 2, 'a collision causes exactly one retry');
+  ok(ids(gh.file) === 'a,claude_new,l', 'the record published mid-push is not overwritten');
+  ok(out.changed.tasks.some(t => t.id === 'claude_new'), 'and it is handed back to apply locally');
+
+  // it gives up rather than overwrite blindly
+  gh = fakeGithub(file([T('a', 'A', 1000)]), { raceOnPut: { times: 99, make: (st) => file(st.file.tasks.concat(T(`c${st.n}`, 'c', 8000))) } });
+  const msg = await threw(() => pushSyncFile({ token: 'abc', tasks: [T('a', 'A', 1000)], milestones: [] }));
+  ok(msg && /colliding/.test(msg) && gh.puts === 3, 'three collisions in a row is an error after 3 attempts');
+  ok(!(gh.file.tasks || []).some(t => t.name === 'A' && t.updatedAt === 1000 && gh.file.updatedBy === 'Forge'), 'the failed push never overwrote the file');
+
+  // first publish: no file yet
+  gh = fakeGithub(null);
+  out = await pushSyncFile({ token: 'abc', tasks: [T('a', 'A', 1000)], milestones: [] });
+  ok(gh.calls.every(c => !c.url.includes('/git/blobs/')) && gh.lastBody.sha === undefined && ids(gh.file) === 'a', 'first publish skips the read and sends no sha');
+
+  // refusals write nothing
+  gh = fakeGithub({ version: 99, tasks: [] });
+  ok(await threw(() => pushSyncFile({ token: 'abc', tasks: [], milestones: [] })) && gh.puts === 0, 'unknown remote version is refused, nothing written');
+  gh = fakeGithub(file([]), { blobStatus: 500 });
+  ok(await threw(() => pushSyncFile({ token: 'abc', tasks: [], milestones: [] })) && gh.puts === 0, 'an unreadable remote file is refused, nothing written');
+  ok(await threw(() => pushSyncFile({ token: '', tasks: [], milestones: [] })), 'no token is an error');
 
   globalThis.fetch = realFetch;
 }
