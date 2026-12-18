@@ -11,7 +11,8 @@
 //   2. Task model — vocabulary clamping, web-import mapping
 //   3. Sync merge — every load-bearing rule of the forge-sync.json protocol
 
-import { mkdtempSync, readFileSync, writeFileSync } from 'fs';
+import { mkdtempSync, readFileSync, writeFileSync, mkdirSync, cpSync } from 'fs';
+import { execFileSync, spawnSync } from 'child_process';
 import { tmpdir } from 'os';
 import { join, dirname } from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
@@ -1264,6 +1265,159 @@ ok(/\n\s*5: async \(db\)/.test(storageSrc) && storageSrc.includes("PRAGMA table_
   ok(JSON.parse(calls[1].opts.body).sha === 's1', 'push sends the probed sha');
 
   globalThis.fetch = realFetch;
+}
+
+
+// ══ 8. Goal-scoped publishing (tools/scope-guard.mjs + claude-publish.mjs) ══
+{
+  const { checkScope, parseScopeArgs, GOALS: GUARD_GOALS } =
+    await import(pathToFileURL(join(root, 'tools', 'scope-guard.mjs')).href);
+
+  ok(JSON.stringify(GUARD_GOALS) === JSON.stringify(GOALS), 'guard goal list matches the model');
+
+  const T = (id, goal, over = {}) => ({ id, name: id, goal, updatedAt: 1000, ...over });
+  const M = (id, goal, over = {}) => ({ id, name: id, goal, completed: false, updatedAt: 1000, ...over });
+  const current = {
+    tasks: [T('t1', 'G1'), T('t4', 'G4'), T('t4b', 'G4'), { id: 'tnogoal', name: 'x', updatedAt: 1000 }],
+    milestones: [M('m4', 'G4'), M('m4done', 'G4', { completed: true }), M('m1', 'G1')],
+  };
+  const run = (changes, goal, admin = false) => checkScope({ changes, current, goal, admin });
+  const bad = (r, text) => !r.ok && r.violations.some(v => v.includes(text));
+
+  // own-goal writes pass
+  ok(run({ tasks: [T('t4', 'G4', { updatedAt: 2000, name: 'edited' })] }, 'G4').ok, 'own-goal update passes');
+  ok(run({ tasks: [T('new1', 'G4', { updatedAt: 2000 })] }, 'G4').ok, 'new own-goal task passes');
+  ok(run({ tasks: [{ id: 't4', updatedAt: 2000, deleted: true }] }, 'G4').ok, 'own-goal tombstone passes');
+  ok(run({ milestones: [M('m4', 'G4', { updatedAt: 2000, notes: 'n' })] }, 'G4').ok, 'own-goal milestone edit passes');
+  ok(run({ tasks: [T('t4', 'G4', { updatedAt: 2000 })], milestones: [M('new_ms', 'G4', { updatedAt: 2000 })] }, 'G4').checked === 2, 'counts what it checked');
+
+  // other goals are refused
+  ok(bad(run({ tasks: [T('t1', 'G1', { updatedAt: 2000 })] }, 'G4'), 'belongs to G1'), 'editing another goal\'s task is refused');
+  ok(bad(run({ tasks: [T('t4', 'G1', { updatedAt: 2000 })] }, 'G4'), 'sets goal G1'), 'moving own task to another goal is refused');
+  ok(bad(run({ tasks: [T('new1', 'G1', { updatedAt: 2000 })] }, 'G4'), 'sets goal G1'), 'creating a task for another goal is refused');
+  ok(bad(run({ tasks: [{ id: 't1', updatedAt: 2000, deleted: true }] }, 'G4'), 'belongs to G1'), 'deleting another goal\'s task is refused');
+  ok(bad(run({ milestones: [M('m1', 'G1', { updatedAt: 2000 })] }, 'G4'), 'belongs to G1'), 'editing another goal\'s milestone is refused');
+  ok(bad(run({ tasks: [{ id: 't4', updatedAt: 2000, deleted: true, goal: 'G1' }] }, 'G4'), 'tombstone names goal'), 'tombstone naming another goal is refused');
+
+  // a goal-less record is treated as G1, exactly as normalizeTask does
+  ok(bad(run({ tasks: [T('tnogoal', 'G4', { updatedAt: 2000 })] }, 'G4'), 'belongs to G1'), 'goal-less live record counts as G1');
+  ok(run({ tasks: [T('tnogoal', 'G1', { updatedAt: 2000 })] }, 'G1').ok, 'goal-less live record is editable by G1');
+
+  // missing goal would silently become G1
+  ok(bad(run({ tasks: [{ id: 't4', name: 'x', updatedAt: 2000 }] }, 'G4'), 'explicit goal'), 'entry without a goal is refused');
+  ok(bad(run({ tasks: [T('t4', 'G9', { updatedAt: 2000 })] }, 'G4'), 'explicit goal'), 'entry with an invalid goal is refused');
+
+  // milestone completion is Connor's
+  ok(bad(run({ milestones: [M('m4', 'G4', { updatedAt: 2000, completed: true })] }, 'G4'), 'completion is manual'), 'completing a milestone is refused');
+  ok(bad(run({ milestones: [M('m4done', 'G4', { updatedAt: 2000, completed: false })] }, 'G4'), 'completion is manual'), 'un-completing a milestone is refused');
+  ok(bad(run({ milestones: [M('new_ms', 'G4', { updatedAt: 2000, completed: true })] }, 'G4'), 'completion is manual'), 'creating a milestone already completed is refused');
+  ok(bad(run({ milestones: [{ id: 'm4done', updatedAt: 2000, deleted: true }] }, 'G4'), 'cannot be deleted'), 'deleting a completed milestone is refused');
+  ok(run({ milestones: [M('m4done', 'G4', { updatedAt: 2000, completed: true, notes: 'x' })] }, 'G4').ok, 'editing a completed milestone without changing completion passes');
+  ok(run({ milestones: [M('m4', 'G4', { updatedAt: 2000, completed: true })] }, null, true).ok, 'admin may change completion');
+
+  // runes
+  ok(bad(run({ runes: [{ id: 'rune_Fehu', updatedAt: 2000 }] }, 'G4'), 'runes'), 'goal runs may not touch runes');
+  ok(run({ runes: [{ id: 'rune_Fehu', updatedAt: 2000 }] }, null, true).ok, 'admin may touch runes');
+
+  // hygiene
+  ok(bad(run({ tasks: [T('t4', 'G4', { updatedAt: 2000 }), T('t4', 'G4', { updatedAt: 3000 })] }, 'G4'), 'appears twice'), 'duplicate ids are refused');
+  ok(bad(run({ tasks: [{ name: 'x', goal: 'G4', updatedAt: 2000 }] }, 'G4'), 'needs an id'), 'missing id is refused');
+  ok(bad(run({ tasks: [T('t4', 'G4', { updatedAt: undefined })] }, 'G4'), 'updatedAt'), 'missing updatedAt is refused');
+  ok(bad(run({ tasks: [T('t4', 'G4', { updatedAt: null })] }, 'G4'), 'updatedAt'), 'null updatedAt is refused');
+  ok(bad(run({ tasks: [T('t4', 'G4', { updatedAt: 1000 })] }, 'G4'), 'not newer'), 'an updatedAt that would lose the merge is refused');
+  ok(bad(run({ tasks: [{ id: 'nope', updatedAt: 2000, deleted: true }] }, 'G4'), 'does not exist'), 'tombstone for an unknown id is refused');
+
+  // stale-read protection
+  ok(run({ tasks: [T('t4', 'G4', { updatedAt: 2000, baseUpdatedAt: 1000 })] }, 'G4').ok, 'matching baseUpdatedAt passes');
+  ok(bad(run({ tasks: [T('t4', 'G4', { updatedAt: 2000, baseUpdatedAt: 900 })] }, 'G4'), 'changed since you read it'), 'stale baseUpdatedAt is refused');
+  ok(bad(run({ tasks: [T('new1', 'G4', { updatedAt: 2000, baseUpdatedAt: 1000 })] }, 'G4'), 'does not exist'), 'baseUpdatedAt on a new record is refused');
+  const noBase = run({ tasks: [T('t4', 'G4', { updatedAt: 2000 })] }, 'G4');
+  ok(noBase.ok && noBase.warnings.length === 1, 'missing baseUpdatedAt warns but passes');
+  ok(run({ tasks: [T('new1', 'G4', { updatedAt: 2000 })] }, 'G4').warnings.length === 0, 'new records do not warn');
+
+  // all or nothing: one bad entry refuses the whole run
+  const mixed = run({ tasks: [T('t4', 'G4', { updatedAt: 2000 }), T('t1', 'G1', { updatedAt: 2000 })] }, 'G4');
+  ok(!mixed.ok && mixed.violations.length > 0 && mixed.violations.every(v => v.includes('task t1')), 'one bad entry among good ones fails the run and names only the bad one');
+
+  // admin
+  ok(run({ tasks: [T('t1', 'G1', { updatedAt: 2000 }), T('t4', 'G4', { updatedAt: 2000 })] }, null, true).ok, 'admin may touch any goal');
+  ok(bad(run({ tasks: [T('t1', 'G1', { updatedAt: 1000 })] }, null, true), 'not newer'), 'admin still gets the hygiene checks');
+  ok(!run({ tasks: [] }, null, false).ok, 'no goal and no admin is refused');
+  ok(!run({ tasks: [] }, 'G7', false).ok, 'invalid goal is refused');
+  ok(run({}, 'G4').ok, 'empty change set passes');
+
+  // argument parsing
+  ok(parseScopeArgs(['c.json', '--goal', 'G4']).goal === 'G4', 'parses --goal G4');
+  ok(parseScopeArgs(['--goal=G2', 'c.json']).goal === 'G2', 'parses --goal=G2 in any order');
+  ok(parseScopeArgs(['c.json', '--admin']).admin === true, 'parses --admin');
+  ok(parseScopeArgs(['c.json']).error, 'no scope is an error');
+  ok(parseScopeArgs(['c.json', '--goal', 'G5']).error, 'bad goal is an error');
+  ok(parseScopeArgs(['c.json', '--goal', 'G1', '--admin']).error, 'goal plus admin is an error');
+  ok(parseScopeArgs(['--goal', 'G1']).error, 'missing changes file is an error');
+  ok(parseScopeArgs(['c.json', '--goal']).error, '--goal without a value is an error');
+  ok(parseScopeArgs(['c.json', '--wat']).error, 'unknown option is an error');
+
+  // ── end to end: the real CLI against a throwaway git origin ──
+  const hasGit = spawnSync('git', ['--version']).status === 0;
+  if (!hasGit) {
+    console.log('note: git not found, skipping the publish CLI end-to-end tests');
+  } else {
+    const tmp = mkdtempSync(join(tmpdir(), 'forge-e2e-'));
+    const origin = join(tmp, 'origin.git');
+    const work = join(tmp, 'work');
+    const git = (cwd, ...a) => execFileSync('git', ['-c', 'user.email=t@t', '-c', 'user.name=t', ...a], { cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+    mkdirSync(origin); git(origin, 'init', '--bare', '-b', 'main');
+    mkdirSync(work);
+    cpSync(join(root, 'lib'), join(work, 'lib'), { recursive: true });
+    cpSync(join(root, 'tools'), join(work, 'tools'), { recursive: true });
+    const fixture = {
+      version: 1, lastUpdated: '2026-01-01T00:00:00.000Z', updatedBy: 'Forge',
+      tasks: [
+        { id: 'a1', name: 'G1 task', goal: 'G1', status: 'todo', updatedAt: 1000, createdAt: 1000 },
+        { id: 'a4', name: 'G4 task', goal: 'G4', status: 'todo', updatedAt: 1000, createdAt: 1000 },
+      ],
+      milestones: [{ id: 'ms4', name: 'G4 ms', goal: 'G4', completed: false, updatedAt: 1000, createdAt: 1000 }],
+      runes: [],
+    };
+    writeFileSync(join(work, 'forge-sync.json'), JSON.stringify(fixture));
+    git(work, 'init', '-b', 'main'); git(work, 'add', '-A'); git(work, 'commit', '-m', 'fixture');
+    git(work, 'remote', 'add', 'origin', origin); git(work, 'push', 'origin', 'main');
+
+    const publish = (changes, ...flags) => {
+      const f = join(tmp, 'changes.json');
+      writeFileSync(f, JSON.stringify(changes));
+      return spawnSync('node', [join(work, 'tools', 'claude-publish.mjs'), f, ...flags], { encoding: 'utf8' });
+    };
+
+    const good = publish({ tasks: [{ id: 'a4', name: 'G4 task edited', goal: 'G4', status: 'in-progress', updatedAt: 5000, baseUpdatedAt: 1000 }] }, '--goal', 'G4');
+    ok(good.status === 0, 'e2e: own-goal publish succeeds');
+    const out = good.status === 0 ? JSON.parse(good.stdout) : { tasks: [] };
+    ok(out.updatedBy === 'Claude:G4', 'e2e: output is stamped with the goal');
+    ok(out.tasks.find(t => t.id === 'a4')?.name === 'G4 task edited', 'e2e: the edit is in the merged file');
+    ok(out.tasks.find(t => t.id === 'a1')?.name === 'G1 task', 'e2e: other goals pass through untouched');
+    ok(out.tasks.length === 2 && out.milestones.length === 1, 'e2e: nothing was lost');
+
+    const refused = publish({ tasks: [{ id: 'a1', name: 'hijack', goal: 'G1', updatedAt: 5000 }] }, '--goal', 'G4');
+    ok(refused.status === 2, 'e2e: cross-goal publish exits 2');
+    ok(refused.stdout === '', 'e2e: a refusal writes nothing to stdout');
+    ok(refused.stderr.includes('REFUSED') && refused.stderr.includes('belongs to G1'), 'e2e: the refusal says why');
+
+    const adminRun = publish({ tasks: [{ id: 'a1', name: 'repaired', goal: 'G1', updatedAt: 5000 }] }, '--admin');
+    ok(adminRun.status === 0 && JSON.parse(adminRun.stdout).updatedBy === 'Claude:admin', 'e2e: admin publish works and is stamped');
+
+    const noScope = publish({ tasks: [] });
+    ok(noScope.status === 1 && noScope.stdout === '', 'e2e: running without a scope is refused');
+
+    // the phone pushes to origin; the next publish must build on it, not on the old file
+    const phone = JSON.parse(JSON.stringify(fixture));
+    phone.tasks[1].name = 'phone edit'; phone.tasks[1].updatedAt = 3000;
+    writeFileSync(join(work, 'forge-sync.json'), JSON.stringify(phone));
+    git(work, 'commit', '-am', 'phone push'); git(work, 'push', 'origin', 'main');
+    const stale = publish({ tasks: [{ id: 'a4', name: 'built from old read', goal: 'G4', updatedAt: 6000, baseUpdatedAt: 1000 }] }, '--goal', 'G4');
+    ok(stale.status === 2 && stale.stderr.includes('changed since you read it'), 'e2e: a stale read of a record the phone changed is refused');
+    const fresh = publish({ tasks: [{ id: 'a4', name: 'built from new read', goal: 'G4', updatedAt: 6000, baseUpdatedAt: 3000 }] }, '--goal', 'G4');
+    ok(fresh.status === 0 && JSON.parse(fresh.stdout).tasks.find(t => t.id === 'a4').name === 'built from new read', 'e2e: a fresh read publishes');
+  }
 }
 
 console.log(`\n${pass} passed, ${fail} failed`);

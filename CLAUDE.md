@@ -175,8 +175,32 @@ Shape:
 5. To delete: `{ "id": ..., "updatedAt": <now>, "deleted": true }`.
 
 `tools/claude-publish.mjs` does 1–2 mechanically:
-`node tools/claude-publish.mjs my-changes.json > merged-forge-sync.json`
+`node tools/claude-publish.mjs my-changes.json --goal G4 > merged-forge-sync.json`
 where my-changes.json is `{ "tasks": [...], "milestones": [...] }`.
+
+### Goal-scoped publishing (Dec 18, 2026)
+
+Each goal's Claude project publishes for its own goal only; the Productivity
+System Coach project is the admin. Every run must say which:
+`--goal G1|G2|G3|G4` or `--admin`. A run is refused, whole (exit 2, nothing on
+stdout, nothing merged), if any entry:
+- edits, moves or deletes a record belonging to another goal (a record with no
+  goal counts as G1, as normalizeTask does), or omits its own `goal` (a missing
+  goal would silently become G1);
+- changes a milestone's `completed` (manual, decision 3) or deletes a completed one;
+- touches runes (not tied to a goal, so `--admin` only);
+- has no `updatedAt`, or one not newer than the live record (the merge would
+  silently keep the live one), or tombstones an id that does not exist.
+
+Optional per entry: `baseUpdatedAt` = the record's `updatedAt` when you read it.
+If the live value differs, the run is refused (stale read). Without it you get a
+warning. The output is stamped `updatedBy: "Claude:G4"` (or `"Claude:admin"`);
+start the commit message with `[G4]` / `[admin]`.
+
+`--admin` is for repairs from the Coach project, on Connor's word. It skips the
+goal and milestone rules, not the hygiene checks. This is a guard rail, not a
+lock: do not write `forge-sync.json` by hand around it.
+Rules live in `tools/scope-guard.mjs`; tests are section 8 of `npm test`.
 
 ## Web → native migration (not yet executed)
 

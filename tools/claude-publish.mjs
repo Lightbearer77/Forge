@@ -6,15 +6,23 @@
 // forge-sync.json, commit and push. This ordering is what guarantees a publish can
 // never clobber a phone push you haven't seen.
 //
-// Usage: node tools/claude-publish.mjs my-changes.json > merged.json
+// Usage: node tools/claude-publish.mjs my-changes.json --goal G4 > merged.json
+//        node tools/claude-publish.mjs my-changes.json --admin  > merged.json
 //   my-changes.json = { "tasks": [...], "milestones": [...], "runes": [...] }
 //   (entries need id + updatedAt in ms; tombstones = { id, updatedAt, deleted: true })
+//
+// Every run names ONE goal (--goal G1..G4) or --admin. A goal run is refused,
+// whole, if any entry touches another goal's record, omits its goal, completes
+// a milestone, or touches runes (see tools/scope-guard.mjs). --admin is for
+// repairs from the Productivity System Coach project only. Optional per-entry
+// `baseUpdatedAt` (the record's updatedAt when you read it) rejects stale reads.
 
 import { execFileSync } from 'child_process';
 import { mkdtempSync, readFileSync, writeFileSync } from 'fs';
 import { tmpdir } from 'os';
 import { join, dirname } from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
+import { checkScope, parseScopeArgs } from './scope-guard.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const stage = mkdtempSync(join(tmpdir(), 'publish-'));
@@ -27,8 +35,12 @@ for (const name of ['constants', 'model', 'sync', 'selectors']) {
 const { mergeSyncFile, SYNC_FILE_VERSION } =
   await import(pathToFileURL(join(stage, 'sync.mjs')).href);
 
-const changesPath = process.argv[2];
-if (!changesPath) { console.error('Usage: claude-publish.mjs <changes.json>'); process.exit(1); }
+const args = parseScopeArgs(process.argv.slice(2));
+if (args.error) {
+  console.error(`${args.error}\nUsage: claude-publish.mjs <changes.json> (--goal G1|G2|G3|G4 | --admin)`);
+  process.exit(1);
+}
+const { changesPath, goal, admin } = args;
 const changes = JSON.parse(readFileSync(changesPath, 'utf8'));
 
 // Current published state. A failed fetch stops here — never merge into a
@@ -46,6 +58,16 @@ try {
   process.exit(1);
 }
 
+// Scope check against the CURRENT published state, before anything is merged.
+const scope = checkScope({ changes, current, goal, admin });
+for (const w of scope.warnings) console.error(`warning: ${w}`);
+if (!scope.ok) {
+  console.error(`REFUSED (${admin ? 'admin' : goal}): nothing was merged.`);
+  for (const v of scope.violations) console.error(`  - ${v}`);
+  process.exit(2);
+}
+console.error(`Scope: ${admin ? 'admin' : goal} · ${scope.checked} entries checked · ok`);
+
 // Direction: published file = "local", your changes = "incoming".
 // LWW + tombstones + absence-keeps do the rest.
 const merged = mergeSyncFile(
@@ -58,7 +80,7 @@ const merged = mergeSyncFile(
 const out = {
   version: SYNC_FILE_VERSION,
   lastUpdated: new Date().toISOString(),
-  updatedBy: 'Claude',
+  updatedBy: admin ? 'Claude:admin' : `Claude:${goal}`,
   tasks: merged.merged,
   milestones: merged.milestones.merged,
   runes: merged.runes.merged,
