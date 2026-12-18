@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-18T03:04:43.275Z",
-  "updatedBy": "Forge",
+  "lastUpdated": "2026-12-18T03:28:56.765Z",
+  "updatedBy": "Claude",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -13443,6 +13443,32 @@
       "deleted": false,
       "createdAt": 1797450941926,
       "updatedAt": 1797450941926
+    },
+    {
+      "id": "f26_286",
+      "name": "Set up year-round project commentary for the annual report (log format, Forge CLAUDE.md section, G4 pilot)",
+      "notes": "Added Dec 17 (Connor). Idea: every goal project gets Forge access and writes commentary as tasks and milestones are accomplished; the logs are rolled into one year-end report that compares the year against the 5- and 10-year plans. Agreed shape (Coach, Dec 17): (1) commentary goes in an append-only log per goal in the Forge repo (for example reviews/2027-G4.md), not in task notes, so a phone Push cannot overwrite it; each entry carries the task or milestone id, the date, what happened and which 5/10-year plan line it moved. (2) Goal projects edit only their own goal's tasks, through tools/claude-publish.mjs; add one section to the Forge CLAUDE.md for scope and log format. (3) Commentary is written once a month per goal at the EoM, not per task. (4) Pilot on G4 in Alpha 2027, then roll out to G1-G3. To do: draft the log format and the CLAUDE.md section, Connor reviews, then push; attach the repo in the G4 project. Due date chosen by Claude so it is live for Alpha 2027 (change if wrong).",
+      "goal": "G1",
+      "priority": "Mid",
+      "status": "todo",
+      "section": "Planning & Review",
+      "level": 0,
+      "month": "M13",
+      "week": "W53",
+      "startDate": "",
+      "dueDate": "2026-12-30",
+      "parentId": "",
+      "blockedBy": [],
+      "milestone": false,
+      "recurrence": "none",
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 286,
+      "flag": "",
+      "flagDate": "",
+      "deleted": false,
+      "createdAt": 1797564536448,
+      "updatedAt": 1797564536448
     }
   ],
   "milestones": [
