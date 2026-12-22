@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-22T12:25:34.930Z",
-  "updatedBy": "Claude:G2",
+  "lastUpdated": "2026-12-22T15:03:50.259Z",
+  "updatedBy": "Claude:admin",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -11468,10 +11468,10 @@
     {
       "id": "f26_210",
       "name": "Score the Mu inner-circle target: did Andrew join two hangouts without Robbie prompting (Nov 5 - Dec 2)?",
-      "notes": "Target, scored at Dec 2: at least two hangouts in this Greek month that Andrew joins without Robbie prompting him. Ceiling: Andrew starts a message or suggestion himself. Log each hangout and any message he starts as it happens, so this is a read of the log. Not a lever on the gesture (f26_071): the gesture is unconditional. Nov 15 (Connor). | Nov 15 log: Andrew messaged a suggestion to start the blackberry black currant mead (first self-initiated suggestion; the Mu ceiling is provisionally met). One data point: the Feb 25 read (f26_211) needs a pattern. Context: on Nov 11 he was unwell and asked for alone time; Connor replied without pressure. | Moved from 2026-12-02 to 2026-12-21 (Connor, Dec 4 Mu close sweep).",
+      "notes": "Target, scored at Dec 2: at least two hangouts in this Greek month that Andrew joins without Robbie prompting him. Ceiling: Andrew starts a message or suggestion himself. Log each hangout and any message he starts as it happens, so this is a read of the log. Not a lever on the gesture (f26_071): the gesture is unconditional. Nov 15 (Connor). | Nov 15 log: Andrew messaged a suggestion to start the blackberry black currant mead (first self-initiated suggestion; the Mu ceiling is provisionally met). One data point: the Feb 25 read (f26_211) needs a pattern. Context: on Nov 11 he was unwell and asked for alone time; Connor replied without pressure. | Moved from 2026-12-02 to 2026-12-21 (Connor, Dec 4 Mu close sweep). | Scored Dec 22 (Connor): Brosgiving (Nov 21, Mu) and Brosmas (Dec 19, Nu) joined; the two fall in different Greek months. Question answered; closed.",
       "goal": "G2",
       "priority": "High",
-      "status": "todo",
+      "status": "done",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
@@ -11482,14 +11482,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-22",
       "sortOrder": 210,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794776619578,
-      "updatedAt": 1796433134954
+      "updatedAt": 1797951829746
     },
     {
       "id": "f26_211",
@@ -15035,7 +15035,7 @@
     {
       "id": "ms6_01",
       "name": "Inner circle: find a third reliable member alongside Robbie (Andrew first)",
-      "notes": "Rewritten in place Nov 15 (Connor) (was: Tribe at 4-6 members with vetting process started, due Oct 31). Floor: one kind gesture to Andrew, result noted. Target: two hangouts in a Greek month without Robbie prompting. Ceiling: Andrew starts a message or suggestion himself. Real read: Feb 25, 2027 (f26_211). Manual checkpoint; a35 (wife-search vetting criteria, already done) removed from this milestone. | Moved from 2026-12-02 to 2026-12-21 (Connor, Dec 4 Mu close sweep): a dated move, not a silent carry.",
+      "notes": "Rewritten in place Nov 15 (Connor) (was: Tribe at 4-6 members with vetting process started, due Oct 31). Floor: one kind gesture to Andrew, result noted. Target: two hangouts in a Greek month without Robbie prompting. Ceiling: Andrew starts a message or suggestion himself. Real read: Feb 25, 2027 (f26_211). Manual checkpoint; a35 (wife-search vetting criteria, already done) removed from this milestone. | Moved from 2026-12-02 to 2026-12-21 (Connor, Dec 4 Mu close sweep): a dated move, not a silent carry. | Closed Dec 22 on Connor's judgment: the purpose of the test is met. The third seat is still open; the search moves elsewhere.",
       "goal": "G2",
       "month": "M13",
       "dueDate": "2026-12-21",
@@ -15045,12 +15045,12 @@
         "f26_071",
         "f26_210"
       ],
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-22",
       "sortOrder": 0,
       "deleted": false,
       "createdAt": 1784316958081,
-      "updatedAt": 1796433134954
+      "updatedAt": 1797951829746
     },
     {
       "id": "ms11_04",
