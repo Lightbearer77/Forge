@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-22T20:00:38.447Z",
+  "lastUpdated": "2026-12-22T22:04:04.064Z",
   "updatedBy": "Claude:admin",
   "tasks": [
     {
@@ -12782,10 +12782,10 @@
     {
       "id": "f26_260",
       "name": "Write the list of things to handle in person at Mom's",
-      "notes": "Write before leaving (Section F). Carry-in candidates: f26_157 (motion-activated lights), f26_193 (SNAP benefits). [Dec 12] Add: f26_276 (pick up the handgun case at Mom's; needed before the range session f26_241).",
+      "notes": "Write before leaving (Section F). Carry-in candidates: f26_157 (motion-activated lights), f26_193 (SNAP benefits). [Dec 12] Add: f26_276 (pick up the handgun case at Mom's; needed before the range session f26_241). | Marked done Dec 22 (Connor): the list is covered.",
       "goal": "G2",
       "priority": "Low",
-      "status": "todo",
+      "status": "done",
       "section": "Family",
       "level": 0,
       "month": "M13",
@@ -12796,14 +12796,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-22",
       "sortOrder": 260,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1796509216918,
-      "updatedAt": 1797102491564
+      "updatedAt": 1797977043678
     },
     {
       "id": "f26_261",
