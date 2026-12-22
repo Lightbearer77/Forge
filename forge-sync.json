@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-22T22:28:44.415Z",
-  "updatedBy": "Claude:admin",
+  "lastUpdated": "2026-12-22T22:55:01.651Z",
+  "updatedBy": "Forge",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -14167,6 +14167,23 @@
       "updatedAt": 1789088450319
     },
     {
+      "id": "ms13_07",
+      "name": "Third seat filled: someone new reliably shows up, two quarter readings in a row",
+      "notes": "Added Dec 22 (Connor). Undated on purpose: growth gets conditions, not dates. Read at each quarter gate. Manual checkpoint.",
+      "goal": "G2",
+      "month": "",
+      "dueDate": "",
+      "msTag": "MS2027",
+      "msWeek": "",
+      "taskIds": [],
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 0,
+      "deleted": false,
+      "createdAt": 1797961569318,
+      "updatedAt": 1797961569318
+    },
+    {
       "id": "ms3_03",
       "name": "Review & update emergency fund / financial iron plan",
       "notes": "Single-task checkpoint — shares its linked task with the 'fully mapped and funded' milestone; this one covers the review/update pass.",
@@ -15207,25 +15224,6 @@
       "updatedAt": 1797961569318
     },
     {
-      "id": "ms9_02",
-      "name": "Supplementation v1 locked against DNA + lab results",
-      "notes": "Single-task checkpoint — finalize the first supplement stack, informed by DNA results and lab work. | Moved from 2026-12-02 to 2026-12-23 (Connor, Dec 4 Mu close sweep): a dated move, not a silent carry. | Moved from 2026-12-23 to 2027-02-04 (Connor, Dec 22): waits on lab results and the PCP review.",
-      "goal": "G3",
-      "month": "M02",
-      "dueDate": "2027-02-04",
-      "msTag": "MS2027",
-      "msWeek": "MSW05",
-      "taskIds": [
-        "f26_046"
-      ],
-      "completed": false,
-      "completedAt": "",
-      "sortOrder": 0,
-      "deleted": false,
-      "createdAt": 1784393287371,
-      "updatedAt": 1797961569318
-    },
-    {
       "id": "ms12_01",
       "name": "Tribe path: one concrete step taken, either a conversation with the friend group about the foundation or a first contact with a religious community",
       "notes": "Single-task checkpoint — year-end read on whether the tribe enters 2027 as a genuine, formally organized Phase 2 group or still informal. | Moved from 2026-12-02 to 2026-12-22 (Connor, Dec 4 Mu close sweep): a dated move, not a silent carry. | Moved from 2026-12-22 to 2026-12-29 (Connor, Dec 22) with f26_087: a dated move, not a silent carry.",
@@ -15387,6 +15385,25 @@
       "updatedAt": 1794777560922
     },
     {
+      "id": "ms9_02",
+      "name": "Supplementation v1 locked against DNA + lab results",
+      "notes": "Single-task checkpoint — finalize the first supplement stack, informed by DNA results and lab work. | Moved from 2026-12-02 to 2026-12-23 (Connor, Dec 4 Mu close sweep): a dated move, not a silent carry. | Moved from 2026-12-23 to 2027-02-04 (Connor, Dec 22): waits on lab results and the PCP review.",
+      "goal": "G3",
+      "month": "M02",
+      "dueDate": "2027-02-04",
+      "msTag": "MS2027",
+      "msWeek": "MSW05",
+      "taskIds": [
+        "f26_046"
+      ],
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 0,
+      "deleted": false,
+      "createdAt": 1784393287371,
+      "updatedAt": 1797961569318
+    },
+    {
       "id": "ms8_05",
       "name": "Legacy drive recovery resolved — journal recovered OR formally abandoned",
       "notes": "Single-task checkpoint — kill-gate decision to declare the data-recovery effort finished or abandoned, then release the 2TB drive back to the server pool. | Moved from Dec 2, 2026 (Nov 15 (Connor)): server first; journal search backlogged until the server is up. Resolved (recovered or formally abandoned) by the end of Beta 2027 (Feb 25). Tagged MS2027 so it leaves the Mu counts. | Correction Nov 15 (Connor): the 2TB drive can rejoin the server pool once the ddrescue image on the Seagate is confirmed complete and the drive passes SMART; its release is no longer tied to this gate. The journal search runs against the image. | Nov 15 (Connor): the 2TB drive release is now its own Mu task (f26_207); this milestone covers the journal recovery only (end of Beta 2027). | Dec 12 (Connor, linking pass): linked f26_205, f26_256, r08, t_wb0815_hdd_recovery, f26_257 (journal recovery scheduling, the NVMe image keep-or-delete decision, the image carve, HDD recovery, and the image copy move). f26_206 and f26_207 stay out: the 2TB drive release is its own task, per Nov 15. Completion stays manual.",
@@ -15510,26 +15527,6 @@
       "updatedAt": 1797102688681
     },
     {
-      "id": "ms13_04",
-      "name": "Take-home covers the budget by Jun 17, 2027",
-      "notes": "Manual checkpoint (f26_274). Provisional date, six months from the Dec 15 decision; the f26_095 review sets the real one. From $6,218 on Dec 10 the gap is $5,557. See the roadmap doc (claude/Emergency_Fund_Recovery_Roadmap.md) for months-to-floor at each net deposit rate. | [Dec 17] Renamed (Connor) from \"Emergency fund back at the 3-month floor ($11,775)\". The $11,775 floor by Jun 17 target is withdrawn: the plan now requires take-home, overtime included, to cover the budget by Jun 17, 2027, with no floor or 100% date until it does. Floor is now $11,550. Due date unchanged.",
-      "goal": "G4",
-      "month": "M06",
-      "dueDate": "2027-06-17",
-      "msTag": "MS2027",
-      "msWeek": "MSW24",
-      "taskIds": [
-        "f26_273",
-        "f26_274"
-      ],
-      "completed": false,
-      "completedAt": "",
-      "sortOrder": 6,
-      "deleted": false,
-      "createdAt": 1796905965299,
-      "updatedAt": 1797541192461
-    },
-    {
       "id": "ms6_08",
       "name": "Third seat: search running (BFF profile up, Lagoon conversations started)",
       "notes": "Added Dec 22 (Connor). Inputs only, things Connor controls. Read at the Q2 gate.",
@@ -15552,21 +15549,24 @@
       "updatedAt": 1797962281369
     },
     {
-      "id": "ms13_07",
-      "name": "Third seat filled: someone new reliably shows up, two quarter readings in a row",
-      "notes": "Added Dec 22 (Connor). Undated on purpose: growth gets conditions, not dates. Read at each quarter gate. Manual checkpoint.",
-      "goal": "G2",
-      "month": "",
-      "dueDate": "",
+      "id": "ms13_04",
+      "name": "Take-home covers the budget by Jun 17, 2027",
+      "notes": "Manual checkpoint (f26_274). Provisional date, six months from the Dec 15 decision; the f26_095 review sets the real one. From $6,218 on Dec 10 the gap is $5,557. See the roadmap doc (claude/Emergency_Fund_Recovery_Roadmap.md) for months-to-floor at each net deposit rate. | [Dec 17] Renamed (Connor) from \"Emergency fund back at the 3-month floor ($11,775)\". The $11,775 floor by Jun 17 target is withdrawn: the plan now requires take-home, overtime included, to cover the budget by Jun 17, 2027, with no floor or 100% date until it does. Floor is now $11,550. Due date unchanged.",
+      "goal": "G4",
+      "month": "M06",
+      "dueDate": "2027-06-17",
       "msTag": "MS2027",
-      "msWeek": "",
-      "taskIds": [],
+      "msWeek": "MSW24",
+      "taskIds": [
+        "f26_273",
+        "f26_274"
+      ],
       "completed": false,
       "completedAt": "",
-      "sortOrder": 0,
+      "sortOrder": 6,
       "deleted": false,
-      "createdAt": 1797961569318,
-      "updatedAt": 1797961569318
+      "createdAt": 1796905965299,
+      "updatedAt": 1797541192461
     }
   ],
   "runes": [
