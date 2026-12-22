@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-22T23:11:47.306Z",
+  "lastUpdated": "2026-12-22T23:15:40.412Z",
   "updatedBy": "Claude:admin",
   "tasks": [
     {
@@ -13551,10 +13551,10 @@
     {
       "id": "f26_289",
       "name": "Decide which group the Phase 2 quorum is (inner circle or Asatru group) and name what the faith-path question must settle",
-      "notes": "Added Dec 19 (Connor + Claude). 'Unanimous signatures' needs a defined set of people. Since Lambda 10 the Forge treats Robbie and Andrew as friends and inner circle and the Asatru group (Members 1-3) as the tribe. Decide which one the quorum is. Also write down exactly what the faith-path decision has to settle before the oath moves (the oath tasks b26, f26_024, f26_078 are on hold for it). Natural slot: the Dec 28 annual review (f26_094).",
+      "notes": "Added Dec 19 (Connor + Claude). 'Unanimous signatures' needs a defined set of people. Since Lambda 10 the Forge treats Robbie and Andrew as friends and inner circle and the Asatru group (Members 1-3) as the tribe. Decide which one the quorum is. Also write down exactly what the faith-path decision has to settle before the oath moves (the oath tasks b26, f26_024, f26_078 are on hold for it). Natural slot: the Dec 28 annual review (f26_094). | Decided Dec 22 (Connor): the Phase 2 quorum is the inner circle. Still open: what the faith-path question must settle.",
       "goal": "G2",
       "priority": "High",
-      "status": "todo",
+      "status": "in-progress",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
@@ -13572,7 +13572,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1797744049239,
-      "updatedAt": 1797744049239
+      "updatedAt": 1797981340009
     },
     {
       "id": "f26_290",
