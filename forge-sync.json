@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-22T22:22:30.447Z",
+  "lastUpdated": "2026-12-22T22:24:33.655Z",
   "updatedBy": "Claude:admin",
   "tasks": [
     {
@@ -3410,14 +3410,14 @@
     },
     {
       "id": "c01",
-      "name": "Review protective order and gather proof it no longer applies — send to friend",
-      "notes": "Not an enforcement task. Confirm current status, compile documentation, share with contact for reference. | Moved from 11-20 to 12-01 (Connor, Nov 29 milestone review): it did not happen. | Moved from 2026-12-01 to 2026-12-10 (Connor, Dec 4 Mu close sweep). | Moved from 2026-12-10 to 2026-12-23 (Connor, Dec 11, overdue triage): held; still to be finished before the end of the year (date chosen by Claude, change if wrong).",
+      "name": "Gather the protective order info and request the court copy",
+      "notes": "Not an enforcement task. Confirm current status, compile documentation, share with contact for reference. | Moved from 11-20 to 12-01 (Connor, Nov 29 milestone review): it did not happen. | Moved from 2026-12-01 to 2026-12-10 (Connor, Dec 4 Mu close sweep). | Moved from 2026-12-10 to 2026-12-23 (Connor, Dec 11, overdue triage): held; still to be finished before the end of the year (date chosen by Claude, change if wrong). | Dec 22 (Connor): this task is the gathering; sending is f26_297.",
       "goal": "G2",
       "priority": "High",
       "status": "in-progress",
       "section": "Financial & Legal",
       "level": 2,
-      "month": "M13",
+      "month": "Nu",
       "week": "W52",
       "startDate": "",
       "dueDate": "2026-12-23",
@@ -3432,7 +3432,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958080,
-      "updatedAt": 1797042746080
+      "updatedAt": 1797978273280
     },
     {
       "id": "c02",
@@ -13759,6 +13759,34 @@
       "deleted": false,
       "createdAt": 1797962281369,
       "updatedAt": 1797962281369
+    },
+    {
+      "id": "f26_297",
+      "name": "Send the protective order proof to friend",
+      "notes": "Split from c01 Dec 22 (Connor): gather Dec 23, send by Dec 30.",
+      "goal": "G2",
+      "priority": "High",
+      "status": "todo",
+      "section": "Financial & Legal",
+      "level": 2,
+      "month": "Nu",
+      "week": "W53",
+      "startDate": "",
+      "dueDate": "2026-12-30",
+      "parentId": "",
+      "blockedBy": [
+        "c01"
+      ],
+      "milestone": false,
+      "recurrence": "none",
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 297,
+      "flag": "",
+      "flagDate": "",
+      "deleted": false,
+      "createdAt": 1797978273280,
+      "updatedAt": 1797978273280
     }
   ],
   "milestones": [
@@ -15237,14 +15265,15 @@
       "msTag": "MS13",
       "msWeek": "MSW53",
       "taskIds": [
-        "c01"
+        "c01",
+        "f26_297"
       ],
       "completed": false,
       "completedAt": "",
       "sortOrder": 0,
       "deleted": false,
       "createdAt": 1784316958081,
-      "updatedAt": 1797042746081
+      "updatedAt": 1797978273280
     },
     {
       "id": "ms13_03",
