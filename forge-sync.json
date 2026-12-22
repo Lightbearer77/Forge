@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-22T22:27:07.380Z",
+  "lastUpdated": "2026-12-22T22:28:16.158Z",
   "updatedBy": "Claude:admin",
   "tasks": [
     {
@@ -4374,16 +4374,16 @@
     {
       "id": "v01",
       "name": "Install OS — Devuan",
-      "notes": "First step of the home server build: install a headless Linux server OS on the newly-assembled hardware (Ryzen 9 7900X / TUF X870), before network, SSH, or storage configuration begins. | Dec 5 (Connor, handoff): imaging gate closed; cleared to reformat the NVMe and start the build. Reformatting is the first step of this install. Before wiping: check the target against the drive identifiers in the record file, and (suggested) unplug Tardis and the USB stick for the install. Cleared the stale 2026-06-08 date; undated until the install date is set.",
+      "notes": "First step of the home server build: install a headless Linux server OS on the newly-assembled hardware (Ryzen 9 7900X / TUF X870), before network, SSH, or storage configuration begins. | Dec 5 (Connor, handoff): imaging gate closed; cleared to reformat the NVMe and start the build. Reformatting is the first step of this install. Before wiping: check the target against the drive identifiers in the record file, and (suggested) unplug Tardis and the USB stick for the install. Cleared the stale 2026-06-08 date; undated until the install date is set. | Dated Jan 9 (Connor, Dec 22).",
       "goal": "G1",
       "priority": "High",
       "status": "todo",
       "section": "Home Server",
       "level": 1,
-      "month": "",
-      "week": "",
+      "month": "M01",
+      "week": "W01",
       "startDate": "",
-      "dueDate": "",
+      "dueDate": "2027-01-09",
       "parentId": "",
       "blockedBy": [
         "f26_204"
@@ -4397,7 +4397,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784393287371,
-      "updatedAt": 1796496690986
+      "updatedAt": 1797978495726
     },
     {
       "id": "v02",
