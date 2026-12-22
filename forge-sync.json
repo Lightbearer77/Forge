@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-22T22:24:39.917Z",
+  "lastUpdated": "2026-12-22T22:27:07.380Z",
   "updatedBy": "Claude:admin",
   "tasks": [
     {
@@ -5396,16 +5396,16 @@
     {
       "id": "r08",
       "name": "NVMe image carve (journal): attempt once or write off; TRIM likely already decided this",
-      "notes": "One attempt at recovering the journal from the Seagate image of the NVMe (f26_204); TRIM likely already destroyed the data, so this may just confirm it's unrecoverable. Backlogged Nov 15 (Connor): carve after the server is up; scheduled at f26_205. Was: attempt recovery on the old Qubes boot NVMe (due 08-24). | Dec 5 (Connor, handoff): image is ready and verified. Search the image only, never a drive. The old home volume is encrypted: unlock it from the image read-only with its passphrase and search the unlocked volume, because carving the locked area finds only ciphertext.",
+      "notes": "One attempt at recovering the journal from the Seagate image of the NVMe (f26_204); TRIM likely already destroyed the data, so this may just confirm it's unrecoverable. Backlogged Nov 15 (Connor): carve after the server is up; scheduled at f26_205. Was: attempt recovery on the old Qubes boot NVMe (due 08-24). | Dec 5 (Connor, handoff): image is ready and verified. Search the image only, never a drive. The old home volume is encrypted: unlock it from the image read-only with its passphrase and search the unlocked volume, because carving the locked area finds only ciphertext. | Dated Jan 23 (Connor, Dec 22): search the drive image and make the one carve attempt. Needs a Linux machine holding the image.",
       "goal": "G1",
       "priority": "Low",
-      "status": "backlog",
+      "status": "todo",
       "section": "Home Server",
       "level": 0,
-      "month": "",
-      "week": "",
+      "month": "M01",
+      "week": "W03",
       "startDate": "",
-      "dueDate": "",
+      "dueDate": "2027-01-23",
       "parentId": "",
       "blockedBy": [
         "f26_204"
@@ -5419,7 +5419,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1785859437942,
-      "updatedAt": 1796496690986
+      "updatedAt": 1797978426900
     },
     {
       "id": "t_1787781509736_o82wu4",
@@ -11332,10 +11332,10 @@
     {
       "id": "f26_205",
       "name": "Schedule the 2027 journal recovery: set the search tasks and dates so ms8_05 lands by end of Beta (Feb 25, 2027)",
-      "notes": "Decided Nov 15 (Connor): server first; the journal search is backlogged until the server is up, then resolved (recovered or formally abandoned) by the end of Beta 2027. Starting points: PhotoRec carve of the 2TB drive's image (r04) and the carve of the NVMe image on the Seagate (r08). Blocked on the verified NVMe image (f26_204). Dated Dec 16 (Trajectory Read day, f26_099); Connor can move it within Nu. | Update Nov 15 (Connor): the 2TB HDD recovery (r04-r06) is back in Mu, so this task now schedules what is left: the NVMe image carve (r08) and the final gate (r07). | Moved from 2026-12-16 to 2026-12-22 (Connor, Dec 13, next-week load review).",
+      "notes": "Decided Nov 15 (Connor): server first; the journal search is backlogged until the server is up, then resolved (recovered or formally abandoned) by the end of Beta 2027. Starting points: PhotoRec carve of the 2TB drive's image (r04) and the carve of the NVMe image on the Seagate (r08). Blocked on the verified NVMe image (f26_204). Dated Dec 16 (Trajectory Read day, f26_099); Connor can move it within Nu. | Update Nov 15 (Connor): the 2TB HDD recovery (r04-r06) is back in Mu, so this task now schedules what is left: the NVMe image carve (r08) and the final gate (r07). | Moved from 2026-12-16 to 2026-12-22 (Connor, Dec 13, next-week load review). | Done Dec 22 (Connor): search Jan 23 (r08), sort Feb 6 (f26_298), gate Feb 25 (r07).",
       "goal": "G1",
       "priority": "Mid",
-      "status": "todo",
+      "status": "done",
       "section": "Planning & Review",
       "level": 0,
       "month": "M13",
@@ -11348,14 +11348,14 @@
       ],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-22",
       "sortOrder": 205,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794770813103,
-      "updatedAt": 1797192560463
+      "updatedAt": 1797978426900
     },
     {
       "id": "f26_206",
@@ -13787,6 +13787,34 @@
       "deleted": false,
       "createdAt": 1797978273280,
       "updatedAt": 1797978279634
+    },
+    {
+      "id": "f26_298",
+      "name": "Sort what the drive image search turned up (4 hours at most)",
+      "notes": "Added Dec 22 (Connor). Feeds the Feb 25 final gate (r07).",
+      "goal": "G1",
+      "priority": "Low",
+      "status": "todo",
+      "section": "Home Server",
+      "level": 0,
+      "month": "M02",
+      "week": "W05",
+      "startDate": "",
+      "dueDate": "2027-02-06",
+      "parentId": "",
+      "blockedBy": [
+        "r08"
+      ],
+      "milestone": false,
+      "recurrence": "none",
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 298,
+      "flag": "",
+      "flagDate": "",
+      "deleted": false,
+      "createdAt": 1797978426900,
+      "updatedAt": 1797978426900
     }
   ],
   "milestones": [
@@ -15373,14 +15401,15 @@
         "f26_256",
         "r08",
         "t_wb0815_hdd_recovery",
-        "f26_257"
+        "f26_257",
+        "f26_298"
       ],
       "completed": false,
       "completedAt": "",
       "sortOrder": 0,
       "deleted": false,
       "createdAt": 1785859437942,
-      "updatedAt": 1797102688679
+      "updatedAt": 1797978426900
     },
     {
       "id": "ms13_02",
