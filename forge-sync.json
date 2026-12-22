@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-22T17:58:01.935Z",
+  "lastUpdated": "2026-12-22T20:00:38.447Z",
   "updatedBy": "Claude:admin",
   "tasks": [
     {
@@ -13891,7 +13891,7 @@
     {
       "id": "ms11_02",
       "name": "Body composition scan #3 — opportunistic, take the first available slot",
-      "notes": "Single-task checkpoint — third body-composition scan, taken just before the year-end gate review.",
+      "notes": "Single-task checkpoint — third body-composition scan, taken just before the year-end gate review. | Marked complete Dec 22 (Connor): scan #3 task f26_082 done Dec 16.",
       "goal": "G3",
       "month": "",
       "dueDate": "",
@@ -13900,12 +13900,12 @@
       "taskIds": [
         "f26_082"
       ],
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-22",
       "sortOrder": 0,
       "deleted": false,
       "createdAt": 1784393287371,
-      "updatedAt": 1793903772078
+      "updatedAt": 1797969638011
     },
     {
       "id": "ms2027_01",
@@ -13946,11 +13946,11 @@
     {
       "id": "ms10_05",
       "name": "Microsoft associate cert exam booked with a firm date (or passed)",
-      "notes": "Single-task checkpoint — closes the gap between 'exam scheduled' (f26_023's claim) and reality; a real date on the calendar, or the exam already passed.",
+      "notes": "Single-task checkpoint — closes the gap between 'exam scheduled' (f26_023's claim) and reality; a real date on the calendar, or the exam already passed. | Moved from 2027 to 2028 (Connor, Dec 22), with the exam (f26_055).",
       "goal": "G4",
       "month": "",
       "dueDate": "",
-      "msTag": "MS2027",
+      "msTag": "MS2028",
       "msWeek": "",
       "taskIds": [
         "f26_055"
@@ -13960,7 +13960,7 @@
       "sortOrder": 0,
       "deleted": false,
       "createdAt": 1789088446283,
-      "updatedAt": 1793903772078
+      "updatedAt": 1797969638011
     },
     {
       "id": "ms_lounge_seating",
@@ -15249,7 +15249,7 @@
     {
       "id": "ms13_03",
       "name": "Emergency fund recovery plan live (card visible, plan reset, payroll re-routed)",
-      "notes": "Manual checkpoint (f26_272). The December part of the recovery roadmap (claude/Emergency_Fund_Recovery_Roadmap.md): see the card, test for debt carry, decide the new pace at f26_095, re-route payroll. Runs alongside ms5_06, whose $6,500 floor the Dec 10 balance of $6,218 already misses.",
+      "notes": "Manual checkpoint (f26_272). The December part of the recovery roadmap (claude/Emergency_Fund_Recovery_Roadmap.md): see the card, test for debt carry, decide the new pace at f26_095, re-route payroll. Runs alongside ms5_06, whose $6,500 floor the Dec 10 balance of $6,218 already misses. | Marked complete Dec 22 (Connor): all seven linked tasks done.",
       "goal": "G4",
       "month": "M13",
       "dueDate": "2026-12-30",
@@ -15264,12 +15264,12 @@
         "f26_271",
         "f26_272"
       ],
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-22",
       "sortOrder": 5,
       "deleted": false,
       "createdAt": 1796905965299,
-      "updatedAt": 1796905965299
+      "updatedAt": 1797969638011
     },
     {
       "id": "ms13_01",
