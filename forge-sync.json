@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-22T12:08:22.974Z",
-  "updatedBy": "Forge",
+  "lastUpdated": "2026-12-22T12:10:00.523Z",
+  "updatedBy": "Claude:G2",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -3331,16 +3331,16 @@
     {
       "id": "b24",
       "name": "Begin consistent in-person settings and approach practice — minimum 2/week (Thu night to Sun afternoon)",
-      "notes": "Rewritten in place Nov 15 (Connor) (viability flag cleared: the task is kept and rescoped, not retired). Standing habit: at least two in-person settings per week where eligible women are present, inside Thursday night to Sunday afternoon (work schedule), independent of dating apps. First setting: f26_208 (Nov 21). No-gear options (Connor has no cold-weather hiking gear): Game Night Games open gaming (Fri/Sat, check hours); WMC indoor socials (wasatchmountainclub.org/socializing); DF Dance Studio Havana on State, 2nd and 4th Fridays (Nov 27) `⟂ fork`, since mixed partner dancing does not fit the Orthodox branch. Orthodox-branch venues cluster on Shabbat and depend on how Shabbat is kept `⟂ fork`. Log every conversation with a new woman as a social rep in the same Rep:: log as the aMCC season (avoided reps recorded as well as taken ones). Measures are on f26_081. | Moved from 2026-12-02 to 2026-12-12 (Connor, Dec 4 Mu close sweep).\n[Dec 5] Saturday daytime settings stay open until the synagogue visit (f26_181, Jan 9, 2027); revisit at the f26_255 check-in (Connor). | Moved from 2026-12-12 to 2026-12-20 (Connor, Dec 13, next-week load review).",
+      "notes": "Rewritten in place Nov 15 (Connor) (viability flag cleared: the task is kept and rescoped, not retired). Standing habit: at least two in-person settings per week where eligible women are present, inside Thursday night to Sunday afternoon (work schedule), independent of dating apps. First setting: f26_208 (Nov 21). No-gear options (Connor has no cold-weather hiking gear): Game Night Games open gaming (Fri/Sat, check hours); WMC indoor socials (wasatchmountainclub.org/socializing); DF Dance Studio Havana on State, 2nd and 4th Fridays (Nov 27) `⟂ fork`, since mixed partner dancing does not fit the Orthodox branch. Orthodox-branch venues cluster on Shabbat and depend on how Shabbat is kept `⟂ fork`. Log every conversation with a new woman as a social rep in the same Rep:: log as the aMCC season (avoided reps recorded as well as taken ones). Measures are on f26_081. | Moved from 2026-12-02 to 2026-12-12 (Connor, Dec 4 Mu close sweep).\n[Dec 5] Saturday daytime settings stay open until the synagogue visit (f26_181, Jan 9, 2027); revisit at the f26_255 check-in (Connor). | Moved from 2026-12-12 to 2026-12-20 (Connor, Dec 13, next-week load review). | Moved from 2026-12-20 to 2026-12-27 (Connor, Dec 22: keep Forge tasks off event days, Nu 17): Date chosen by Claude Dec 22.",
       "goal": "G2",
       "priority": "High",
       "status": "todo",
       "section": "Longhouse & Tribe",
       "level": 3,
       "month": "M13",
-      "week": "W51",
+      "week": "W52",
       "startDate": "2026-11-21",
-      "dueDate": "2026-12-20",
+      "dueDate": "2026-12-27",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -3352,7 +3352,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784316958080,
-      "updatedAt": 1797192560463
+      "updatedAt": 1797941400043
     },
     {
       "id": "b25",
@@ -8612,16 +8612,16 @@
     {
       "id": "f26_087",
       "name": "Tribe path: one concrete step taken — a conversation with the friend group about the foundation, or a first contact with a religious community",
-      "notes": "Year-end check: is the tribe entering 2027 as a genuine, formally organized Phase 2 group, or still informal?\n[Nov 5] Rewritten to match ms12_01; oath is postponed pending development among the friend group. | Nov 29 (Connor, milestone review): the decision on this step gets worked through together on Tue Dec 1; date stays Dec 2. | Moved from 2026-12-02 to 2026-12-22 (Connor, Dec 4 Mu close sweep).",
+      "notes": "Year-end check: is the tribe entering 2027 as a genuine, formally organized Phase 2 group, or still informal?\n[Nov 5] Rewritten to match ms12_01; oath is postponed pending development among the friend group. | Nov 29 (Connor, milestone review): the decision on this step gets worked through together on Tue Dec 1; date stays Dec 2. | Moved from 2026-12-02 to 2026-12-22 (Connor, Dec 4 Mu close sweep). | Moved from 2026-12-22 to 2026-12-29 (Connor, Dec 22: keep Forge tasks off event days, Nu 17): Date chosen by Claude Dec 22.",
       "goal": "G2",
       "priority": "High",
       "status": "in-progress",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
-      "week": "W52",
+      "week": "W53",
       "startDate": "",
-      "dueDate": "2026-12-22",
+      "dueDate": "2026-12-29",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -8633,7 +8633,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1796433134954
+      "updatedAt": 1797941400043
     },
     {
       "id": "f26_088",
@@ -8956,16 +8956,16 @@
     {
       "id": "f26_100",
       "name": "Runestone consecration — 2026 beads earned, bracelet consecrated",
-      "notes": "inaugural ceremony | Moved from 2026-12-19 to 2026-12-21 (Connor, Dec 13, next-week load review).",
+      "notes": "inaugural ceremony | Moved from 2026-12-19 to 2026-12-21 (Connor, Dec 13, next-week load review). | Moved from 2026-12-21 to 2026-12-29 (Connor, Dec 22: keep Forge tasks off event days, Nu 17): Date chosen by Claude Dec 22.",
       "goal": "G2",
       "priority": "High",
       "status": "backlog",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
-      "week": "W52",
+      "week": "W53",
       "startDate": "",
-      "dueDate": "2026-12-21",
+      "dueDate": "2026-12-29",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -8977,21 +8977,21 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1797192560463
+      "updatedAt": 1797941400043
     },
     {
       "id": "f26_101",
       "name": "2027 rune assignment — adopt-first sort, then Gap Read on net-new clusters",
-      "notes": "G2_Runestone_2026_Assignments.md capsule opens here",
+      "notes": "G2_Runestone_2026_Assignments.md capsule opens here | Moved from 2026-12-20 to 2026-12-29 (Connor, Dec 22: keep Forge tasks off event days, Nu 17): Date chosen by Claude Dec 22.",
       "goal": "G2",
       "priority": "High",
       "status": "backlog",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
-      "week": "W51",
+      "week": "W53",
       "startDate": "",
-      "dueDate": "2026-12-20",
+      "dueDate": "2026-12-29",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -9003,7 +9003,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1784582884128
+      "updatedAt": 1797941400043
     },
     {
       "id": "f26_102",
@@ -13525,16 +13525,16 @@
     {
       "id": "f26_288",
       "name": "One-on-one with Robbie: what would he want made formal, and what would it ask of him?",
-      "notes": "Added Dec 19 (Connor + Claude). Do this before anything involves Andrew. Goal is evidence for the structure-wanting test (item 3 of the f26_033 definition): ask, listen, log his words. Not a pitch of the Charter. This is also a candidate for the concrete step in f26_087 / ms12_01; Connor marks those done, not Claude.",
+      "notes": "Added Dec 19 (Connor + Claude). Do this before anything involves Andrew. Goal is evidence for the structure-wanting test (item 3 of the f26_033 definition): ask, listen, log his words. Not a pitch of the Charter. This is also a candidate for the concrete step in f26_087 / ms12_01; Connor marks those done, not Claude. | Moved from 2026-12-22 to 2026-12-28 (Connor, Dec 22: keep Forge tasks off event days, Nu 17): Date chosen by Claude Dec 22.",
       "goal": "G2",
       "priority": "High",
       "status": "todo",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
-      "week": "W52",
+      "week": "W53",
       "startDate": "",
-      "dueDate": "2026-12-22",
+      "dueDate": "2026-12-28",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -13546,7 +13546,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1797744049239,
-      "updatedAt": 1797744049239
+      "updatedAt": 1797941400043
     },
     {
       "id": "f26_289",
@@ -15075,12 +15075,12 @@
     {
       "id": "ms12_01",
       "name": "Tribe path: one concrete step taken, either a conversation with the friend group about the foundation or a first contact with a religious community",
-      "notes": "Single-task checkpoint — year-end read on whether the tribe enters 2027 as a genuine, formally organized Phase 2 group or still informal. | Moved from 2026-12-02 to 2026-12-22 (Connor, Dec 4 Mu close sweep): a dated move, not a silent carry.",
+      "notes": "Single-task checkpoint — year-end read on whether the tribe enters 2027 as a genuine, formally organized Phase 2 group or still informal. | Moved from 2026-12-02 to 2026-12-22 (Connor, Dec 4 Mu close sweep): a dated move, not a silent carry. | Moved from 2026-12-22 to 2026-12-29 (Connor, Dec 22) with f26_087: a dated move, not a silent carry.",
       "goal": "G2",
       "month": "M13",
-      "dueDate": "2026-12-22",
+      "dueDate": "2026-12-29",
       "msTag": "MS13",
-      "msWeek": "MSW52",
+      "msWeek": "MSW53",
       "taskIds": [
         "f26_087"
       ],
@@ -15089,7 +15089,7 @@
       "sortOrder": 0,
       "deleted": false,
       "createdAt": 1784393287371,
-      "updatedAt": 1796433134954
+      "updatedAt": 1797941400043
     },
     {
       "id": "ms9_02",
