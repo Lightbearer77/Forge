@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-22T12:13:57.538Z",
-  "updatedBy": "Forge",
+  "lastUpdated": "2026-12-22T12:25:32.168Z",
+  "updatedBy": "Claude:G4",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -6969,15 +6969,15 @@
     },
     {
       "id": "f26_023",
-      "name": "Microsoft associate cert (AZ-104/SC-200/DP-203) — study underway, exam scheduled",
-      "notes": "Track progress on the AZ-104/SC-200/DP-203 certification study, with exam scheduling underway.",
+      "name": "Microsoft associate cert (AZ-104 or SC-200): study, moved to 2028",
+      "notes": "Track progress on the AZ-104/SC-200/DP-203 certification study, with exam scheduling underway. | [Dec 22] Rewritten in place (Connor): the associate-level cert moved to 2028 (decided Dec 12 and 17); 2027 is for finding and testing a way to reach the training and exam. DP-203 dropped from the title because Microsoft retired it in 2025. Flag cleared.",
       "goal": "G4",
       "priority": "High",
       "status": "backlog",
       "section": "Career & Credentials",
       "level": 0,
-      "month": "M08",
-      "week": "W32",
+      "month": "",
+      "week": "",
       "startDate": "",
       "dueDate": "",
       "parentId": "",
@@ -6987,11 +6987,11 @@
       "completed": false,
       "completedAt": "",
       "sortOrder": 23,
-      "flag": "needs-rewrite",
-      "flagDate": "2026-11-05",
+      "flag": "",
+      "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1793896334333
+      "updatedAt": 1797942331481
     },
     {
       "id": "f26_024",
@@ -7803,8 +7803,8 @@
     },
     {
       "id": "f26_055",
-      "name": "Book Microsoft associate cert exam (AZ-104/SC-200/DP-203)",
-      "notes": "Not yet scheduled — study underway per f26_023, but no exam date is booked. Book a firm date; renamed from 'PASSED (or rescheduled)' which assumed a booking that doesn't exist. | Carried from Kappa (was due 2026-09-30). | Moved from 10-26 (W44 closeout triage). | On hold (Connor, Nov 2; was 11-06). Revisit at the Mu EoM. | Nov 15 (Connor): no due date until the at-home exam route is settled (HR check f26_217, then the system test f26_180). Stays undated; if the home route fails, rewrite this task with a different route.",
+      "name": "Book the Microsoft associate cert exam (AZ-104 or SC-200): 2028, once a way into training and the exam is tested",
+      "notes": "Not yet scheduled — study underway per f26_023, but no exam date is booked. Book a firm date; renamed from 'PASSED (or rescheduled)' which assumed a booking that doesn't exist. | Carried from Kappa (was due 2026-09-30). | Moved from 10-26 (W44 closeout triage). | On hold (Connor, Nov 2; was 11-06). Revisit at the Mu EoM. | Nov 15 (Connor): no due date until the at-home exam route is settled (HR check f26_217, then the system test f26_180). Stays undated; if the home route fails, rewrite this task with a different route. | [Dec 22] Rewritten in place (Connor): the associate-level cert moved to 2028 (decided Dec 12 and 17); 2027 is for finding and testing a way to reach the training and exam. DP-203 dropped from the title because Microsoft retired it in 2025. Flag cleared.",
       "goal": "G4",
       "priority": "High",
       "status": "backlog",
@@ -7821,11 +7821,11 @@
       "completed": false,
       "completedAt": "",
       "sortOrder": 55,
-      "flag": "needs-rewrite",
-      "flagDate": "2026-11-05",
+      "flag": "",
+      "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1794779832457
+      "updatedAt": 1797942331481
     },
     {
       "id": "f26_056",
