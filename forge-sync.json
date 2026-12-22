@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-22T12:10:00.523Z",
-  "updatedBy": "Claude:G2",
+  "lastUpdated": "2026-12-22T12:10:16.439Z",
+  "updatedBy": "Claude:G4",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -8531,8 +8531,8 @@
     },
     {
       "id": "f26_084",
-      "name": "Emergency fund (Varo + Axos) held above $6,500 and ending 2026 at about $8,000 — G4 plan",
-      "notes": "Confirmation checkpoint that the emergency fund actually reached the $17,662 (75%) target by the deadline.\n[Nov 5] Rewritten in place: the 75% ($17,662) target is out of reach and replaced by the G4 plan target. Milestone ms5_06.\n[Nov 15] Target reset (Connor, after the f26_216 diagnosis): floor $6,500, ending 2026 at about $8,000. The fund is being used as the cash source for rent and card payments ($7,550 moved to Zions Oct 7 to Nov 10), so the old $8,000/$9,000 gate was out of reach even with zero withdrawals (about $7,200 on Dec 1, $8,750 on Dec 31 at $500 biweekly).",
+      "name": "Emergency fund (Varo + Axos) held above $6,500 and ending 2026 at about $7,200 — G4 plan",
+      "notes": "Confirmation checkpoint that the emergency fund actually reached the $17,662 (75%) target by the deadline.\n[Nov 5] Rewritten in place: the 75% ($17,662) target is out of reach and replaced by the G4 plan target. Milestone ms5_06.\n[Nov 15] Target reset (Connor, after the f26_216 diagnosis): floor $6,500, ending 2026 at about $8,000. The fund is being used as the cash source for rent and card payments ($7,550 moved to Zions Oct 7 to Nov 10), so the old $8,000/$9,000 gate was out of reach even with zero withdrawals (about $7,200 on Dec 1, $8,750 on Dec 31 at $500 biweekly).\n[Dec 22] Year-end figure reset to about $7,200 (Connor): the ratified Dec 15 reserve plan keeps the fund on payroll deposits only, so $6,717.94 on Dec 21 plus the $500 Varo deposit on Dec 31 lands near $7,200.",
       "goal": "G4",
       "priority": "High",
       "status": "backlog",
@@ -8553,7 +8553,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1794783569238
+      "updatedAt": 1797941416031
     },
     {
       "id": "f26_085",
@@ -15112,8 +15112,8 @@
     },
     {
       "id": "ms5_06",
-      "name": "Emergency fund (Varo + Axos) held above $6,500 and ending 2026 at about $8,000 — G4 plan",
-      "notes": "Manual checkpoint — track via banking review. No discrete task.\n[Nov 15] Target reset to above $6,500 / about $8,000 (see f26_084).",
+      "name": "Emergency fund (Varo + Axos) held above $6,500 and ending 2026 at about $7,200 — G4 plan",
+      "notes": "Manual checkpoint — track via banking review. No discrete task.\n[Nov 15] Target reset to above $6,500 / about $8,000 (see f26_084).\n[Dec 22] Year-end figure reset to about $7,200 (Connor): the ratified Dec 15 reserve plan keeps the fund on payroll deposits only, so $6,717.94 on Dec 21 plus the $500 Varo deposit on Dec 31 lands near $7,200.",
       "goal": "G4",
       "month": "M13",
       "dueDate": "2026-12-30",
@@ -15127,7 +15127,7 @@
       "sortOrder": 0,
       "deleted": false,
       "createdAt": 1784316958081,
-      "updatedAt": 1794783569238
+      "updatedAt": 1797941416031
     },
     {
       "id": "ms5_13",
