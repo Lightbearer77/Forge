@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-22T15:03:50.259Z",
+  "lastUpdated": "2026-12-22T17:46:09.688Z",
   "updatedBy": "Claude:admin",
   "tasks": [
     {
@@ -7570,16 +7570,16 @@
     {
       "id": "f26_046",
       "name": "Supplementation v1 locked against DNA + lab results",
-      "notes": "Finalize the first version of the supplement stack, informed by DNA results and lab work. | Carried from Kappa (was due 2026-09-24). | On hold (Connor, Nov 2; was 10-25). DNA and lab results not in hand. Revisit when results arrive, or at the Mu EoM. | Nov 29 (Connor, milestone review): \"lab results\" means the December redraw. Dec 2 cannot hold. Re-date this task and ms9_02 once Monday's Tanner Clinic call gives the visit and draw dates. | Moved from 2026-12-02 to 2026-12-23 (Connor, Dec 4 Mu close sweep).\n[Dec 5] Stays Dec 23; done at Mom's during the visit (Connor).",
+      "notes": "Finalize the first version of the supplement stack, informed by DNA results and lab work. | Carried from Kappa (was due 2026-09-24). | On hold (Connor, Nov 2; was 10-25). DNA and lab results not in hand. Revisit when results arrive, or at the Mu EoM. | Nov 29 (Connor, milestone review): \"lab results\" means the December redraw. Dec 2 cannot hold. Re-date this task and ms9_02 once Monday's Tanner Clinic call gives the visit and draw dates. | Moved from 2026-12-02 to 2026-12-23 (Connor, Dec 4 Mu close sweep).\n[Dec 5] Stays Dec 23; done at Mom's during the visit (Connor). | Moved from 2026-12-23 to 2027-02-04 (Connor, Dec 22): waits on the Dec 12 redraw results and the PCP review (f26_031, Jan 28).",
       "goal": "G3",
       "priority": "High",
       "status": "in-progress",
       "section": "Health & Body",
       "level": 0,
-      "month": "M13",
-      "week": "W52",
+      "month": "M02",
+      "week": "W05",
       "startDate": "",
-      "dueDate": "2026-12-23",
+      "dueDate": "2027-02-04",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -7591,7 +7591,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1796509216918
+      "updatedAt": 1797961569318
     },
     {
       "id": "f26_047",
@@ -11493,17 +11493,17 @@
     },
     {
       "id": "f26_211",
-      "name": "Inner-circle read: has Andrew shown initiative over three months? Third seat decided, or look elsewhere",
-      "notes": "The real read, Nov 15 (Connor). Three-month test of initiative: Andrew starts a hangout or a message on his own, at least twice a month. If yes, he is the third seat. If not, the third seat is still open: carry on with candidates from the group of about 7 and from the Thursday-Sunday venues in the wife-search plan. Not a verdict on Andrew.",
+      "name": "Third-seat read: has anyone new met me twice or more?",
+      "notes": "Rewritten in place Dec 22 (Connor); was the read on the previous candidate. Count second meetups from BFF, Lagoon and other sources, not conversations. | Moved from 2027-02-25 to 2027-06-17, the Q2 gate.",
       "goal": "G2",
       "priority": "High",
       "status": "todo",
       "section": "Longhouse & Tribe",
       "level": 0,
-      "month": "M02",
-      "week": "W08",
+      "month": "M06",
+      "week": "W24",
       "startDate": "",
-      "dueDate": "2027-02-25",
+      "dueDate": "2027-06-17",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -11515,7 +11515,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1794776619578,
-      "updatedAt": 1794776619578
+      "updatedAt": 1797961569318
     },
     {
       "id": "f26_212",
@@ -13681,6 +13681,58 @@
       "deleted": false,
       "createdAt": 1797869214003,
       "updatedAt": 1797869214003
+    },
+    {
+      "id": "f26_294",
+      "name": "Set up Bumble BFF profile",
+      "notes": "Added Dec 22 (Connor). One source for the third inner-circle seat.",
+      "goal": "G2",
+      "priority": "Mid",
+      "status": "todo",
+      "section": "Longhouse & Tribe",
+      "level": 0,
+      "month": "M01",
+      "week": "W01",
+      "startDate": "",
+      "dueDate": "2027-01-10",
+      "parentId": "",
+      "blockedBy": [],
+      "milestone": false,
+      "recurrence": "none",
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 294,
+      "flag": "",
+      "flagDate": "",
+      "deleted": false,
+      "createdAt": 1797961569318,
+      "updatedAt": 1797961569318
+    },
+    {
+      "id": "f26_295",
+      "name": "Lagoon: start the one-conversation-per-visit habit",
+      "notes": "Added Dec 22 (Connor). After the park reopens: add the HabitNow habit, talk to one person each visit, log it as a social Rep. Ask for a number or invite them to something; count second meetups.",
+      "goal": "G2",
+      "priority": "Mid",
+      "status": "todo",
+      "section": "Longhouse & Tribe",
+      "level": 0,
+      "month": "M04",
+      "week": "W14",
+      "startDate": "",
+      "dueDate": "2027-04-11",
+      "parentId": "",
+      "blockedBy": [],
+      "milestone": false,
+      "recurrence": "none",
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 295,
+      "flag": "",
+      "flagDate": "",
+      "deleted": false,
+      "createdAt": 1797961569318,
+      "updatedAt": 1797961569318
     }
   ],
   "milestones": [
@@ -15055,7 +15107,7 @@
     {
       "id": "ms11_04",
       "name": "aMCC season: live on the balls of your feet. Approach reps logged, taken over avoided",
-      "notes": "Successor to the Assertive Correction Season (ms9_03, closed on self-report), broadened Nov 15 from Assertive Calibration to approach behavior (outgoing, confident, proactive; social and non-social reps). Tracked with the Rep:: line in the Daily Recap (type, entry quality clean/hesitated/no-go, go cue, resistance, felt after). The aMCC idea is the rationale for the practice, not a measured result. Mu goal: record the practice and optimize the data collection where it falls short. Nov 15 (Connor): Mu target in the EoM brief is at least 80% of logged approach opportunities taken (clean or hesitated) over avoided (no-go), social reps on their own line; confirm it as the criterion and the Outcome Scoreboard measure at the Nov 22 baseline read (f26_136). | Moved from Nov 4 to the end of Mu, Dec 2 (Connor, Nov 2): few assert opportunities lately; baseline read f26_136 moved to Nov 22. | Moved from 2026-12-02 to 2026-12-21 (Connor, Dec 4 Mu close sweep): a dated move, not a silent carry.",
+      "notes": "Successor to the Assertive Correction Season (ms9_03, closed on self-report), broadened Nov 15 from Assertive Calibration to approach behavior (outgoing, confident, proactive; social and non-social reps). Tracked with the Rep:: line in the Daily Recap (type, entry quality clean/hesitated/no-go, go cue, resistance, felt after). The aMCC idea is the rationale for the practice, not a measured result. Mu goal: record the practice and optimize the data collection where it falls short. Nov 15 (Connor): Mu target in the EoM brief is at least 80% of logged approach opportunities taken (clean or hesitated) over avoided (no-go), social reps on their own line; confirm it as the criterion and the Outcome Scoreboard measure at the Nov 22 baseline read (f26_136). | Moved from Nov 4 to the end of Mu, Dec 2 (Connor, Nov 2): few assert opportunities lately; baseline read f26_136 moved to Nov 22. | Moved from 2026-12-02 to 2026-12-21 (Connor, Dec 4 Mu close sweep): a dated move, not a silent carry. | Marked complete Dec 22 (Connor): the Nov 29 read had 8 of 9 taken (89%) against the 80% bar. The season continues into Q1 2027.",
       "goal": "G1",
       "month": "M13",
       "dueDate": "2026-12-21",
@@ -15065,22 +15117,22 @@
         "f26_135",
         "f26_136"
       ],
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-22",
       "sortOrder": 0,
       "deleted": false,
       "createdAt": 1792265683750,
-      "updatedAt": 1796433134954
+      "updatedAt": 1797961569318
     },
     {
       "id": "ms9_02",
       "name": "Supplementation v1 locked against DNA + lab results",
-      "notes": "Single-task checkpoint — finalize the first supplement stack, informed by DNA results and lab work. | Moved from 2026-12-02 to 2026-12-23 (Connor, Dec 4 Mu close sweep): a dated move, not a silent carry.",
+      "notes": "Single-task checkpoint — finalize the first supplement stack, informed by DNA results and lab work. | Moved from 2026-12-02 to 2026-12-23 (Connor, Dec 4 Mu close sweep): a dated move, not a silent carry. | Moved from 2026-12-23 to 2027-02-04 (Connor, Dec 22): waits on lab results and the PCP review.",
       "goal": "G3",
-      "month": "M13",
-      "dueDate": "2026-12-23",
-      "msTag": "MS13",
-      "msWeek": "MSW52",
+      "month": "M02",
+      "dueDate": "2027-02-04",
+      "msTag": "MS2027",
+      "msWeek": "MSW05",
       "taskIds": [
         "f26_046"
       ],
@@ -15089,7 +15141,7 @@
       "sortOrder": 0,
       "deleted": false,
       "createdAt": 1784393287371,
-      "updatedAt": 1796433134954
+      "updatedAt": 1797961569318
     },
     {
       "id": "ms12_01",
@@ -15392,6 +15444,44 @@
       "deleted": false,
       "createdAt": 1796905965299,
       "updatedAt": 1797541192461
+    },
+    {
+      "id": "ms6_08",
+      "name": "Third seat: search running (BFF profile up, Lagoon conversations started)",
+      "notes": "Added Dec 22 (Connor). Inputs only, things Connor controls. Read at the Q2 gate.",
+      "goal": "G2",
+      "month": "M06",
+      "dueDate": "2027-06-17",
+      "msTag": "MS2027",
+      "msWeek": "MSW24",
+      "taskIds": [
+        "f26_294",
+        "f26_295",
+        "f26_211"
+      ],
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 0,
+      "deleted": false,
+      "createdAt": 1797961569318,
+      "updatedAt": 1797961569318
+    },
+    {
+      "id": "ms13_07",
+      "name": "Third seat filled: someone new reliably shows up, two quarter readings in a row",
+      "notes": "Added Dec 22 (Connor). Undated on purpose: growth gets conditions, not dates. Read at each quarter gate. Manual checkpoint.",
+      "goal": "G2",
+      "month": "",
+      "dueDate": "",
+      "msTag": "MS2027",
+      "msWeek": "",
+      "taskIds": [],
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 0,
+      "deleted": false,
+      "createdAt": 1797961569318,
+      "updatedAt": 1797961569318
     }
   ],
   "runes": [
