@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-22T17:46:09.688Z",
+  "lastUpdated": "2026-12-22T17:58:01.935Z",
   "updatedBy": "Claude:admin",
   "tasks": [
     {
@@ -13733,6 +13733,32 @@
       "deleted": false,
       "createdAt": 1797961569318,
       "updatedAt": 1797961569318
+    },
+    {
+      "id": "f26_296",
+      "name": "Third-seat plan with Robbie",
+      "notes": "Added Dec 22 (Connor). One-on-one, not on the Park City trip. Agree what the seat needs, where to look, and how a candidate earns it.",
+      "goal": "G2",
+      "priority": "Mid",
+      "status": "todo",
+      "section": "Longhouse & Tribe",
+      "level": 0,
+      "month": "M01",
+      "week": "W03",
+      "startDate": "",
+      "dueDate": "2027-01-24",
+      "parentId": "",
+      "blockedBy": [],
+      "milestone": false,
+      "recurrence": "none",
+      "completed": false,
+      "completedAt": "",
+      "sortOrder": 296,
+      "flag": "",
+      "flagDate": "",
+      "deleted": false,
+      "createdAt": 1797962281369,
+      "updatedAt": 1797962281369
     }
   ],
   "milestones": [
@@ -15455,6 +15481,7 @@
       "msTag": "MS2027",
       "msWeek": "MSW24",
       "taskIds": [
+        "f26_296",
         "f26_294",
         "f26_295",
         "f26_211"
@@ -15464,7 +15491,7 @@
       "sortOrder": 0,
       "deleted": false,
       "createdAt": 1797961569318,
-      "updatedAt": 1797961569318
+      "updatedAt": 1797962281369
     },
     {
       "id": "ms13_07",
