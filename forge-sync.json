@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-22T12:25:32.168Z",
-  "updatedBy": "Claude:G4",
+  "lastUpdated": "2026-12-22T12:25:34.930Z",
+  "updatedBy": "Claude:G2",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -8375,8 +8375,8 @@
     },
     {
       "id": "f26_078",
-      "name": "⚠️ Oath signing push — all three core members signed before year-end",
-      "notes": "Push to get all three core tribe members (Members 1, 2, 3, the Asatru group) signed on the oath before 2026 ends. Names changed Lambda 10; Robbie/Andrew are friends, not tribe. | Moved from 11-04 (W45 load review; follows f26_056). | On hold (Connor, Nov 2; was 11-14). Follows the f26_056 hold; revisit at the Mu EoM. | Postponed Dec 4 (Connor): the oath waits on the faith-path decision and on when the tribe is ready; no date until then.",
+      "name": "Oath signing: all three core members, once the faith path is decided and the tribe is ready",
+      "notes": "Push to get all three core tribe members (Members 1, 2, 3, the Asatru group) signed on the oath before 2026 ends. Names changed Lambda 10; Robbie/Andrew are friends, not tribe. | Moved from 11-04 (W45 load review; follows f26_056). | On hold (Connor, Nov 2; was 11-14). Follows the f26_056 hold; revisit at the Mu EoM. | Postponed Dec 4 (Connor): the oath waits on the faith-path decision and on when the tribe is ready; no date until then. | [Dec 22] Rewritten in place (Connor): postponed Dec 4; the year-end target is dropped and there is no date until the faith path is decided and the tribe is ready. Flag cleared.",
       "goal": "G2",
       "priority": "High",
       "status": "backlog",
@@ -8393,11 +8393,11 @@
       "completed": false,
       "completedAt": "",
       "sortOrder": 78,
-      "flag": "needs-rewrite",
-      "flagDate": "2026-11-05",
+      "flag": "",
+      "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1796431946293
+      "updatedAt": 1797942331481
     },
     {
       "id": "f26_079",
