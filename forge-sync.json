@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-22T22:04:04.064Z",
+  "lastUpdated": "2026-12-22T22:22:30.447Z",
   "updatedBy": "Claude:admin",
   "tasks": [
     {
@@ -13291,10 +13291,10 @@
     {
       "id": "f26_279",
       "name": "Write the list of things to cover with Dad (Dec 27 visit)",
-      "notes": "Added Dec 12 (Connor). Section F Dad block: write the list before you go. Visit is Sun Dec 27 (1-hour drive), length of stay not decided. Pairs with f26_261 (date logged). The Dec 24 due date is Claude's, not Connor's; move it if wrong.",
+      "notes": "Added Dec 12 (Connor). Section F Dad block: write the list before you go. Visit is Sun Dec 27 (1-hour drive), length of stay not decided. Pairs with f26_261 (date logged). The Dec 24 due date is Claude's, not Connor's; move it if wrong. | Retired Dec 22 (Connor): no list needed, visits to Dad's are not for taking care of things.",
       "goal": "G2",
       "priority": "Mid",
-      "status": "todo",
+      "status": "retired",
       "section": "Family",
       "level": 0,
       "month": "M13",
@@ -13308,11 +13308,11 @@
       "completed": false,
       "completedAt": "",
       "sortOrder": 279,
-      "flag": "",
-      "flagDate": "",
+      "flag": "obsolete",
+      "flagDate": "2026-12-22",
       "deleted": false,
       "createdAt": 1797139409762,
-      "updatedAt": 1797139409762
+      "updatedAt": 1797978150045
     },
     {
       "id": "f26_280",
