@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-22T23:09:42.351Z",
+  "lastUpdated": "2026-12-22T23:11:47.306Z",
   "updatedBy": "Claude:admin",
   "tasks": [
     {
@@ -9008,7 +9008,7 @@
     {
       "id": "f26_102",
       "name": "Yule blót — held at the Vé",
-      "notes": "Yule seasonal ritual (blót), held at the household's consecrated outdoor space (the Vé) — part of the wheel-of-year Asatru cadence.",
+      "notes": "Yule seasonal ritual (blót), held at the household's consecrated outdoor space (the Vé) — part of the wheel-of-year Asatru cadence. | Moved from 2026-12-21 to 2026-12-26 (Connor, Dec 22): the blot did not happen.",
       "goal": "G2",
       "priority": "High",
       "status": "todo",
@@ -9017,7 +9017,7 @@
       "month": "M13",
       "week": "W52",
       "startDate": "",
-      "dueDate": "2026-12-21",
+      "dueDate": "2026-12-26",
       "parentId": "",
       "blockedBy": [],
       "milestone": false,
@@ -9029,7 +9029,7 @@
       "flagDate": "",
       "deleted": false,
       "createdAt": 1784582884128,
-      "updatedAt": 1794787617041
+      "updatedAt": 1797981106918
     },
     {
       "id": "f26_103",
