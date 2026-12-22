@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-22T23:06:15.458Z",
+  "lastUpdated": "2026-12-22T23:09:42.351Z",
   "updatedBy": "Claude:admin",
   "tasks": [
     {
@@ -12572,10 +12572,10 @@
     {
       "id": "f26_252",
       "name": "Make Christmas dessert for Ricky's family and the apartment complex residents (E)",
-      "notes": "Recipients from the Tasks app: Ricky's family, E apartment complex residents. The Dec 23 due date was proposed by Claude and approved Nov 29. From the Tasks-app inbox (Nov 29 export).\n[Dec 5] Stays Dec 23; done at Mom's during the visit (Connor).",
+      "notes": "Recipients from the Tasks app: Ricky's family, E apartment complex residents. The Dec 23 due date was proposed by Claude and approved Nov 29. From the Tasks-app inbox (Nov 29 export).\n[Dec 5] Stays Dec 23; done at Mom's during the visit (Connor). | Done (Connor, Dec 22): made an apple pudding cake.",
       "goal": "G2",
       "priority": "Low",
-      "status": "todo",
+      "status": "done",
       "section": "Family",
       "level": 0,
       "month": "M13",
@@ -12586,14 +12586,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-22",
       "sortOrder": 252,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1795977756471,
-      "updatedAt": 1796509216918
+      "updatedAt": 1797980981968
     },
     {
       "id": "f26_253",
