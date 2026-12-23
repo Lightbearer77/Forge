@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-23T05:42:53.689Z",
-  "updatedBy": "Forge",
+  "lastUpdated": "2026-12-23T16:23:24.902Z",
+  "updatedBy": "Claude:admin",
   "tasks": [
     {
       "id": "t_seed_hsa_transfer",
@@ -13551,10 +13551,10 @@
     {
       "id": "f26_289",
       "name": "Decide which group the Phase 2 quorum is (inner circle or Asatru group) and name what the faith-path question must settle",
-      "notes": "Added Dec 19 (Connor + Claude). 'Unanimous signatures' needs a defined set of people. Since Lambda 10 the Forge treats Robbie and Andrew as friends and inner circle and the Asatru group (Members 1-3) as the tribe. Decide which one the quorum is. Also write down exactly what the faith-path decision has to settle before the oath moves (the oath tasks b26, f26_024, f26_078 are on hold for it). Natural slot: the Dec 28 annual review (f26_094). | Decided Dec 22 (Connor): the Phase 2 quorum is the inner circle. Still open: what the faith-path question must settle.",
+      "notes": "Added Dec 19 (Connor + Claude). 'Unanimous signatures' needs a defined set of people. Since Lambda 10 the Forge treats Robbie and Andrew as friends and inner circle and the Asatru group (Members 1-3) as the tribe. Decide which one the quorum is. Also write down exactly what the faith-path decision has to settle before the oath moves (the oath tasks b26, f26_024, f26_078 are on hold for it). Natural slot: the Dec 28 annual review (f26_094). | Decided Dec 22 (Connor): the Phase 2 quorum is the inner circle. Still open: what the faith-path question must settle. | Done Dec 23 (Connor): (1) the quorum is the inner circle; (2) the oath does not wait on the faith path; (3) looking at generalizing the meetups away from the religious blot aspect (not final).",
       "goal": "G2",
       "priority": "High",
-      "status": "in-progress",
+      "status": "done",
       "section": "Longhouse & Tribe",
       "level": 0,
       "month": "M13",
@@ -13565,14 +13565,14 @@
       "blockedBy": [],
       "milestone": false,
       "recurrence": "none",
-      "completed": false,
-      "completedAt": "",
+      "completed": true,
+      "completedAt": "2026-12-23",
       "sortOrder": 289,
       "flag": "",
       "flagDate": "",
       "deleted": false,
       "createdAt": 1797744049239,
-      "updatedAt": 1797981340009
+      "updatedAt": 1798043004479
     },
     {
       "id": "f26_290",
